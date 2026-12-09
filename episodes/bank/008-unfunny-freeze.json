@@ -1,0 +1,336 @@
+{
+ "title": "In this town, bad jokes freeze you solid",
+ "rule": "If you tell a joke that nobody laughs at, you freeze.",
+ "keywords": [
+  "JOKE",
+  "FREEZE",
+  "ICE",
+  "LAUGH",
+  "FUNNY",
+  "FROZEN",
+  "COMEDY",
+  "SHOW",
+  "PUN"
+ ],
+ "youtube": {
+  "title": "In this town, a bad joke FREEZES you 🧊 #shorts",
+  "description": "Tell a joke nobody laughs at in Milo's town and you turn into ice. And Kai just entered the comedy show. Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, if nobody laughs at your joke, you freeze."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "worried",
+     "effect": "freeze",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "That's the mayor. He told a pun in 2019."
+    }
+   ],
+   "fx": [
+    "circle"
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "I signed up for the comedy show!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai, your jokes are terrible."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "talk"
+    },
+    {
+     "id": "MILO",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Why did the scarecrow win an award?"
+    },
+    {
+     "who": "MILO",
+     "text": "Please stop."
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "shock",
+     "effect": "freeze",
+     "at": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Because he was outstanding in his..."
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "day",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "I have one night to make Kai funny."
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "night",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "determined"
+    },
+    {
+     "id": "MILO"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Again. Slower. Make a funny face."
+    }
+   ],
+   "prop": {
+    "name": "tv",
+    "size": 1
+   }
+  },
+  {
+   "shot": "crowd",
+   "place": "school",
+   "sky": "night",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Boo! Not funny!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "school",
+   "sky": "night",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "laugh"
+    },
+    {
+     "id": "KAI",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai! Do the chicken dance!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "school",
+   "sky": "night",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "laugh"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Ha ha ha! He is hilarious!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "school",
+   "sky": "night",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "laugh",
+     "effect": "tint",
+     "color": "#ffffff"
+    },
+    {
+     "id": "KAI",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Ha! The laughing melted me!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I am officially funny now."
+    },
+    {
+     "who": "MILO",
+     "text": "You flapped your arms for ten minutes."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock",
+     "effect": "freeze",
+     "at": 2.2
+    },
+    {
+     "id": "KAI",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Knock, knock."
+    },
+    {
+     "who": "KAI",
+     "text": "Milo... nobody laughed."
+    }
+   ]
+  }
+ ]
+}

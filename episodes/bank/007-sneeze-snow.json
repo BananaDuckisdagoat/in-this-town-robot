@@ -1,0 +1,332 @@
+{
+ "title": "In this town, every sneeze makes it snow",
+ "rule": "Every time someone sneezes, it snows.",
+ "keywords": [
+  "SNEEZE",
+  "SNOW",
+  "SUMMER",
+  "COLD",
+  "WINTER",
+  "POLLEN",
+  "FLOWERS",
+  "BEACH",
+  "ACHOO"
+ ],
+ "youtube": {
+  "title": "In this town, every sneeze makes it SNOW ❄️ #shorts",
+  "description": "In Milo's town, one sneeze brings a blizzard. And it's flower season! Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, every time someone sneezes, it snows."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "smirk"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Summer only lasts until somebody catches a cold."
+    }
+   ],
+   "fx": [
+    "circle"
+   ],
+   "weather": "snow"
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "worried"
+    },
+    {
+     "id": "MILO"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Milo, it's flower day at the park."
+    },
+    {
+     "who": "MILO",
+     "text": "So what?"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The mayor is allergic to flowers."
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Here come the flowers!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "park",
+   "sky": "day",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Ah... ah... ACHOO!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "park",
+   "sky": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Then came the biggest blizzard in history."
+    }
+   ],
+   "weather": "snow"
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "storm",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "worried"
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "The beach party is ruined!"
+    }
+   ],
+   "weather": "snow"
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "storm",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Then we make it a snow party!"
+    }
+   ],
+   "weather": "snow"
+  },
+  {
+   "shot": "hero",
+   "place": "park",
+   "sky": "storm",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    },
+    {
+     "id": "KAI",
+     "mood": "laugh"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Snowball fight! Everybody in!"
+    }
+   ],
+   "weather": "snow"
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "laugh"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Best summer ever!"
+    }
+   ],
+   "weather": "snow"
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MOM",
+     "mood": "smile"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Hot cocoa for my snow heroes."
+    }
+   ],
+   "prop": {
+    "name": "cake",
+    "size": 0.6
+   }
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Who knew sneezes could be fun?"
+    },
+    {
+     "who": "KAI",
+     "text": "Not the flowers."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "shock"
+    },
+    {
+     "id": "MILO",
+     "mood": "shock",
+     "effect": "freeze",
+     "at": 1.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Milo, your nose is twitching."
+    },
+    {
+     "who": "MILO",
+     "text": "Uh oh. I think I'm allergic to snow."
+    }
+   ]
+  }
+ ]
+}

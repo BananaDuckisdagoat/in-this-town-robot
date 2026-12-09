@@ -1,0 +1,332 @@
+{
+ "title": "In this town, your clothes change color with your mood",
+ "rule": "Your clothes change color to show how you feel.",
+ "keywords": [
+  "COLOR",
+  "MOOD",
+  "GREEN",
+  "PINK",
+  "BLUE",
+  "CRUSH",
+  "NERVOUS",
+  "HAPPY",
+  "JEALOUS"
+ ],
+ "youtube": {
+  "title": "In this town, your clothes show your FEELINGS 🎨 #shorts",
+  "description": "In Milo's town, your outfit changes color with your mood. That makes poker night... interesting. Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin",
+     "effect": "tint",
+     "color": "#ffd23f",
+     "at": 1.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, your clothes change color with your mood."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "smirk"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Yellow is happy. Blue is sad. Green is jealous."
+    }
+   ],
+   "fx": [
+    "circle"
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "worried",
+     "effect": "tint",
+     "color": "#36d17a",
+     "at": 0.8
+    },
+    {
+     "id": "MILO"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai, you're green. Why are you jealous?"
+    },
+    {
+     "who": "KAI",
+     "text": "Your new sneakers."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "The mayor is giving a speech!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "smile",
+     "effect": "tint",
+     "color": "#ff6fa8",
+     "at": 0.6
+    },
+    {
+     "id": "MILO"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I promise the new park is ready!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "He turned pink. Pink means nervous."
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "park",
+   "sky": "day",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Something is wrong with that park."
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "park",
+   "sky": "day",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "scared"
+    },
+    {
+     "id": "MILO",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "There's a robot in the fountain!"
+    }
+   ],
+   "prop": {
+    "name": "robot",
+    "size": 1.6
+   }
+  },
+  {
+   "shot": "disaster",
+   "place": "park",
+   "sky": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The robot was building a storm machine."
+    }
+   ],
+   "weather": "storm"
+  },
+  {
+   "shot": "hero",
+   "place": "park",
+   "sky": "storm",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I will pull the plug!"
+    }
+   ],
+   "weather": "rain"
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "grin",
+     "effect": "tint",
+     "color": "#ffd23f",
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "The park is saved! Hooray!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "effect": "tint",
+     "color": "#ffd23f",
+     "at": 0
+    },
+    {
+     "id": "KAI",
+     "effect": "tint",
+     "color": "#ffd23f",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "We are both yellow. Best day ever."
+    },
+    {
+     "who": "MILO",
+     "text": "Totally yellow."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "shock",
+     "effect": "tint",
+     "color": "#ffffff",
+     "at": 0.4
+    },
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai, you just turned white."
+    },
+    {
+     "who": "KAI",
+     "text": "Nobody has ever turned white before."
+    }
+   ]
+  }
+ ]
+}

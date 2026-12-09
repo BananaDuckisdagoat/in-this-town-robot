@@ -1,0 +1,21 @@
+{"title":"In this town, every laugh makes you float","rule":"Every time you laugh, you float into the sky.","keywords":["LAUGH","FLOAT","JOKES","SERIOUS","SKY","FUNNY","STUCK","CEILING","WIND","TICKLE","GRAVITY"],
+"youtube":{"title":"In this town, every laugh makes you float 🎈 #shorts","description":"In Milo's town, one laugh sends you flying. So why is everyone so serious? Watch till the end! #inthistown #animation #shorts","tags":["in this town","animation","shorts","story"]},
+"extras":[{"id":"CLOWN","name":"Mr. Giggles","look":"bald","shirt":"#e74c3c","voice":"male"}],
+"beats":[
+{"shot":"hook","place":"street","sky":"day","music":"intro","cast":[{"id":"MILO","mood":"determined"}],"lines":[{"who":"MILO","text":"In this town, every time you laugh, you float."}]},
+{"shot":"wide","place":"street","sky":"day","music":"town","fx":["circle"],"cast":[{"id":"MILO","mood":"smirk"}],"lines":[{"who":"MILO","text":"That's why everyone here is so serious."}]},
+{"shot":"crowd","place":"street","sky":"day","music":"town","cast":[{"id":"MILO","mood":"worried"}],"lines":[{"who":"TOWN","text":"No jokes. No jokes. No jokes."}]},
+{"shot":"run_in","place":"street","sky":"day","music":"town","cast":[{"id":"MILO"},{"id":"KAI","mood":"grin"}],"lines":[{"who":"KAI","text":"Huss... huss... huss..."},{"who":"KAI","text":"Milo! Why did the cookie cry?"}]},
+{"shot":"react","place":"street","sky":"day","music":"town","cast":[{"id":"MILO","mood":"shock"}],"lines":[{"who":"KAI","text":"Its mom was a wafer so long!"}]},
+{"shot":"reveal","place":"street","sky":"day","music":"magic","cast":[{"id":"MILO","mood":"laugh","effect":"float"}],"lines":[{"who":"MILO","text":"Kai, no! Not the cookie joke!"}]},
+{"shot":"indoor","place":"home","music":"town","cast":[{"id":"MOM","mood":"laugh","effect":"float","at":1.2}],"prop":{"name":"tv","size":1},"lines":[{"who":"MILO","text":"Mom watched one funny video."},{"who":"MOM","text":"I'm stuck on the ceiling again!"}]},
+{"shot":"talk","place":"street","sky":"day","music":"town","cast":[{"id":"MAYOR","mood":"angry"},{"id":"KAI","mood":"worried"}],"lines":[{"who":"MAYOR","text":"Laughing is now against the rules!"}]},
+{"shot":"disaster","place":"street","sky":"storm","weather":"storm","music":"storm","cast":[{"id":"MILO","mood":"scared"}],"lines":[{"who":"MILO","text":"Then a giant storm rolled in."}]},
+{"shot":"crowd","place":"flood","sky":"storm","weather":"rain","music":"storm","cast":[{"id":"MAYOR","size":0.8,"mood":"scared"}],"lines":[{"who":"TOWN","text":"The water is rising! Help!"}]},
+{"shot":"zoom3","place":"flood","sky":"storm","weather":"rain","music":"scary","cast":[{"id":"MILO","mood":"determined"}],"lines":[{"who":"MILO","text":"Everyone, listen. We need jokes."}]},
+{"shot":"prop","place":"flood","sky":"storm","weather":"rain","music":"hero","prop":{"name":"robot","size":1.2},"cast":[{"id":"KAI","mood":"grin"},{"id":"CLOWN","mood":"laugh","effect":"float"}],"lines":[{"who":"KAI","text":"Why did the robot go on vacation?"},{"who":"CLOWN","text":"To recharge his batteries!"}]},
+{"shot":"hero","place":"flood","sky":"storm","weather":"rain","music":"hero","cast":[{"id":"MILO","mood":"laugh","effect":"float"},{"id":"KAI","mood":"laugh"}],"lines":[{"who":"MILO","text":"Laugh, everybody! Float above the water!"}]},
+{"shot":"crowd","place":"street","sky":"day","music":"resolve","cast":[{"id":"MILO","mood":"grin"}],"lines":[{"who":"TOWN","text":"Hooray! The jokes saved us!"}]},
+{"shot":"sunset","place":"hill","sky":"sunset","music":"warm","cast":[{"id":"MILO"},{"id":"KAI"}],"lines":[{"who":"KAI","text":"See? Being funny is a superpower."},{"who":"MILO","text":"Okay. That was a good one."}]},
+{"shot":"twist","place":"hill","sky":"sunset","music":"twist","cast":[{"id":"MAYOR","mood":"shock","effect":"float","at":1.4},{"id":"MILO","mood":"shock"}],"lines":[{"who":"MAYOR","text":"Ha... ha... ha... Oh no."},{"who":"MILO","text":"Wait... who's going to catch the mayor?!"}]}
+]}

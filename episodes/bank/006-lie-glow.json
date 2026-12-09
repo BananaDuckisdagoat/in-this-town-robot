@@ -1,0 +1,347 @@
+{
+ "title": "In this town, liars glow bright red",
+ "rule": "Every time you tell a lie, you glow bright red.",
+ "keywords": [
+  "LIE",
+  "GLOW",
+  "RED",
+  "TRUTH",
+  "COOKIE",
+  "SURPRISE",
+  "PARTY",
+  "SECRET",
+  "BIRTHDAY"
+ ],
+ "youtube": {
+  "title": "In this town, if you lie, you glow RED 🔴 #shorts",
+  "description": "Tell a lie in Milo's town and you light up like a stop sign. So how do you plan a surprise party? Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, if you lie, you glow bright red."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "smirk"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Which makes card games really short."
+    }
+   ],
+   "fx": [
+    "circle"
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "talk",
+     "effect": "glow",
+     "color": "#ff3030",
+     "at": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Kai, did you eat the cookies?"
+    },
+    {
+     "who": "KAI",
+     "text": "No, Mrs. Miller."
+    }
+   ],
+   "prop": {
+    "name": "cake",
+    "size": 0.6
+   }
+  },
+  {
+   "shot": "react",
+   "place": "home",
+   "sky": "indoor",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "shock",
+     "effect": "glow",
+     "color": "#ff3030",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Okay, I ate all of them."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "Milo! It's the mayor's birthday tomorrow!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "worried"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "A surprise party? In this town?"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "day",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "We need to keep a secret without lying."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "talk"
+    },
+    {
+     "id": "KAI",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Kai, are you planning something?"
+    },
+    {
+     "who": "KAI",
+     "text": "I plead the cookies."
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "We are definitely not hiding a cake."
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "shock",
+     "effect": "glow",
+     "color": "#ff3030",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Wait. Why is the mayor glowing?"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "sad"
+    },
+    {
+     "id": "MILO"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I said I hate parties. I love parties!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "park",
+   "sky": "day",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "laugh"
+    },
+    {
+     "id": "KAI",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Surprise! Happy birthday!"
+    }
+   ],
+   "prop": {
+    "name": "cake",
+    "size": 2
+   }
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Best party ever. No lies needed."
+    },
+    {
+     "who": "MILO",
+     "text": "Except the cookies."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock",
+     "effect": "glow",
+     "color": "#3ef7ff",
+     "at": 0.8
+    },
+    {
+     "id": "KAI",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Milo, why are you glowing blue?"
+    },
+    {
+     "who": "MILO",
+     "text": "Blue? What does blue mean?!"
+    }
+   ]
+  }
+ ]
+}

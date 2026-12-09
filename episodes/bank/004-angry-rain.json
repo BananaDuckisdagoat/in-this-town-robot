@@ -1,0 +1,336 @@
+{
+ "title": "In this town, getting angry makes it rain on you",
+ "rule": "When you get angry, a little rain cloud follows you.",
+ "keywords": [
+  "ANGRY",
+  "RAIN",
+  "CLOUD",
+  "CALM",
+  "SMILE",
+  "DROUGHT",
+  "GARDEN",
+  "STORM",
+  "WET"
+ ],
+ "youtube": {
+  "title": "In this town, getting angry makes it rain on YOU 🌧️ #shorts",
+  "description": "Lose your temper in Milo's town and you get rained on. So why does the mayor want everyone angry? Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, if you get angry, it rains on you."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "angry",
+     "effect": "tint",
+     "color": "#6fa8dc"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai lost a video game this morning."
+    },
+    {
+     "who": "KAI",
+     "text": "I was not even mad!"
+    }
+   ],
+   "weather": "rain"
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "smile"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "So everyone here stays very, very calm."
+    }
+   ],
+   "fx": [
+    "circle"
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MOM",
+     "mood": "angry"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Who left socks on the table?"
+    },
+    {
+     "who": "MILO",
+     "text": "Uh oh. Indoor rain again."
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "The garden is dry! The plants are dying!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "worried"
+    },
+    {
+     "id": "MILO"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "No rain for a month. We need water."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "I know how to make it rain!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "We make the whole town grumpy."
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "park",
+   "sky": "day",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Fine. Bring out the worst jokes ever."
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "park",
+   "sky": "day",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "grin"
+    },
+    {
+     "id": "MAYOR",
+     "mood": "angry"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Why did the potato cry? It was mashed!"
+    },
+    {
+     "who": "MAYOR",
+     "text": "That is terrible! I am furious!"
+    }
+   ],
+   "prop": {
+    "name": "robot",
+    "size": 1
+   }
+  },
+  {
+   "shot": "disaster",
+   "place": "park",
+   "sky": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "laugh"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "It worked. The garden got a storm."
+    }
+   ],
+   "weather": "storm"
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "The flowers are back! Hooray!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I am a weather genius."
+    },
+    {
+     "who": "MILO",
+     "text": "You are a terrible comedian."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "angry",
+     "effect": "tint",
+     "color": "#6fa8dc",
+     "at": 0.6
+    },
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Take that back!"
+    },
+    {
+     "who": "MILO",
+     "text": "Kai... why is it snowing on you?!"
+    }
+   ],
+   "weather": "snow"
+  }
+ ]
+}

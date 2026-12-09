@@ -1,0 +1,354 @@
+{
+ "title": "In this town, being bored makes you invisible",
+ "rule": "Whenever you get bored, you turn invisible.",
+ "keywords": [
+  "BORED",
+  "INVISIBLE",
+  "FUN",
+  "VANISH",
+  "GONE",
+  "HOMEWORK",
+  "PARTY",
+  "EXCITED",
+  "SEE"
+ ],
+ "youtube": {
+  "title": "In this town, being bored makes you invisible 👻 #shorts",
+  "description": "Get bored in Milo's town and you disappear. So what happens on the most boring day ever? Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, if you get bored, you turn invisible."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "smirk"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "So everyone here is always having fun."
+    }
+   ],
+   "fx": [
+    "circle"
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MOM",
+     "mood": "sad",
+     "effect": "vanish"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Mom tried to do the taxes once."
+    },
+    {
+     "who": "MOM",
+     "text": "Where did my hands go?"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "Milo! Big news! School is cancelled!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "For a whole week of math homework."
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "sad",
+     "effect": "vanish"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Oh no. I can feel it coming."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "worried"
+    },
+    {
+     "id": "MILO",
+     "mood": "sad",
+     "effect": "appear",
+     "at": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Quick! Think of something exciting!"
+    },
+    {
+     "who": "MILO",
+     "text": "Dinosaurs! Rockets! Pizza!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "school",
+   "sky": "day",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Homework week? Nooo..."
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "school",
+   "sky": "dusk",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "By lunchtime, the whole town had vanished."
+    }
+   ],
+   "weather": "none"
+  },
+  {
+   "shot": "zoom3",
+   "place": "school",
+   "sky": "dusk",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai. We need a party. Right now."
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "school",
+   "sky": "dusk",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "grin"
+    },
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I brought the speaker and a cake!"
+    }
+   ],
+   "prop": {
+    "name": "cake",
+    "size": 1.6
+   }
+  },
+  {
+   "shot": "crowd",
+   "place": "school",
+   "sky": "day",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "laugh"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "We are back! Woohoo!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "mood": "grin"
+    },
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "From now on, homework comes with cake."
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Best boring week ever."
+    },
+    {
+     "who": "KAI",
+     "text": "Wait. That doesn't make sense."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "shock",
+     "effect": "vanish",
+     "at": 1.6
+    },
+    {
+     "id": "MILO",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai? Kai, are you bored?!"
+    },
+    {
+     "who": "KAI",
+     "text": "I was thinking about homework..."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+name: Daily episode
+
+on:
+  schedule:
+    - cron: '0 13 * * *'   # every day at 13:00 UTC (7 AM Chicago in winter)
+  workflow_dispatch:
+    inputs:
+      idea:
+        description: 'Optional idea for a new episode (needs GEMINI_API_KEY)'
+        required: false
+      episode:
+        description: 'Optional bank file to film, for example 003'
+        required: false
+      upload:
+        description: 'Upload to YouTube as Private'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency: daily-episode
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Cache voice model
+        id: models
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-v1.0-int8
+
+      - name: Download voice model
+        if: steps.models.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -sSfL -o models/kokoro-v1.0.int8.onnx $base/kokoro-v1.0.int8.onnx
+          curl -sSfL -o models/voices-v1.0.bin $base/voices-v1.0.bin
+
+      - name: Write and film today's episode
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EPISODE_IDEA: ${{ inputs.idea }}
+          EPISODE_FILE: ${{ inputs.episode }}
+        run: npm run make
+
+      - name: Keep the video on the run page (7 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode-${{ github.run_number }}
+          path: |
+            out/episode.mp4
+            out/meta.json
+          retention-days: 7
+
+      - name: Upload to YouTube (Private)
+        if: ${{ github.event_name == 'schedule' || inputs.upload }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MADE_FOR_KIDS: ${{ vars.MADE_FOR_KIDS }}
+        run: npm run upload
+
+      - name: Remember what was published
+        if: ${{ github.event_name == 'schedule' || inputs.upload }}
+        run: |
+          git config user.name "in-this-town-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add episodes
+          git diff --cached --quiet || git commit -m "Published: $(node -p "require('./out/meta.json').epTitle")"
+          git push

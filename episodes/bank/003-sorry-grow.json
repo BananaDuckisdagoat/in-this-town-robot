@@ -1,0 +1,366 @@
+{
+ "title": "In this town, saying sorry makes you grow",
+ "rule": "Every time you say sorry, you grow taller.",
+ "keywords": [
+  "SORRY",
+  "GROW",
+  "TALL",
+  "GIANT",
+  "PROUD",
+  "APOLOGIZE",
+  "BRIDGE",
+  "RIVER",
+  "SMALL"
+ ],
+ "youtube": {
+  "title": "In this town, saying sorry makes you GROW 📏 #shorts",
+  "description": "In Milo's town, every apology makes you taller. So who is the smallest person in town? Watch till the end! #inthistown #animation #shorts",
+  "tags": [
+   "in this town",
+   "animation",
+   "shorts",
+   "story",
+   "cartoon"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1.4,
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, every time you say sorry, you grow."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 2.6,
+     "mood": "smile"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "That's why my mom is the tallest person in town."
+    }
+   ],
+   "fx": [
+    "circle"
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 2.6,
+     "mood": "talk"
+    },
+    {
+     "id": "MILO",
+     "size": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Sorry I bumped the cloud, sweetie."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1.4
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "Milo, the mayor is tiny again!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 0.35,
+     "mood": "angry"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The mayor never says sorry. Ever."
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 0.35,
+     "mood": "angry"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I am never wrong!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "street",
+   "sky": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1.4,
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Then the river flooded the bridge."
+    }
+   ],
+   "weather": "storm"
+  },
+  {
+   "shot": "crowd",
+   "place": "flood",
+   "sky": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 0.35,
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "The mayor is stuck on the other side!"
+    }
+   ],
+   "weather": "rain"
+  },
+  {
+   "shot": "zoom3",
+   "place": "flood",
+   "sky": "storm",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1.4,
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai. Say sorry for everything you've ever done."
+    }
+   ],
+   "weather": "rain"
+  },
+  {
+   "shot": "reveal",
+   "place": "flood",
+   "sky": "storm",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "sizeTo": 3.2,
+     "effect": "grow",
+     "mood": "determined",
+     "at": 1.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Sorry for eating your fries, your cookies, your sandwich..."
+    }
+   ],
+   "weather": "rain"
+  },
+  {
+   "shot": "hero",
+   "place": "flood",
+   "sky": "storm",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 3.2,
+     "mood": "determined"
+    },
+    {
+     "id": "MAYOR",
+     "size": 0.35,
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Got you, Mister Mayor!"
+    }
+   ],
+   "weather": "rain"
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 0.35,
+     "sizeTo": 1,
+     "effect": "grow",
+     "mood": "sad",
+     "at": 1.2
+    },
+    {
+     "id": "KAI",
+     "size": 3.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I am... sorry. Thank you, Kai."
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "street",
+   "sky": "day",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "He said it! He grew!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1.4
+    },
+    {
+     "id": "KAI",
+     "size": 3.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Wait. You ate my sandwich?"
+    },
+    {
+     "who": "KAI",
+     "text": "I already said sorry."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 3.2,
+     "sizeTo": 4,
+     "mood": "shock",
+     "effect": "grow",
+     "at": 0.4
+    },
+    {
+     "id": "MILO",
+     "size": 1.4,
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai... you just said sorry again."
+    },
+    {
+     "who": "KAI",
+     "text": "Sorry! Oh no. Sorry! Sorry!"
+    }
+   ]
+  }
+ ]
+}
