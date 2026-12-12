@@ -1,1 +1,11 @@
-[]
+[
+ {
+  "date": "2026-12-12",
+  "title": "In this town, every laugh makes you float",
+  "rule": "Every time you laugh, you float into the sky.",
+  "file": "001-laugh-float.json",
+  "source": "bank",
+  "videoId": "XKw5qL-oIbk",
+  "status": "private"
+ }
+]
