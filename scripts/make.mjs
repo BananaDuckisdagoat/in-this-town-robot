@@ -75,8 +75,18 @@ for (let f = 0; f < frames; f++) {
 }
 ff.stdin.end(); await new Promise((r, j) => ff.on('close', c => c === 0 ? r() : j(new Error('ffmpeg failed ' + c))));
 const yt = ep.youtube;
-const tags = yt.tags.length ? yt.tags : ['in this town', 'animation', 'shorts'];
-const meta = { title: (yt.title || ep.title).slice(0, 100), description: ((yt.description || ep.rule) + '\n\n' + tags.map(t => '#' + t.replace(/\s+/g, '')).join(' ')).slice(0, 4900), tags, rule: ep.rule, epTitle: ep.title, source: pick.source, file: pick.file || null, raw: pick.raw, seconds: +ep.total.toFixed(1) };
+const BASE_TAGS = ['in this town', 'in this town shorts', 'in this town meme', 'animation', 'animated story', 'animated shorts',
+  'cartoon', 'funny animation', 'funny shorts', 'story time', 'storytime', 'shorts', 'milo and kai', 'twist ending', 'plot twist',
+  'what if', '3d animation', 'blocky animation', 'comedy', 'meme', 'viral shorts', 'weird town', 'superpower'];
+const kw = (ep.keywords || []).map(k => String(k).toLowerCase()).filter(k => k.length > 2);
+const tags = [];
+for (const t of [...yt.tags, ...kw.slice(0, 4).map(k => `in this town ${k}`), ...BASE_TAGS, ...kw]) {
+  const x = t.toLowerCase().replace(/[<>",#]/g, '').trim();
+  if (x && !tags.includes(x) && [...tags, x].join(',').length <= 450) tags.push(x);
+}
+const hashtags = ['shorts', 'inthistown', 'animation', 'funny', 'plottwist', 'storytime', ...kw.slice(0, 2)].map(t => '#' + t.replace(/\s+/g, ''));
+const FOOTER = 'A new episode every day! In this town, every day has a strange new rule, and Milo and Kai always find out the hard way. Subscribe so you never miss what happens next. 🏘️';
+const meta = { title: (yt.title || ep.title).slice(0, 100), description: ((yt.description || ep.rule).replace(/\s*#\S+/g, '').trim() + '\n\n' + FOOTER + '\n\n' + hashtags.join(' ')).slice(0, 4900), tags, rule: ep.rule, epTitle: ep.title, source: pick.source, file: pick.file || null, raw: pick.raw, seconds: +ep.total.toFixed(1) };
 fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));
 log('Done:', mp4, fs.statSync(mp4).size, 'bytes');
 

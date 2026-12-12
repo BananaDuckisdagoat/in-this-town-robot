@@ -37,7 +37,7 @@ const auth = { authorization: `Bearer ${tj.access_token}` };
 
 const publishAt = process.env.PUBLISH_AT || '';   // optional ISO time: schedule instead of plain private
 const body = {
-  snippet: { title: meta.title, description: meta.description, tags: (meta.tags || []).slice(0, 15), categoryId: process.env.YT_CATEGORY || '1' },
+  snippet: { title: meta.title, description: meta.description, tags: meta.tags || [], categoryId: process.env.YT_CATEGORY || '1' },
   status: { privacyStatus: 'private', selfDeclaredMadeForKids: process.env.MADE_FOR_KIDS === 'true',
     containsSyntheticMedia: true, ...(publishAt ? { publishAt } : {}) },
 };
