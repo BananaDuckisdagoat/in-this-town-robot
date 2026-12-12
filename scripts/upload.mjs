@@ -5,9 +5,11 @@ import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'out');
-const meta = JSON.parse(fs.readFileSync(path.join(OUT, 'meta.json'), 'utf8'));
-const video = path.join(OUT, 'episode.mp4');
-const pubFile = path.join(ROOT, 'episodes/published.json');
+const WEEKLY = process.env.UPLOAD_KIND === 'weekly';
+const DIR = WEEKLY ? path.join(OUT, 'weekly') : OUT;
+const meta = JSON.parse(fs.readFileSync(path.join(DIR, 'meta.json'), 'utf8'));
+const video = path.join(DIR, WEEKLY ? 'weekly.mp4' : 'episode.mp4');
+const pubFile = path.join(ROOT, WEEKLY ? 'episodes/weekly.json' : 'episodes/published.json');
 const published = fs.existsSync(pubFile) ? JSON.parse(fs.readFileSync(pubFile, 'utf8')) : [];
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
@@ -63,5 +65,5 @@ for (let tries = 1; ; tries++) {
 }
 const v = await res.json();
 log(`Uploaded as PRIVATE: https://youtu.be/${v.id}  "${meta.title}"`);
-fs.writeFileSync(path.join(OUT, 'youtube.txt'), `https://studio.youtube.com/video/${v.id}/edit\n`);
+fs.writeFileSync(path.join(DIR, 'youtube.txt'), `https://studio.youtube.com/video/${v.id}/edit\n`);
 record(v.id, 'private');

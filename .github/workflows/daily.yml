@@ -2,7 +2,10 @@ name: Daily episode
 
 on:
   schedule:
-    - cron: '0 13 * * *'   # every day at 13:00 UTC (7 AM Chicago in winter)
+    # Times are UTC. Chicago winter time is UTC-6.
+    - cron: '0 13 * * *'   # 7 AM Chicago, every day
+    - cron: '0 18 * * *'   # 12 PM Chicago, boost period only
+    - cron: '0 0 * * *'    # 6 PM Chicago, boost period only
   workflow_dispatch:
     inputs:
       idea:
@@ -22,7 +25,25 @@ permissions:
 concurrency: daily-episode
 
 jobs:
+  # 3 Shorts a day until BOOST_UNTIL (repository variable, default 2027-01-02), then only the 7 AM one.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+    steps:
+      - id: g
+        env:
+          CRON: ${{ github.event.schedule }}
+          BOOST_UNTIL: ${{ vars.BOOST_UNTIL || '2027-01-02' }}
+        run: |
+          go=true
+          if [ -n "$CRON" ] && [ "$CRON" != "0 13 * * *" ] && [ "$(date -u +%F)" \> "$BOOST_UNTIL" ]; then go=false; fi
+          echo "Boost until $BOOST_UNTIL, cron '$CRON', run: $go"
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
   make:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -60,14 +81,14 @@ jobs:
           EPISODE_FILE: ${{ inputs.episode }}
         run: npm run make
 
-      - name: Keep the video on the run page (7 days)
+      - name: Keep the video on the run page (8 days, for the Sunday compilation)
         uses: actions/upload-artifact@v4
         with:
           name: episode-${{ github.run_number }}
           path: |
             out/episode.mp4
             out/meta.json
-          retention-days: 7
+          retention-days: 8
 
       - name: Upload to YouTube (Private)
         if: ${{ github.event_name == 'schedule' || inputs.upload }}
@@ -85,4 +106,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add episodes
           git diff --cached --quiet || git commit -m "Published: $(node -p "require('./out/meta.json').epTitle")"
+          git pull --rebase -q origin main
           git push
