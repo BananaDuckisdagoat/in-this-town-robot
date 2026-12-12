@@ -23,7 +23,7 @@ const eps = fs.readdirSync(IN).sort().map(d => path.join(IN, d))
   // only Shorts that really went to YouTube, each once
   .filter(e => e.meta.source !== 'bank' || published.some(p => p.file === e.meta.file && p.videoId))
   .filter((e, i, a) => a.findIndex(x => x.meta.epTitle === e.meta.epTitle) === i);
-if (eps.length < 2) { log(`Only ${eps.length} episode(s) found: no compilation this week.`); process.exit(3); }
+if (eps.length < 2) { log(`Only ${eps.length} episode(s) found: no compilation this week.`); process.exit(0); }
 log(`${eps.length} episodes this week`);
 
 const fmt = (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Chicago' });

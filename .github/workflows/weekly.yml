@@ -55,6 +55,7 @@ jobs:
         run: node scripts/weekly.mjs
 
       - name: Keep the video on the run page (7 days)
+        if: ${{ hashFiles('out/weekly/weekly.mp4') != '' }}
         uses: actions/upload-artifact@v4
         with:
           name: weekly-${{ github.run_number }}
@@ -64,7 +65,7 @@ jobs:
           retention-days: 7
 
       - name: Upload to YouTube (Private)
-        if: ${{ github.event_name == 'schedule' || inputs.upload }}
+        if: ${{ hashFiles('out/weekly/weekly.mp4') != '' && (github.event_name == 'schedule' || inputs.upload) }}
         env:
           UPLOAD_KIND: weekly
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -74,7 +75,7 @@ jobs:
         run: npm run upload
 
       - name: Remember what was published
-        if: ${{ github.event_name == 'schedule' || inputs.upload }}
+        if: ${{ hashFiles('out/weekly/weekly.mp4') != '' && (github.event_name == 'schedule' || inputs.upload) }}
         run: |
           git config user.name "in-this-town-robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
