@@ -7,5 +7,14 @@
   "source": "bank",
   "videoId": "XKw5qL-oIbk",
   "status": "private"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "In this town, being bored makes you invisible",
+  "rule": "Whenever you get bored, you turn invisible.",
+  "file": "002-bored-invisible.json",
+  "source": "bank",
+  "videoId": "bqqme8PqW7A",
+  "status": "private"
  }
 ]
