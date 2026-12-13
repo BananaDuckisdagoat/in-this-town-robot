@@ -16,5 +16,14 @@
   "source": "bank",
   "videoId": "bqqme8PqW7A",
   "status": "private"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "In this town, saying sorry makes you grow",
+  "rule": "Every time you say sorry, you grow taller.",
+  "file": "003-sorry-grow.json",
+  "source": "bank",
+  "videoId": "9wXr6AuTxdQ",
+  "status": "private"
  }
 ]
