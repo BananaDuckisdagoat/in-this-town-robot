@@ -2,7 +2,9 @@ name: Weekly compilation
 
 on:
   schedule:
-    - cron: '0 20 * * 0'   # Sundays at 20:00 UTC (2 PM Chicago)
+    # Due Sundays at 20:00 UTC (2 PM Chicago). Checked hourly on Sunday and Monday because GitHub
+    # schedules can start hours late or be skipped; scripts/gate.mjs makes it once.
+    - cron: '23 * * * 0,1'
   workflow_dispatch:
     inputs:
       upload:
@@ -17,7 +19,22 @@ permissions:
 concurrency: weekly-compilation
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.g.outputs.go }}
+      slot: ${{ steps.g.outputs.slot }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: g
+        env:
+          KIND: weekly
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: node scripts/gate.mjs >> "$GITHUB_OUTPUT"
+
   compile:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -68,6 +85,7 @@ jobs:
         if: ${{ hashFiles('out/weekly/weekly.mp4') != '' && (github.event_name == 'schedule' || inputs.upload) }}
         env:
           UPLOAD_KIND: weekly
+          SLOT: ${{ needs.gate.outputs.slot }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

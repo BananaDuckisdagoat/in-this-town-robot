@@ -15,7 +15,7 @@ const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
 function record(videoId, status) {
   published.push({ date: new Date().toISOString().slice(0, 10), title: meta.epTitle, rule: meta.rule,
-    file: meta.file, source: meta.source, videoId, status });
+    file: meta.file, source: meta.source, videoId, status, slot: process.env.SLOT || null });
   fs.writeFileSync(pubFile, JSON.stringify(published, null, 1) + '\n');
   if (meta.source !== 'bank' && meta.raw) {   // keep Gemini-written scripts so they can be re-filmed
     const dir = path.join(ROOT, 'episodes/written'); fs.mkdirSync(dir, { recursive: true });

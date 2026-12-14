@@ -2,10 +2,9 @@ name: Daily episode
 
 on:
   schedule:
-    # Times are UTC. Chicago winter time is UTC-6.
-    - cron: '0 13 * * *'   # 7 AM Chicago, every day
-    - cron: '0 18 * * *'   # 12 PM Chicago, boost period only
-    - cron: '0 0 * * *'    # 6 PM Chicago, boost period only
+    # GitHub often starts scheduled runs hours late or skips them, so the robot wakes every hour and
+    # scripts/gate.mjs makes any video slot that is due and not yet made (7 AM, 12 PM, 6 PM Chicago).
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       idea:
@@ -30,16 +29,15 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       go: ${{ steps.g.outputs.go }}
+      slot: ${{ steps.g.outputs.slot }}
     steps:
+      - uses: actions/checkout@v4
       - id: g
         env:
-          CRON: ${{ github.event.schedule }}
+          KIND: daily
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
           BOOST_UNTIL: ${{ vars.BOOST_UNTIL || '2027-01-02' }}
-        run: |
-          go=true
-          if [ -n "$CRON" ] && [ "$CRON" != "0 13 * * *" ] && [ "$(date -u +%F)" \> "$BOOST_UNTIL" ]; then go=false; fi
-          echo "Boost until $BOOST_UNTIL, cron '$CRON', run: $go"
-          echo "go=$go" >> "$GITHUB_OUTPUT"
+        run: node scripts/gate.mjs >> "$GITHUB_OUTPUT"
 
   make:
     needs: gate
@@ -48,6 +46,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -97,6 +97,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           MADE_FOR_KIDS: ${{ vars.MADE_FOR_KIDS }}
+          SLOT: ${{ needs.gate.outputs.slot }}
         run: npm run upload
 
       - name: Remember what was published
