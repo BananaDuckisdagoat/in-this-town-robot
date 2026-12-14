@@ -215,5 +215,36 @@
   "file": "010-storm-island.json",
   "reason": "From the bank",
   "stats": null
+ },
+ {
+  "date": "2026-12-14",
+  "videoId": "rUoa_nj69cM",
+  "slot": "daily-2026-12-14T18",
+  "title": "In Blocklands, monsters only chase you if you're scared",
+  "rule": "At night, the Gloomers only chase people who are scared.",
+  "premise": "At night, the Gloomers only chase people who are scared.",
+  "world": "blocklands",
+  "genre": "survival",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "blockland",
+   "mine",
+   "block_night"
+  ],
+  "effects": [],
+  "ending": "end",
+  "source": "bank",
+  "file": "011-blocklands-scared.json",
+  "reason": "From the bank",
+  "stats": null
  }
 ]

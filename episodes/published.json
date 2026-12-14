@@ -54,5 +54,15 @@
   "videoId": "ODYEA383qVY",
   "status": "private",
   "slot": "daily-2026-12-14T13"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "In Blocklands, monsters only chase you if you're scared",
+  "rule": "At night, the Gloomers only chase people who are scared.",
+  "file": "011-blocklands-scared.json",
+  "source": "bank",
+  "videoId": "rUoa_nj69cM",
+  "status": "private",
+  "slot": "daily-2026-12-14T18"
  }
 ]
