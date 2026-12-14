@@ -104,6 +104,7 @@ const FORMAT_TEXT = {
 const GENRE_TEXT = { comedy: 'comedy', mystery: 'mystery (clues, a culprit, a reveal)', competition: 'competition (a contest, a winner, stakes)', adventure: 'adventure (a quest, a discovery)', survival: 'survival (danger, limited time, teamwork)', social: 'social experiment (how people react to the rule)', horror: 'spooky but kid-friendly (no gore, more funny than scary)' };
 
 // ---------------------------------------------------------------- Gemini
+let thinkLow = process.env.GEMINI_THINKING !== 'default';   // low thinking = much faster; dropped if the model refuses it
 async function gemini(prompt, { json = true, temperature = 1 } = {}) {
   const key = process.env.GEMINI_API_KEY; if (!key) throw new Error('no GEMINI_API_KEY');
   const model = process.env.GEMINI_MODEL || 'gemini-flash-latest';
@@ -111,8 +112,10 @@ async function gemini(prompt, { json = true, temperature = 1 } = {}) {
   for (let tries = 1; tries <= 3; tries++) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { ...(json ? { responseMimeType: 'application/json' } : {}), temperature } }) });
-      const j = await r.json(); if (!r.ok) throw new Error(`${r.status} ${JSON.stringify(j).slice(0, 300)}`);
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { ...(json ? { responseMimeType: 'application/json' } : {}), temperature, ...(thinkLow ? { thinkingConfig: { thinkingLevel: 'low' } } : {}) } }) });
+      const j = await r.json();
+      if (r.status === 400 && thinkLow && /think/i.test(JSON.stringify(j))) { thinkLow = false; log('Model does not take thinkingLevel; using its default'); tries--; continue; }
+      if (!r.ok) throw new Error(`${r.status} ${JSON.stringify(j).slice(0, 300)}`);
       const text = j.candidates[0].content.parts.map(p => p.text || '').join('');
       if (!json) return text;
       const a = text.search(/[[{]/), b = Math.max(text.lastIndexOf('}'), text.lastIndexOf(']'));
@@ -200,23 +203,33 @@ export function checkScript(raw, plan, st) {
   return problems;
 }
 const reviewPrompt = (raw) => `You are a strict script editor for a kids' animated YouTube Short. Review this script JSON.
-Check: perfect grammar and punctuation in every line; the first line explains the rule clearly; the rule is shown visually; the problem is solved using the rule; the twist is surprising and uses the rule; every line is short and natural; nothing mean, scary-gory or unsafe; no real games, brands or people.
+These are INTENTIONAL channel trademarks, never ask to change them: Kai's "Huss... huss... huss..." entrance, the vine-boom reaction, the dramatic zoom, walking around and around someone, Milo being a dog with paws, playful made-up words.
+Only list real problems. Check: perfect grammar and punctuation in every line; the first line explains the rule clearly; the rule is shown visually; the problem is solved using the rule; the twist is surprising and uses the rule; every line is short and natural; nothing mean, scary-gory or unsafe; no real games, brands or people.
 Reply ONLY with JSON: {"pass": true|false, "score": 1-10, "problems": ["<specific fix>", ...]}
 Script: ${JSON.stringify(raw)}`;
 
+export function scrub(raw, st) {
+  const bad = (t) => banned(t, st).length > 0;
+  if (raw.youtube?.tags) raw.youtube.tags = raw.youtube.tags.filter(t => !bad(t));
+  if (raw.keywords) raw.keywords = raw.keywords.filter(t => !bad(t));
+  if (raw.youtube?.description) raw.youtube.description = raw.youtube.description.split(/\s+/).filter(w => !(w.startsWith('#') && bad(w.slice(1)))).join(' ');
+  return raw;
+}
 export async function writeEpisode(plan, pick, mem, st) {
   const idea = pick.idea;
   const brief = { ...idea, world: plan.world, genre: plan.genre, ending: plan.ending, series: plan.series ? { ...plan.series, name: plan.series.name || idea.seriesName } : null };
-  let raw, problems = [], review = null;
+  let raw, problems = [], review = null, reviewed = false;
   for (let round = 1; round <= 3; round++) {
     raw = await gemini(buildPrompt(mem.videos.map(v => v.rule), brief, { world: plan.world, fix: problems, castDb: mem.chars, avoidExtras: plan.avoidExtras }));
     raw.world = plan.world; raw.genre = plan.genre; raw.ending = plan.ending; raw.format = plan.format;
-    applyCharacterDb(raw, mem.chars);
-    problems = checkScript(raw, plan, st);
+    applyCharacterDb(raw, mem.chars); scrub(raw, st);
+    problems = checkScript(raw, plan, st);                 // hard rules: must pass
     if (!problems.length) {
+      if (reviewed) break;                                 // the editor gets one rewrite, not endless ones
       try { review = await gemini(reviewPrompt(raw), { temperature: .2 }); } catch (e) { review = { pass: true, score: null, problems: [], note: 'review unavailable: ' + e.message }; }
-      if (review.pass !== false && (review.score == null || review.score >= 7)) break;
-      problems = (review.problems || []).slice(0, 6);
+      reviewed = true;
+      if (review.pass !== false || (review.score ?? 10) >= 7) break;
+      problems = (review.problems || []).slice(0, 5);
     }
     log(`script round ${round} needs fixes:`, problems.join(' | '));
     if (round === 3) throw new Error('script still failed checks after 3 tries: ' + problems.join('; '));

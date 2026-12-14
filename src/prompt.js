@@ -41,7 +41,7 @@ Shape of every episode (35 to 55 seconds, 12 to 18 beats, 80 to 120 spoken words
 3. Include meme moments: Kai arrives with a "run_in" saying "Huss... huss... huss..." then his line; a "react" vine-boom close-up after a shocking line; a "zoom3" dramatic zoom before a big decision; "fx": ["circle"] on a "wide" where someone walks around and around a character.
 4. A problem or disaster where the rule matters ("disaster", "crowd", "hero"), solved cleverly using the rule.
 5. A warm moment ("sunset") then the last beat MUST be "twist". If the ending is "continued" the twist is a cliffhanger and the end card says TO BE CONTINUED; if the ending is "end" the twist is a punchline and the end card says THE END.
-Writing rules: perfect grammar and punctuation; short punchy lines (3 to 12 words); kid-friendly and kind; never name real games, brands or real people. Each line's "who" must be MILO, KAI, MAYOR, MOM, TOWN or an extra's id. Lines spoken by someone not in "cast" are voice-over (fine for Milo narrating). Milo has paws, not hands.
+Writing rules: perfect grammar and punctuation; short punchy lines (3 to 12 words); kid-friendly and kind; never name real games, brands or real people (not even in tags or keywords). Each line's "who" must be MILO, KAI, MAYOR, MOM, TOWN or an extra's id. Lines spoken by someone not in "cast" are voice-over (fine for Milo narrating). Milo has paws, not hands.
 Engine notes: "size" is a scale (1 = normal, 3 = giant, 0.4 = tiny). Use "sizeTo" with effect "grow" or "shrink" to animate. "cast[0]" is the focus of the shot. "place": "home" is indoors; "flood" is the street under water; "storm_edge" shows the purple storm wall closing in; "mine" is underground (its sky is always "cave"). Keep the same sizes for a character between beats unless an effect changes them. Use "music" to fit the mood: intro for the hook, town for normal life, storm/scary for trouble, hero for the rescue, warm for the sunset, twist for the end; magic when the rule triggers. The genre's own soundtrack and colour look are added automatically.
 Reply with ONLY the JSON object, no other text. Format:
 `;
@@ -54,7 +54,7 @@ export function buildPrompt(pastRules, idea, o = {}) {
     p += `\nWrite THIS idea: ${JSON.stringify({ title: idea.title, rule: idea.rule, premise: idea.premise, twist: idea.twist, visual: idea.visual })}.`;
     if (idea.genre) p += `\nGenre: ${idea.genre}.`;
     p += `\nEnding: "${idea.ending || 'continued'}".`;
-    if (idea.series) p += idea.series.new ? `\nThis is Part 1 of a ${idea.series.of}-part series called "${idea.series.name || idea.seriesName}". Milo's first line may say "Part 1".`
+    if (idea.series) p += idea.series.new ? `\nThis is Part 1 of a ${idea.series.of}-part series called "${idea.series.name || idea.seriesName}". Do not say "Part 1" in the lines.`
       : `\nThis is Part ${idea.series.part} of ${idea.series.of} of the series "${idea.series.name}". Story so far: ${idea.series.recap} Start with a one-line recap ("Last time, ...") right after the hook.`;
   } else p += idea ? `\nIdea for this episode: ${JSON.stringify(idea)}` : '\nInvent a fresh, surprising rule that kids would find funny.';
   const extras = Object.entries(o.castDb?.extras || {}).filter(([id]) => !(o.avoidExtras || []).includes(id)).slice(-8);
