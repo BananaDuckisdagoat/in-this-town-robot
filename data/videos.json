@@ -180,5 +180,40 @@
   "file": "005-yawn-night.json",
   "reason": "Made before Video Generator 3.0",
   "stats": null
+ },
+ {
+  "date": "2026-12-14",
+  "videoId": "ODYEA383qVY",
+  "slot": "daily-2026-12-14T13",
+  "title": "On this island, the storm chases whoever is winning",
+  "rule": "The storm always chases whoever is winning the match.",
+  "premise": "The storm always chases whoever is winning the match.",
+  "world": "storm_island",
+  "genre": "competition",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "TOWN",
+   "SPIKE"
+  ],
+  "extras": [
+   "SPIKE"
+  ],
+  "places": [
+   "island",
+   "storm_edge"
+  ],
+  "effects": [
+   "glow"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "010-storm-island.json",
+  "reason": "From the bank",
+  "stats": null
  }
 ]

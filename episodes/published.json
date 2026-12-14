@@ -44,5 +44,15 @@
   "videoId": "6-DOG6yPCkg",
   "status": "private",
   "slot": "daily-2026-12-14T00"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "On this island, the storm chases whoever is winning",
+  "rule": "The storm always chases whoever is winning the match.",
+  "file": "010-storm-island.json",
+  "source": "bank",
+  "videoId": "ODYEA383qVY",
+  "status": "private",
+  "slot": "daily-2026-12-14T13"
  }
 ]
