@@ -73,7 +73,7 @@ GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/Anton-Regular.ttf'), 'Anton'
 const spans = buildCaptions(ep, ep.keywords);
 const mouth = (who, tg) => { for (const b of ep.beats) for (const l of b.lines) { if (l.who !== who) continue; const a = b.start + l.st; if (tg >= a && tg < a + l.dur) { const e = envs[l.key]; return e[Math.min(e.length - 1, Math.floor((tg - a) * 30))] || 0; } } return 0; };
 const mp4 = path.join(OUT, 'episode.mp4'), rawMp4 = path.join(OUT, 'raw.mp4');
-const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', '30', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', rawMp4], { stdio: ['pipe', 'inherit', 'inherit'] });
+const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', '30', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-af', 'alimiter=limit=0.75:level=false', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', rawMp4], { stdio: ['pipe', 'inherit', 'inherit'] });
 const canvas = createCanvas(W, H), ctx = canvas.getContext('2d');
 const frames = Math.ceil(ep.total * 30); let bi = 0;
 for (let f = 0; f < frames; f++) {
@@ -92,7 +92,7 @@ let brandSec = 0;
 if (process.env.BRAND !== '0' && fs.existsSync(badge) && fs.existsSync(endcard)) {
   log('Adding channel badge and end card');
   const fb = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-i', rawMp4, '-i', badge, '-loop', '1', '-t', '3', '-i', endcard, '-f', 'lavfi', '-t', '3', '-i', 'anullsrc=r=48000:cl=stereo',
-    '-filter_complex', "[0:v][1:v]overlay=40:40:enable='gte(t,0.8)'[v0];[2:v]fps=30,format=yuv420p,zoompan=z='min(1.0+0.0015*on,1.12)':d=1:s=1080x1920:fps=30,fade=t=in:st=0:d=0.25[v1];[v0][0:a][v1][3:a]concat=n=2:v=1:a=1[v][a]",
+    '-filter_complex', "[0:v][1:v]overlay=40:40:enable='gte(t,0.8)'[v0];[2:v]fps=30,format=yuv420p,zoompan=z='min(1.0+0.0015*on,1.12)':d=1:s=1080x1920:fps=30,fade=t=in:st=0:d=0.25[v1];[v0][0:a][v1][3:a]concat=n=2:v=1:a=1[v][a0];[a0]alimiter=limit=0.75:level=false[a]",
     '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', mp4], { stdio: 'inherit' });
   await new Promise((r, j) => fb.on('close', c => c === 0 ? r() : j(new Error('ffmpeg branding failed ' + c))));
   brandSec = 3;
