@@ -25,5 +25,14 @@
   "source": "bank",
   "videoId": "9wXr6AuTxdQ",
   "status": "private"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "In this town, getting angry makes it rain on you",
+  "rule": "When you get angry, a little rain cloud follows you.",
+  "file": "004-angry-rain.json",
+  "source": "bank",
+  "videoId": "Im6f4D_0Fhk",
+  "status": "private"
  }
 ]
