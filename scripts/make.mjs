@@ -103,10 +103,12 @@ const BASE_TAGS = [...WORLD_TAGS, 'in this town', 'in this town shorts', 'in thi
   'cartoon', 'funny animation', 'funny shorts', 'story time', 'storytime', 'shorts', 'milo and kai', 'twist ending', 'plot twist',
   'what if', '3d animation', 'blocky animation', 'comedy', 'meme', 'viral shorts', 'weird town', 'superpower'];
 const kw = (ep.keywords || []).map(k => String(k).toLowerCase()).filter(k => k.length > 2);
+// YouTube counts a tag with a space as if it had quotes around it, and allows 500 characters in all.
+const tagChars = (a) => a.reduce((n, t) => n + t.length + (t.includes(' ') ? 2 : 0), 0) + Math.max(0, a.length - 1);
 const tags = [];
 for (const t of [...yt.tags, ...kw.slice(0, 4).map(k => `${{ storm_island: 'storm island', blocklands: 'blocklands' }[ep.world] || 'in this town'} ${k}`), ...BASE_TAGS, ...kw]) {
   const x = t.toLowerCase().replace(/[<>",#]/g, '').trim();
-  if (x && !tags.includes(x) && [...tags, x].join(',').length <= 450) tags.push(x);
+  if (x && x.length <= 30 && !tags.includes(x) && tagChars([...tags, x]) <= 470) tags.push(x);
 }
 const hashtags = ['shorts', { storm_island: 'stormisland', blocklands: 'blocklands' }[ep.world] || 'inthistown', 'animation', 'funny', 'plottwist', 'storytime', ...kw.slice(0, 2)].map(t => '#' + t.replace(/\s+/g, ''));
 const FOOTER = { storm_island: 'A new story every day! On Storm Island, every match has a strange new rule, and Milo and Kai always find out the hard way. Subscribe so you never miss what happens next. ⛈️',

@@ -38,6 +38,8 @@ if (!tok.ok) { console.error('Google sign-in failed:', tj.error, tj.error_descri
   tj.error === 'invalid_grant' ? '\nThe refresh token expired or was revoked. Make a new one (see README, step 4).' : ''); process.exit(1); }
 const auth = { authorization: `Bearer ${tj.access_token}` };
 
+// keep tags inside YouTube's 500-character limit (a tag with a space counts 2 extra for its quotes)
+{ const keep = []; let n = 0; for (const t of meta.tags || []) { const c = t.length + (t.includes(' ') ? 2 : 0) + (keep.length ? 1 : 0); if (t.length > 30 || n + c > 480) continue; keep.push(t); n += c; } meta.tags = keep; }
 const publishAt = process.env.PUBLISH_AT || '';   // optional ISO time: schedule instead of plain private
 const body = {
   snippet: { title: meta.title, description: meta.description, tags: meta.tags || [], categoryId: process.env.YT_CATEGORY || '1' },
