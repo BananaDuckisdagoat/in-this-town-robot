@@ -34,5 +34,15 @@
   "source": "bank",
   "videoId": "Im6f4D_0Fhk",
   "status": "private"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "In this town, every yawn makes the sun go down",
+  "rule": "Every time someone yawns, the sun sets.",
+  "file": "005-yawn-night.json",
+  "source": "bank",
+  "videoId": "6-DOG6yPCkg",
+  "status": "private",
+  "slot": "daily-2026-12-14T00"
  }
 ]
