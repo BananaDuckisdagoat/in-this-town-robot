@@ -7,6 +7,10 @@ on:
     - cron: '23 * * * 0,1'
   workflow_dispatch:
     inputs:
+      catch_up:
+        description: 'Make whatever scheduled video is due now (same as the hourly check)'
+        type: boolean
+        default: false
       upload:
         description: 'Upload to YouTube as Private'
         type: boolean
@@ -29,7 +33,7 @@ jobs:
       - id: g
         env:
           KIND: weekly
-          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' && !inputs.catch_up }}
         run: node scripts/gate.mjs >> "$GITHUB_OUTPUT"
 
   compile:

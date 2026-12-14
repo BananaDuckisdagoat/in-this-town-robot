@@ -7,6 +7,10 @@ on:
     - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
+      catch_up:
+        description: 'Make whatever scheduled video is due now (same as the hourly check)'
+        type: boolean
+        default: false
       idea:
         description: 'Optional idea for a new episode (needs GEMINI_API_KEY)'
         required: false
@@ -35,7 +39,7 @@ jobs:
       - id: g
         env:
           KIND: daily
-          MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+          MANUAL: ${{ github.event_name == 'workflow_dispatch' && !inputs.catch_up }}
           BOOST_UNTIL: ${{ vars.BOOST_UNTIL || '2027-01-02' }}
         run: node scripts/gate.mjs >> "$GITHUB_OUTPUT"
 
