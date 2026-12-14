@@ -2,6 +2,7 @@
 // Secrets (GitHub → Settings → Secrets → Actions): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
 import fs from 'node:fs';
 import path from 'node:path';
+import { remember } from '../src/brain.js';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'out');
@@ -67,3 +68,4 @@ const v = await res.json();
 log(`Uploaded as PRIVATE: https://youtu.be/${v.id}  "${meta.title}"`);
 fs.writeFileSync(path.join(DIR, 'youtube.txt'), `https://studio.youtube.com/video/${v.id}/edit\n`);
 record(v.id, 'private');
+if (!WEEKLY) { const m = remember(meta, v.id, process.env.SLOT); log(`Remembered in creative memory: ${m.world} / ${m.genre} / ${m.format}${m.series ? ` (series ${m.series} part ${m.part})` : ''}`); }

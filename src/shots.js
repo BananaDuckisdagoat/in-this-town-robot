@@ -1,7 +1,7 @@
 // Generic shot templates. Every beat of an episode names one; each builds scene + camera + light for local time t.
 import { Scene, Camera, Light, lightMix, T, RZ, S, PI, W, H, rgb, rng } from './engine.js';
 import { character, MILO, KAI, MAYOR, MOM, townsperson, extra } from './chars.js';
-import { street, park, school, indoor, hill, skyPainter, car, PROPS, tree } from './world.js';
+import { street, park, school, indoor, hill, island, blockland, mine, skyPainter, car, PROPS, tree } from './world.js';
 
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 export const ss = (a, b, t) => { const x = b !== a ? clamp((t - a) / (b - a)) : +(t >= a); return x * x * (3 - 2 * x); };
@@ -11,7 +11,7 @@ const blink = (t, seed = 0) => ((t + seed * 1.7) % 3.1) < .12 ? 1 : 0;
 const shakeAt = (t, amt, seed = 0) => amt > 0 ? [amt * Math.sin(t * 61 + seed) * Math.sin(t * 13.3), amt * Math.cos(t * 57 + seed * 2) * Math.sin(t * 11.1)] : [0, 0];
 
 export const SHOT_TYPES = ['hook', 'wide', 'talk', 'run_in', 'walk', 'crowd', 'reveal', 'react', 'zoom3', 'disaster', 'hero', 'sunset', 'indoor', 'prop', 'twist'];
-export const PLACES = ['street', 'park', 'school', 'home', 'hill', 'flood', 'night_street'];
+export const PLACES = ['street', 'park', 'school', 'home', 'hill', 'flood', 'night_street', 'island', 'storm_edge', 'blockland', 'mine', 'block_night'];
 export const MOODS = ['smile', 'grin', 'talk', 'shock', 'scared', 'angry', 'determined', 'worried', 'sad', 'smirk', 'laugh'];
 export const EFFECTS = ['none', 'grow', 'shrink', 'glow', 'float', 'vanish', 'appear', 'spin', 'tint', 'freeze', 'pop'];
 
@@ -25,6 +25,10 @@ const LIGHTS = {
   indoor: () => new Light({ sun: [-.6, -.8, .9], ambient: .5, diffuse: .55, tint: '#fff0d6', fog: '#e8d2a8', fogDensity: .02 }),
 };
 LIGHTS.black = LIGHTS.night;
+LIGHTS.blocky = () => new Light({ sun: [.55, -.5, .85], ambient: .46, diffuse: .65, tint: '#ffffff', fog: '#cfeaff', fogDensity: .01 });
+LIGHTS.cave = () => new Light({ sun: [.2, -.8, .6], ambient: .3, diffuse: .45, tint: '#ffcf9a', fog: '#1a120c', fogDensity: .05 });
+LIGHTS.island = () => new Light({ sun: [.5, -.4, .9], ambient: .48, diffuse: .62, tint: '#fff6e6', fog: '#bfe8ff', fogDensity: .008 });
+LIGHTS.storm_purple = () => new Light({ sun: [-.3, -.6, 1], ambient: .34, diffuse: .4, tint: '#c9a0ff', fog: '#5a2f8a', fogDensity: .026 });
 
 // ---------------------------------------------------------------- overlays
 function rainOv(amount, t, wind = -.25) {
@@ -63,11 +67,12 @@ function glitchOv(k, t) {
     for (let i = 0; i < 9; i++) { const y = r() * H, h = 20 + r() * 90, dx = (r() - .5) * 120 * k; try { ctx.drawImage(ctx.canvas, 0, y, W, h, dx, y, W, h); } catch (e) { } ctx.fillStyle = `rgba(${r() < .5 ? '255,0,90' : '0,255,255'},${.25 * k})`; ctx.fillRect(0, y, W, h * .3); }
   };
 }
-export function endCard(te) {
+export function endCard(te, ending = 'continued') {
   return (ctx) => {
     ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, H); const a = clamp(te / .15);
     ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-    for (const [txt, y, size, c] of [['TO BE', H * .43, 120, '255,255,255'], ['CONTINUED...', H * .52, 150, '64,247,255']]) {
+    const lines = ending === 'end' ? [['THE', H * .43, 120, '255,255,255'], ['END', H * .52, 170, '255,210,63']] : [['TO BE', H * .43, 120, '255,255,255'], ['CONTINUED...', H * .52, 150, '64,247,255']];
+    for (const [txt, y, size, c] of lines) {
       ctx.font = `${size}px Anton, Impact, sans-serif`; const gl = 10 * (1 - a) * Math.sin(te * 90);
       for (const [dx, cc] of [[gl, '255,0,102'], [-gl, '0,255,255'], [0, c]]) { ctx.fillStyle = `rgba(${cc},${a})`; ctx.fillText(txt, W / 2 + dx, y); }
     }
@@ -85,6 +90,11 @@ function buildPlace(sc, place, t, sky, o = {}) {
     case 'hill': return hill(sc, t);
     case 'flood': street(sc, t, { lights }); sc.ground = '#2f6fb0'; sc.water = { level: .9, t, color: '#2f6fb0' }; return 0;
     case 'night_street': street(sc, t, { lights: true }); return 0;
+    case 'island': island(sc, t); return 0;
+    case 'blockland': blockland(sc, t); return 0;
+    case 'block_night': blockland(sc, t, { night: true }); return 0;
+    case 'mine': mine(sc, t); return 0;
+    case 'storm_edge': island(sc, t, { storm: 40 + Math.min(t, 6) * 1.4, cx: 0, cy: 60 }); return 0;
     default: street(sc, t, { lights, nearTrees: o.nearTrees }); return 0;
   }
 }
@@ -191,7 +201,7 @@ const SHOTS = {
     const sc = new Scene(); const sky = b.sky; buildPlace(sc, b.place, t, sky);
     const lay = layout(b.cast, 1.6, -3.4, t, d); lay.forEach(L => L.pose = { headPitch: .1, armR: null });
     drawCast(sc, lay, t, d, cx, () => -.15);
-    if (b.place !== 'home' && b.place !== 'hill' && b.place !== 'flood') { crowd(sc, t, 7, -3.9, .33, 2); car(sc, -12 + t * 5, -1.5, '#d63031'); car(sc, 14 - t * 4, 1.5, '#0984e3', PI); }
+    if (b.place !== 'home' && b.place !== 'hill' && b.place !== 'flood') { crowd(sc, t, 7, -3.9, .33, 2); if (!['island', 'storm_edge', 'blockland', 'block_night', 'mine'].includes(b.place)) { car(sc, -12 + t * 5, -1.5, '#d63031'); car(sc, 14 - t * 4, 1.5, '#0984e3', PI); } }
     const f = lay[0]; if ((b.fx || []).includes('circle')) { const an = t * 2.4; character(sc, townsperson(6), f.x + Math.cos(an) * (1 + f.s * .6), f.y + Math.sin(an) * (.7 + f.s * .3), 0, an + PI, .55 * Math.max(.6, Math.min(1.4, f.s * .5)), { walk: 1, phase: t * 10, expr: 'smile', headPitch: -.5, blink: blink(t, 30) }); }
     propIn(sc, b, f.x + 1.5 * f.s + 1, f.y - 1, t);
     const k = ss(0, d, t), s = Math.max(1, f.s), hz = headZ(f.s);
@@ -340,7 +350,7 @@ const SHOTS = {
     const end = ss(endT, endT + .05, t); const gl = t > endT - .25 && t < endT ? 1 : 0;
     let sh = 0; for (const z of st) if (t > z && t < z + .12) sh = 12;
     const pts = [cam.proj([f.x, f.y, hz * .6])]; const at = f.c.at ?? d * .3;
-    return { sc, cam, light: LIGHTS[sky](), sky: skyPainter(sky, t + 25), ov: combine(weatherOv(b, t), sparkles(pts, f.c.effect && f.c.effect !== 'none' ? ss(at, at + .3, t) - ss(at + 1.2, at + 1.8, t) : 0, t, [.7, 1, .4]), vignette(t > st[0] ? .6 : .35), glitchOv(gl, t), end >= 1 ? endCard(t - endT) : null), shake: shakeAt(t, sh) };
+    return { sc, cam, light: LIGHTS[sky](), sky: skyPainter(sky, t + 25), ov: combine(weatherOv(b, t), sparkles(pts, f.c.effect && f.c.effect !== 'none' ? ss(at, at + .3, t) - ss(at + 1.2, at + 1.8, t) : 0, t, [.7, 1, .4]), vignette(t > st[0] ? .6 : .35), glitchOv(gl, t), end >= 1 ? endCard(t - endT, cx && cx.ep && cx.ep.ending) : null), shake: shakeAt(t, sh) };
   },
 };
 
@@ -350,10 +360,30 @@ function weatherOv(b, t) {
   return null;
 }
 
+// Genre looks: a colour grade and vignette drawn under the captions, and how hard the camera shakes.
+export const GENRE_LOOK = {
+  competition: { tint: 'rgba(255,60,200,.10)', mode: 'soft-light', vig: .35, shake: 1.3 },
+  mystery: { tint: 'rgba(40,120,170,.22)', mode: 'multiply', vig: .55, shake: .8 },
+  comedy: { tint: 'rgba(255,220,120,.12)', mode: 'soft-light', vig: .15, shake: 1 },
+  horror: { tint: 'rgba(60,70,140,.30)', mode: 'multiply', vig: .7, shake: 1.2 },
+  survival: { tint: 'rgba(255,150,60,.12)', mode: 'soft-light', vig: .45, shake: 1.2 },
+  adventure: { tint: 'rgba(255,200,90,.14)', mode: 'soft-light', vig: .3, shake: 1.1 },
+  social: { tint: 'rgba(120,255,200,.08)', mode: 'soft-light', vig: .25, shake: 1 },
+};
+const vigCache = {};
+function gradeOv(look) {
+  return (ctx) => {
+    ctx.save(); ctx.globalCompositeOperation = look.mode; ctx.fillStyle = look.tint; ctx.fillRect(0, 0, W, H); ctx.restore();
+    let g = vigCache[look.vig]; if (!g) { g = vigCache[look.vig] = ctx.createRadialGradient(W / 2, H * .45, H * .25, W / 2, H * .45, H * .75); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${look.vig})`); }
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  };
+}
 export function renderBeat(ctx, b, t, cx, renderFn) {
   const f = SHOTS[b.shot] || SHOTS.talk;
   const r = f(t, b.dur, cx, b);
   let ov = r.ov;
+  const look = cx.ep && GENRE_LOOK[cx.ep.genre];
+  if (look) { ov = combine(gradeOv(look), ov); if (r.shake) r.shake = r.shake.map(v => v * look.shake); }
   const fade = b.flashAt != null ? 1 - ss(b.flashAt, b.flashAt + .3, t) : 0;
   if (fade > 0 && t >= b.flashAt) ov = combine(ov, flashFill(fade));
   renderFn(ctx, r.sc, r.cam, r.light, r.sky, ov, r.shake);

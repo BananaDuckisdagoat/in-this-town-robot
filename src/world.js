@@ -109,8 +109,123 @@ export function hill(sc, t = 0) {
   return 2.5;
 }
 
+// ---------------------------------------------------------------- Storm Island (original battle-royale-style world)
+export function palm(sc, x, y, t = 0, s = 1) {
+  const sw = .08 * Math.sin(t * 1.3 + x);
+  for (let i = 0; i < 5; i++) sc.box(T(x + i * .12 * s, y, (.45 + i * .9) * s).mul(RY(.12)), [.38 * s, .38 * s, .95 * s], i % 2 ? '#a0703a' : '#8a5e2e');
+  const top = T(x + .6 * s, y, 4.6 * s).mul(RX(sw));
+  for (let k = 0; k < 6; k++) sc.box(top.mul(RZ(k * PI / 3)).mul(T(1.1 * s, 0, -.25 * s)).mul(RY(.35)), [2.2 * s, .7 * s, .12 * s], k % 2 ? '#2fa84f' : '#3cc45e');
+  sc.box(top, [.5 * s, .5 * s, .4 * s], '#6b4a20');
+}
+export function hut(sc, x, y, color = '#c98a4b', roof = '#3b7dd8', yaw = 0) {
+  const b = T(x, y, 0).mul(RZ(yaw));
+  sc.box(b.mul(T(0, 0, 1.4)), [4, 3.4, 2.8], color);
+  sc.box(b.mul(T(0, 0, 3.05)), [4.6, 4, .5], roof); sc.box(b.mul(T(0, 0, 3.5)), [3.2, 2.6, .4], roof);
+  sc.box(b.mul(T(-.8, -1.71, .9)), [.9, .05, 1.8], '#5a3a1c'); sc.box(b.mul(T(1, -1.71, 1.8)), [.9, .05, .7], '#7fd3ff');
+}
+export function rock(sc, x, y, s = 1, c = '#8d8f94') { sc.box(T(x, y, .35 * s).mul(RZ(x * 1.3)), [1.4 * s, 1.1 * s, .7 * s], c); sc.box(T(x + .2 * s, y, .8 * s).mul(RZ(x)), [.8 * s, .7 * s, .4 * s], '#a3a5aa'); }
+export function stormWall(sc, cx, cy, r, t = 0, h = 40) {
+  const n = 40;
+  for (let i = 0; i < n; i++) {
+    const a0 = i / n * 2 * PI, a1 = (i + 1) / n * 2 * PI, p = (a, z) => [cx + r * Math.cos(a), cy + r * Math.sin(a), z];
+    const fl = .5 + .1 * Math.sin(t * 3 + i);
+    sc.quad([p(a0, 0), p(a1, 0), p(a1, h), p(a0, h)], i % 2 ? '#a24bff' : '#c46bff', { kind: 'e', alpha: fl, layer: 2 });
+  }
+}
+export function island(sc, t = 0, o = {}) {
+  sc.ground = '#2b8fd6';
+  sc.decal(-70, -70, 70, 70, '#2b8fd6', .002);
+  sc.decal(-46, -40, 46, 46, '#f1dca0', .004); sc.decal(-42, -36, 42, 42, '#57b947', .006);
+  sc.decal(-14, -3, 14, 3, '#d9c08a', .008); sc.decal(-3, -30, 3, 30, '#d9c08a', .008);
+  const r = rng(5);
+  for (let i = 0; i < 26; i++) { const x = (r() - .5) * 80, y = 6 + r() * 34; if (Math.abs(x) < 4) continue; palm(sc, x, y, t, .8 + r() * .5); }
+  for (const [x, y] of [[-30, -12], [32, -16], [-40, -2], [40, 4]]) palm(sc, x, y, t, 1);
+  hut(sc, -9, 11, '#c98a4b', '#3b7dd8'); hut(sc, 9, 13, '#e3c07a', '#e85d3a', .3); hut(sc, 22, 9, '#b9d6e8', '#7a52c7', -.2); hut(sc, -24, 12, '#efd1a6', '#2fa84f', .2);
+  for (const [x, y, s] of [[-6, 6, 1], [14, 5, .8], [-18, 4, 1.2], [26, 18, 1.4], [-30, 20, 1]]) rock(sc, x, y, s);
+  sc.box(T(-17, 22, 4), [.3, .3, 8], '#7b4a22'); sc.box(T(-17, 22, 8.2), [3, 3, .4], '#a0703a'); sc.box(T(-17, 22, 9.4), [3.2, 3.2, .3], '#e85d3a');
+  if (o.storm != null) stormWall(sc, o.cx ?? 0, o.cy ?? 14, o.storm, t);
+}
+
+// ---------------------------------------------------------------- Blocklands (original blocky survival world)
+const GRASS = '#5cb83c', DIRT = '#8a5a34', STONE = '#7d7f86', LEAF = ['#2f9a3a', '#3aae46'], LOG = '#6e4a2a';
+export function cubeTree(sc, x, y, s = 1) {
+  sc.box(T(x, y, 1.5 * s), [.9 * s, .9 * s, 3 * s], LOG);
+  sc.box(T(x, y, 3.4 * s), [3 * s, 3 * s, 1.6 * s], LEAF[0]); sc.box(T(x, y, 4.6 * s), [1.8 * s, 1.8 * s, 1 * s], LEAF[1]);
+}
+function column(sc, x, y, w, h, top = GRASS) {
+  if (h > .6) sc.box(T(x, y, (h - .5) / 2), [w, w, h - .5], h > 3 ? STONE : DIRT);
+  sc.box(T(x, y, h - .25), [w, w, .5], top);
+}
+export function blockland(sc, t = 0, o = {}) {
+  sc.ground = GRASS;
+  sc.decal(-70, -2.2, 70, 2.2, '#b08a57', .006);                                     // dirt path
+  for (let x = -70; x < 70; x += 2) if ((x / 2) % 3 === 0) sc.decal(x, -2.2, x + 2, -1.2, '#9c7748', .008);
+  const r = rng(21), hgt = (x, y) => Math.max(0, Math.round(1.5 + 1.6 * Math.sin(x * .09 + 1) + 1.4 * Math.cos(y * .13 + x * .05) + (y - 10) * .09));
+  for (let x = -48; x <= 48; x += 4) for (let y = 10; y <= 42; y += 4) { const h = hgt(x, y); if (h > 0) column(sc, x, y, 4, h * 1.1, h > 4 ? '#eef3f5' : GRASS); }
+  for (let x = -48; x <= 48; x += 4) for (const y of [-14, -18]) { const h = Math.round(1 + r() * 2); column(sc, x, y, 4, h); }
+  for (let i = 0; i < 14; i++) { const x = -44 + i * 6.5 + r() * 2, y = 6 + r() * 3; if (Math.abs(x) > 3) cubeTree(sc, x, y, .8 + r() * .4); }
+  for (const [x, y] of [[-26, -9], [24, -8]]) cubeTree(sc, x, y, 1);
+  sc.box(T(16, 9.5, 1.5), [3, .4, 3], '#1a1410');                                    // mine entrance
+  for (const dx of [-1.7, 1.7]) sc.box(T(16 + dx, 9.6, 1.6), [.4, .5, 3.2], LOG); sc.box(T(16, 9.6, 3.2), [3.8, .5, .4], LOG);
+  sc.box(T(-12, 9, 1.25), [5, 4, 2.5], '#9b9ea6'); sc.box(T(-12, 9, 2.75), [5.4, 4.4, .5], LOG);  // cobble hut
+  sc.box(T(-13, 6.99, .9), [1, .05, 1.8], '#6b3e1f'); sc.box(T(-10.6, 6.99, 1.5), [.9, .05, .8], '#bfe6ff');
+  for (let i = 0; i < 10; i++) { const x = (r() - .5) * 40, y = 3 + r() * 3; sc.box(T(x, y, .2), [.15, .15, .4], '#3a8a2a'); sc.box(T(x, y, .45), [.3, .3, .2], ['#ff5d5d', '#ffd23f', '#7fd3ff'][i % 3]); }
+  if (o.night) { for (const [x, y] of [[-9, 5], [7, 6], [12, 4.5], [-15, 6.5]]) PROPS.gloomer(sc, x, y, 1, t + x); }
+}
+export function mine(sc, t = 0) {
+  sc.ground = '#55565c';
+  sc.decal(-30, -.9, 30, -.6, '#6e4a2a', .008); sc.decal(-30, .6, 30, .9, '#6e4a2a', .008);
+  for (let x = -30; x < 30; x += 1.5) sc.decal(x, -1, x + .35, 1, '#4a3420', .007);
+  const r = rng(9);
+  for (let x = -24; x <= 24; x += 2) for (let z = 1; z <= 9; z += 2) {
+    const k = r(), c = k < .06 ? 'crystal' : k < .11 ? 'gold' : null;
+    sc.box(T(x, 7, z), [2, 2, 2], [STONE, '#6f7178', '#868891'][(x + z) & 1 ? 1 : (k * 3) | 0]);
+    if (c === 'crystal') { sc.box(T(x, 5.98, z), [.8, .05, .8], '#3ef7ff', { emissive: true, bias: .03 }); sc.glow([x, 5.7, z], 1.2, '#3ef7ff', .4); }
+    if (c === 'gold') { sc.box(T(x + .3, 5.98, z - .2), [.5, .05, .5], '#ffd23f', { emissive: true, bias: .03 }); sc.box(T(x - .4, 5.98, z + .3), [.4, .05, .4], '#ffd23f', { emissive: true, bias: .03 }); }
+  }
+  for (const sx of [-1, 1]) for (let y = -6; y <= 6; y += 2) for (let z = 1; z <= 9; z += 2) sc.box(T(sx * 26, y, z), [2, 2, 2], STONE);
+  for (const x of [-12, -4, 4, 12]) { sc.box(T(x, 5.9, 3.2), [.2, .2, .8], LOG); sc.box(T(x, 5.9, 3.7), [.25, .25, .25], '#ffb347', { emissive: true }); sc.glow([x, 5.6, 3.8], 2.4 + .2 * Math.sin(t * 9 + x), '#ffb347', .45); }
+  for (const x of [-18, 18]) { sc.box(T(x, 4, 2.5), [.6, .6, 5], LOG); sc.box(T(x, 0, 5.2), [.6, 8.6, .6], LOG); }
+}
+
 // ---------------------------------------------------------------- props Claude can put in a scene
 export const PROPS = {
+  gloomer(sc, x, y, s = 1, t = 0) {
+    const hop = Math.abs(Math.sin(t * 3)) * .4, b = T(x, y, hop).mul(S(s)).mul(RZ(Math.sin(t) * .3));
+    sc.box(b.mul(T(0, 0, .55)), [1, 1, 1.1], '#2b2440'); sc.box(b.mul(T(0, 0, 1.15)), [1.1, 1.1, .12], '#3d3360');
+    for (const dx of [-.22, .22]) { sc.box(b.mul(T(dx, -.51, .7)), [.2, .02, .14], '#b6ff3b', { emissive: true, bias: .03 }); }
+    sc.box(b.mul(T(0, -.51, .42)), [.4, .02, .06], '#141414', { bias: .03 }); sc.glow(b.ap([0, -.6, .7]), .7, '#b6ff3b', .35);
+  },
+  pickaxe(sc, x, y, s = 1, t = 0) {
+    const b = T(x, y, 1).mul(S(s)).mul(RY(.4 + .3 * Math.sin(t * 2)));
+    sc.box(b, [.12, .12, 1.6], LOG); sc.box(b.mul(T(0, 0, .8)).mul(RY(PI / 2)), [.18, .14, 1.2], '#3ef7ff', { emissive: true }); sc.glow(b.ap([0, 0, .8]), .7, '#3ef7ff', .3);
+  },
+  crystal(sc, x, y, s = 1, t = 0) {
+    const b = T(x, y, 0).mul(S(s));
+    sc.box(b.mul(T(0, 0, .5)), [1, 1, 1], STONE);
+    for (const [dx, dz, h] of [[0, .9, .9], [.25, .8, .6], [-.25, .75, .5]]) sc.box(b.mul(T(dx, 0, dz + h / 2)).mul(RY(dx)), [.22, .22, h], '#3ef7ff', { emissive: true });
+    sc.glow(b.ap([0, 0, 1.3]), 1.4 * s, '#3ef7ff', .45 + .15 * Math.sin(t * 4));
+  },
+  workbench(sc, x, y, s = 1) {
+    const b = T(x, y, 0).mul(S(s));
+    sc.box(b.mul(T(0, 0, .5)), [1.2, 1.2, 1], '#a0703a'); sc.box(b.mul(T(0, 0, 1.03)), [1.24, 1.24, .08], '#c98a4b');
+    for (const [dx, dy] of [[-.3, -.3], [.3, .3], [.3, -.3]]) sc.box(b.mul(T(dx, dy, 1.1)), [.18, .18, .08], '#6e4a2a');
+    sc.box(b.mul(T(0, -.61, .5)), [.5, .02, .4], '#6e4a2a', { bias: .02 });
+  },
+
+  chest(sc, x, y, s = 1, t = 0) {
+    const b = T(x, y, 0).mul(S(s)); const open = .5 + .5 * Math.sin(Math.min(t, 1.2) * 1.3);
+    sc.box(b.mul(T(0, 0, .35)), [1.2, .7, .7], '#8a5a24'); sc.box(b.mul(T(0, 0, .35)), [1.24, .74, .12], '#f1c40f'); sc.box(b.mul(T(0, -.37, .45)), [.18, .04, .22], '#f1c40f');
+    sc.box(b.mul(T(0, .35, .7)).mul(RX(-open * 1.1)).mul(T(0, -.35, .12)), [1.2, .7, .24], '#9c6a2c');
+    sc.glow(b.ap([0, 0, 1.1]), 1.3 * s, '#ffd84a', .55 + .2 * Math.sin(t * 8));
+    for (let i = 0; i < 6; i++) sc.glow(b.ap([.5 * Math.cos(i + t * 2), .3 * Math.sin(i + t * 2), 1 + ((t * .8 + i / 6) % 1) * 1.4]), .12, '#fff3a0', .9);
+  },
+  blimp(sc, x, y, s = 1, t = 0) {
+    const b = T(x + 2 - t * 1.2, y + 50, 19).mul(S(s * 2.6));
+    sc.box(b, [7, 2.4, 2.4], '#f2f2f2'); sc.box(b, [7.2, 2.5, .5], '#3b7dd8'); sc.box(b.mul(T(-3.8, 0, 0)), [.8, 1.6, 1.6], '#e85d3a'); sc.box(b.mul(T(3.7, 0, .4)), [.4, .2, 2.6], '#e85d3a');
+    sc.box(b.mul(T(0, 0, -1.8)), [2.4, 1.2, .9], '#5a3a1c'); sc.box(b.mul(T(0, -.61, -1.8)), [1.8, .02, .4], '#7fd3ff', { emissive: true });
+  },
+
   dog(sc, x, y, s = 1, t = 0) {
     const b = T(x, y, 0).mul(S(s)); const wag = Math.sin(t * 14) * .5;
     sc.box(b.mul(T(0, 0, .45)), [.9, .4, .4], '#c68642'); for (const dx of [-.3, .3]) for (const dy of [-.12, .12]) sc.box(b.mul(T(dx, dy, .15)), [.12, .12, .3], '#c68642');
@@ -145,6 +260,10 @@ export const PROP_NAMES = Object.keys(PROPS);
 
 // ---------------------------------------------------------------- skies
 const SKIES = {
+  blocky: [['#5aa9ff', '#cfeaff'], [1, 1, 1, .95], 'square', '#cfeaff'],
+  cave: [['#120d0a', '#2a1f18'], null, null, '#2a1f18'],
+  island: [['#38a8ff', '#c4ecff'], [1, 1, 1, .95], 'sun', '#9fdcff'],
+  storm_purple: [['#24104a', '#9a4be0'], [.55, .4, .75, .8], null, '#9a4be0'],
   day: [['#4aa8ff', '#bfe6ff'], [1, 1, 1, .95], 'sun', '#bfe6ff'],
   storm: [['#1c2330', '#4a5566'], [.22, .25, .3, .95], null, '#4a5566'],
   sunset: [['#ff7e5f', '#ffd194'], [1, .85, .75, .9], 'low', '#ffd194'],
@@ -167,10 +286,10 @@ export function skyPainter(kind, t = 0) {
     if (kind === 'night') for (const [sx, sy, r] of STARS) { ctx.fillStyle = `rgba(255,255,240,${.4 + .4 * Math.sin(t * 3 + sx)})`; ctx.fillRect(((sx + pan * .1) % W + W) % W, hy - 1300 + sy * 1250, r, r); }
     if (sun) {
       const sx = (((W * .72 + pan * .2) % (W + 600)) + W + 600) % (W + 600) - 100;
-      const sy = sun === 'sun' ? hy - 700 : sun === 'moon' ? hy - 900 : hy - 230;
-      const c = sun === 'sun' ? [1, .93, .5] : sun === 'moon' ? [.95, .95, 1] : [1, .75, .4];
+      const sy = sun === 'sun' || sun === 'square' ? hy - 700 : sun === 'moon' ? hy - 900 : hy - 230;
+      const c = sun === 'sun' || sun === 'square' ? [1, .93, .5] : sun === 'moon' ? [.95, .95, 1] : [1, .75, .4];
       for (const [r, a] of [[330, .12], [220, .2], [150, .35]]) { const gr = ctx.createRadialGradient(sx, sy, 0, sx, sy, r); gr.addColorStop(0, rgb(c, a)); gr.addColorStop(1, rgb(c, 0)); ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(sx, sy, r, 0, 2 * PI); ctx.fill(); }
-      ctx.fillStyle = rgb(c); ctx.beginPath(); ctx.arc(sx, sy, sun === 'moon' ? 70 : 95, 0, 2 * PI); ctx.fill();
+      ctx.fillStyle = rgb(c); ctx.beginPath(); if (sun === 'square') ctx.rect(sx - 85, sy - 85, 170, 170); else ctx.arc(sx, sy, sun === 'moon' ? 70 : 95, 0, 2 * PI); ctx.fill();
     }
     if (cloud) {
       ctx.fillStyle = rgb(cloud, cloud[3]);

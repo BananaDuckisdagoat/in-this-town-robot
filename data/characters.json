@@ -1,0 +1,10 @@
+{
+ "_help": "Character database. Main cast is fixed. Extras that the brain invents are saved here after upload, so they keep the same look and voice when they come back.",
+ "main": {
+  "MILO": { "name": "Milo", "look": "a crowned shiba dog in pixel sunglasses, a black hoodie with glowing cyan trim and a gold chain", "personality": "the narrator; kind, clever, calm, secretly a bit of a show-off", "voice": "male" },
+  "KAI": { "name": "Kai", "look": "a blocky kid in a purple hoodie, glasses and lime headphones", "personality": "Milo's best friend; funny, loud, dramatic, always running late", "voice": "male" },
+  "MAYOR": { "name": "The Mayor", "look": "tall, top hat, sash", "personality": "pompous but means well", "voice": "male" },
+  "MOM": { "name": "Mom", "look": "Milo's mom", "personality": "warm, sharp, unimpressed by chaos", "voice": "female" }
+ },
+ "extras": {}
+}

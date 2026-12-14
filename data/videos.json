@@ -1,0 +1,184 @@
+[
+ {
+  "date": "2026-12-12",
+  "videoId": "XKw5qL-oIbk",
+  "slot": null,
+  "title": "In this town, every laugh makes you float",
+  "rule": "Every time you laugh, you float into the sky.",
+  "premise": "Every time you laugh, you float into the sky.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "TOWN",
+   "KAI",
+   "MOM",
+   "MAYOR",
+   "CLOWN"
+  ],
+  "extras": [
+   "CLOWN"
+  ],
+  "places": [
+   "street",
+   "home",
+   "flood",
+   "hill"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "001-laugh-float.json",
+  "reason": "Made before Video Generator 3.0",
+  "stats": null
+ },
+ {
+  "date": "2026-12-13",
+  "videoId": "bqqme8PqW7A",
+  "slot": null,
+  "title": "In this town, being bored makes you invisible",
+  "rule": "Whenever you get bored, you turn invisible.",
+  "premise": "Whenever you get bored, you turn invisible.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MOM",
+   "KAI",
+   "TOWN",
+   "MAYOR"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "home",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "vanish",
+   "appear"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "002-bored-invisible.json",
+  "reason": "Made before Video Generator 3.0",
+  "stats": null
+ },
+ {
+  "date": "2026-12-13",
+  "videoId": "9wXr6AuTxdQ",
+  "slot": null,
+  "title": "In this town, saying sorry makes you grow",
+  "rule": "Every time you say sorry, you grow taller.",
+  "premise": "Every time you say sorry, you grow taller.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MOM",
+   "KAI",
+   "MAYOR",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "flood",
+   "hill"
+  ],
+  "effects": [
+   "grow"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "003-sorry-grow.json",
+  "reason": "Made before Video Generator 3.0",
+  "stats": null
+ },
+ {
+  "date": "2026-12-14",
+  "videoId": "Im6f4D_0Fhk",
+  "slot": null,
+  "title": "In this town, getting angry makes it rain on you",
+  "rule": "When you get angry, a little rain cloud follows you.",
+  "premise": "When you get angry, a little rain cloud follows you.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "MOM",
+   "TOWN",
+   "MAYOR"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "home",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "tint"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "004-angry-rain.json",
+  "reason": "Made before Video Generator 3.0",
+  "stats": null
+ },
+ {
+  "date": "2026-12-14",
+  "videoId": "6-DOG6yPCkg",
+  "slot": "daily-2026-12-14T00",
+  "title": "In this town, every yawn makes the sun go down",
+  "rule": "Every time someone yawns, the sun sets.",
+  "premise": "Every time someone yawns, the sun sets.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "TOWN",
+   "MAYOR",
+   "MOM"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "school",
+   "night_street",
+   "home",
+   "hill"
+  ],
+  "effects": [],
+  "ending": "continued",
+  "source": "bank",
+  "file": "005-yawn-night.json",
+  "reason": "Made before Video Generator 3.0",
+  "stats": null
+ }
+]

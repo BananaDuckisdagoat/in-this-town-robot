@@ -49,3 +49,13 @@ test film (download it from the run page under *Artifacts*). You can also type a
 - Made for kids: off by default. To change it, add a repository **variable** `MADE_FOR_KIDS` = `true`.
 - To change the time, edit the `cron` line in `.github/workflows/daily.yml` (it is in UTC).
 - Run locally: `npm ci`, put the two model files in `models/`, have ffmpeg installed, then `npm run make`.
+
+## Video Generator 3.0
+
+- **Worlds:** the Town, Storm Island (battle-royale style) and Blocklands (blocky survival). All original designs; real game names are blocked by the checks.
+- **studio.json:** the 14-day targets (proven/fresh/experiment mix, series/standalone/experimental formats, world and genre shares), cooldowns, the duplicate threshold, quality limits, banned names, and `queue` (bank files to film before the brain writes new ones).
+- **Brain (src/brain.js):** plans each slot by whatever is furthest behind its target, asks Gemini for 5 ideas, blocks any idea too close to an old video (Gemini embeddings plus word overlap), picks the best with a written reason, writes the script, checks it and has it reviewed, rewriting up to 3 times.
+- **Creative memory (data/):** `videos.json` (every upload with world, genre, format, series, characters, places, effects, reason), `vectors.json`, `series.json`, `characters.json` (recurring guests keep their look and voice). Saved after each successful upload.
+- **Genres:** each genre has its own soundtrack set, tempo, key and colour look; every video gets its own key and tempo.
+- **Quality checks (scripts/qc.mjs):** length, 1080x1920 with sound, loudness, clipping, black screens, frozen picture, banned names. A failed check stops the upload; the next hourly check makes a new video.
+- Run the workflow by hand with **write_new** ticked to test the brain.

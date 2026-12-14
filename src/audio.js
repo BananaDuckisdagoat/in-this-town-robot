@@ -1,11 +1,11 @@
 // Original soundtrack + sound design + dialogue mix, synthesized from scratch (port of the Python version).
 export const SR = 48000;
-const BPM = 120, BEAT = 60 / BPM;
+let BPM = 120, BEAT = 60 / BPM, TRANS = 0;
 let seed = 7;
 const rand = () => { seed ^= seed << 13; seed >>>= 0; seed ^= seed >> 17; seed ^= seed << 5; seed >>>= 0; return seed / 4294967296; };
 const uni = (a, b) => a + (b - a) * rand();
 const gauss = () => { const u = rand() || 1e-9, v = rand(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
-const note = (n) => 440 * 2 ** ((n - 69) / 12);
+const note = (n) => 440 * 2 ** ((n + TRANS - 69) / 12);
 const N = (d) => Math.max(1, Math.round(d * SR));
 const z = (d) => new Float32Array(N(d));
 
@@ -80,6 +80,42 @@ const CUES = {
   warm(d) { const o = z(d); const prog = [[48, 55, 64], [45, 52, 60], [41, 48, 57], [43, 50, 59]], bar = d / 4; prog.forEach((ch, k) => { place(o, pad([...ch, ch[2] + 12], bar + .3, 1600, .3), k * bar, .16); for (let i = 0; i < 4; i++) place(o, pluck(ch[2] + 12 + [0, 3, 7, 12][i], .5, 2500), k * bar + i * bar / 4, .06); }); return o; },
   twist(d) { const o = z(d); const gd = Math.min(3.6, d * .6); const x = sweep(gd, t => 40 * 2 ** (t / gd * 2)); tanh(x, 2); const nz = lp(noise(gd), 300); for (let i = 0; i < x.length; i++) x[i] = (x[i] * .5 + nz[i] * .2) * (i / x.length) ** .7; place(o, x, .4, .45); const bt = Math.max(1, d - 1.6), bd = d - bt; const br = z(bd); for (const n of [28, 35, 40, 43]) { const a = saw(note(n), bd), b = saw(note(n), bd, .006); for (let i = 0; i < br.length; i++) br[i] += (a[i] + b[i]) / 8; } const brr = envMul(tanh(lp(br, 700), 3), adsr(br.length, .04, .4, .7, .5)); place(o, brr, bt, .75); place(o, impact(2), bt, 1); return o; },
 };
+// Genre score sets: extra cues, plus how each genre re-maps the everyday cues.
+Object.assign(CUES, {
+  compete(d) { const o = z(d); const prog = [[45, [57, 60, 64]], [41, [53, 57, 60]], [48, [55, 60, 64]], [43, [55, 59, 62]]], bar = BEAT * 4;
+    for (let k = 0; k <= d / bar; k++) { const [r, ch] = prog[k % 4];
+      for (let i = 0; i < 4; i++) { place(o, kick(.35, 160, 45), k * bar + i * BEAT, .95); place(o, hat(.05, i % 2 === 1), k * bar + i * BEAT + BEAT / 2, .22); }
+      for (let i = 0; i < 8; i++) { const st = envMul(lp(supersaw(note(ch[i % 3] + 12), BEAT / 2 * .6), 3500), adsr(N(BEAT / 2 * .6), .002, .08, .3, .05)); place(o, st, k * bar + i * BEAT / 2 + BEAT / 4, .12); place(o, bass(r, BEAT / 2 * .8, 800, 2), k * bar + i * BEAT / 2 + BEAT / 4, .3); }
+      if (k % 2) place(o, clap(), k * bar + BEAT * 3, .5); }
+    place(o, riser(Math.min(d, 2.5), 300, 6000), Math.max(0, d - 2.5), .25); return o; },
+  mystery(d) { const o = z(d); const seq = [45, 52, 48, 52, 45, 53, 48, 51], st = BEAT / 2;
+    place(o, pad([45, 48, 52, 55], d, 900, .8), 0, .18); place(o, drone(33, d, 160), 0, .3);
+    for (let i = 0; i < d / st; i++) { place(o, pluck(seq[i % 8] + 12, .15, 1800), i * st, .14); if (i % 2 === 0) place(o, mul(hp(noise(.015), 5000), t => Math.exp(-t * 300)), i * st, .2); }
+    for (let i = 0; i < d / (BEAT * 4); i++) place(o, mul(lp(add(sine(note(76), 1.4), sine(note(83), 1.4)), 3000), t => Math.exp(-t * 2.5)), i * BEAT * 4 + BEAT * 3, .06);
+    return o; },
+  comedy(d) { const o = z(d); const prog = [[48, [60, 64, 67]], [43, [59, 62, 67]], [45, [60, 64, 69]], [43, [59, 62, 65]]], bar = BEAT * 4;
+    for (let k = 0; k <= d / bar; k++) { const [r, ch] = prog[k % 4];
+      for (let i = 0; i < 4; i++) { place(o, bass(i % 2 ? r + 7 : r, BEAT * .35, 900, 1.2), k * bar + i * BEAT, .38); place(o, pluck(ch[(i + k) % 3] + 12, .12, 4000), k * bar + i * BEAT + BEAT / 2, .12); }
+      const mel = [ch[2] + 12, ch[1] + 12, ch[2] + 12, ch[0] + 19]; mel.forEach((n, i) => place(o, envMul(lp(add(sq(note(n), .14), mul(sine(note(n) * 2, .14), .5)), 3000), adsr(N(.14), .003, .05, .4, .03)), k * bar + i * BEAT * .75 + BEAT * .25, .09));
+      place(o, clap(.12), k * bar + BEAT * 1.5, .25); place(o, clap(.12), k * bar + BEAT * 3.5, .25); }
+    return o; },
+  adventure(d) { const o = z(d); const prog = [[45, [57, 60, 64]], [41, [57, 60, 65]], [43, [55, 59, 62]], [40, [55, 59, 64]]], bar = BEAT * 4;
+    for (let k = 0; k <= d / bar; k++) { const [r, ch] = prog[k % 4];
+      place(o, pad([...ch, ch[0] + 12], bar, 2500, .2), k * bar, .2); place(o, brass(ch.map(n => n + 12), bar * .5, .06), k * bar, .14);
+      for (let i = 0; i < 4; i++) { place(o, tom(i % 2 ? 80 : 60, .5), k * bar + i * BEAT, .5); place(o, bass(r - 12, BEAT * .9, 600, 1.4), k * bar + i * BEAT, .3); }
+      for (let i = 0; i < 8; i++) place(o, pluck([ch[0], ch[1], ch[2], ch[1]][i % 4] + 24, .12, 5000), k * bar + i * BEAT / 2, .05); }
+    return o; },
+});
+export const GENRE_SOUND = {
+  competition: { bpm: 128, map: { town: 'compete', resolve: 'compete' } },
+  mystery: { bpm: 96, map: { town: 'mystery', intro: 'mystery', magic: 'mystery' } },
+  comedy: { bpm: 124, map: { town: 'comedy', resolve: 'comedy' } },
+  horror: { bpm: 84, map: { town: 'scary', intro: 'scary', warm: 'mystery', resolve: 'mystery' } },
+  survival: { bpm: 112, map: { town: 'adventure', storm_in: 'storm' } },
+  adventure: { bpm: 116, map: { town: 'adventure', resolve: 'adventure' } },
+  social: { bpm: 110, map: { town: 'mystery', resolve: 'comedy' } },
+};
+const hashStr = (s) => { let h = 2166136261; for (const ch of String(s)) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 export const CUE_NAMES = Object.keys(CUES);
 const CUE_GAIN = { intro: .9, town: .75, storm_in: 1, storm: .95, scary: .9, hero: .95, resolve: .9, magic: .9, warm: .8, twist: 1 };
 
@@ -169,10 +205,14 @@ export function beatSfx(b) {
 
 // ---------------------------------------------------------------- full mix → stereo Float32 at 48 kHz
 export function mix(ep, voices, progress) {
-  seed = 7;
+  // every episode gets its own key, tempo and random seed; the genre picks the score set
+  const h = hashStr(ep.title), gs = GENRE_SOUND[ep.genre] || null;
+  seed = (h % 100000) + 7; TRANS = ep.genre ? (h % 7) - 3 : 0;
+  BPM = ep.genre ? (gs ? gs.bpm : 120) + ((h >> 8) % 9) - 4 : 120; BEAT = 60 / BPM;
   const n = N(ep.total + .5); const music = new Float32Array(n), fx = new Float32Array(n), dia = new Float32Array(n), amb = new Float32Array(n);
   const groups = []; for (const b of ep.beats) { const g = groups[groups.length - 1]; if (g && g[0] === b.music) g[2] = b.start + b.dur; else groups.push([b.music, b.start, b.start + b.dur]); }
   groups.forEach(([cue, a, bb], i) => {
+    cue = (gs && gs.map[cue]) || cue;
     const x = CUES[cue](bb - a + .3); const g = CUE_GAIN[cue] || .8; const fade = N(.25);
     for (let k = 0; k < x.length; k++) { let e = g; if (k < fade && !['storm_in', 'hero', 'scary', 'twist'].includes(cue)) e *= k / fade; if (k > x.length - fade) e *= (x.length - k) / fade; x[k] *= e; }
     place(music, x, a); progress && progress(.1 + .5 * (i + 1) / groups.length);

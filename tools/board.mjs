@@ -1,0 +1,11 @@
+import fs from 'fs';
+import { createCanvas } from '@napi-rs/canvas';
+import { render, W, H } from '../src/engine.js';
+import { renderBeat } from '../src/shots.js';
+import { normalize, timeline } from '../src/episode.js';
+const ep = normalize(JSON.parse(fs.readFileSync(process.argv[2], 'utf8')));
+timeline(ep, k => { const [b, l] = k.split('_').map(Number); return .4 + ep.beats[b].lines[l].text.length * .055; });
+const n = ep.beats.length, cols = 7, sw = 216, sh = 384, out = createCanvas(cols * sw, Math.ceil(n / cols) * sh), o = out.getContext('2d');
+const c = createCanvas(W, H), ctx = c.getContext('2d');
+ep.beats.forEach((b, i) => { const t = b.dur * (+process.argv[3] || .6); renderBeat(ctx, b, t, { tg: b.start + t, ep, mouth: () => 0 }, render); o.drawImage(c, (i % cols) * sw, ((i / cols) | 0) * sh, sw, sh); });
+fs.writeFileSync('/tmp/board.png', out.toBuffer('image/png'));

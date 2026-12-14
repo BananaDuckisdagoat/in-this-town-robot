@@ -54,7 +54,8 @@ const chapters = [{ t: 0, name: 'Intro' }]; let t = dur(parts[0]);
 eps.forEach((e, i) => {
   const p = path.join(OUT, `p${String(i + 1).padStart(3, '0')}.mp4`);
   log(`Widescreen ${i + 1}/${eps.length}: ${e.meta.epTitle}`);
-  ff(['-i', e.mp4, '-filter_complex',
+  const keep = e.meta.branded ? ['-t', String(dur(e.mp4) - e.meta.branded)] : [];   // drop each Short's end card
+  ff([...keep, '-i', e.mp4, '-filter_complex',
     '[0:v]split[a][b];[a]scale=1920:-2,crop=1920:1080,boxblur=30:3,eq=brightness=-0.12[bg];' +
     '[b]scale=-2:1080[fg];[bg][fg]overlay=(W-w)/2:0,fade=t=in:st=0:d=0.3[v];[0:a]afade=t=in:st=0:d=0.2[a2]',
     '-map', '[v]', '-map', '[a2]', ...ENC, p]);

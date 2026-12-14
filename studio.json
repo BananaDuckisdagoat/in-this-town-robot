@@ -1,0 +1,67 @@
+{
+  "_help": "Studio settings for Video Generator 3.0. Percentages are targets for each 14-day cycle; the robot picks whatever is furthest behind its target.",
+  "queue": [
+    "010",
+    "011"
+  ],
+  "_queue": "Bank files to film next, in order, before the brain writes new ones. Remove a name to skip it.",
+  "cycleDays": 14,
+  "cycleStart": "2026-12-14",
+  "mix": {
+    "proven": 50,
+    "fresh": 30,
+    "experiment": 20
+  },
+  "formats": {
+    "series": 40,
+    "standalone": 40,
+    "experimental": 20
+  },
+  "worlds": {
+    "town": 50,
+    "storm_island": 25,
+    "blocklands": 25
+  },
+  "genres": {
+    "comedy": 30,
+    "mystery": 15,
+    "competition": 15,
+    "adventure": 15,
+    "survival": 10,
+    "social": 10,
+    "horror": 5
+  },
+  "cooldownDays": {
+    "effect": 2,
+    "extra": 3,
+    "genreRepeat": 1
+  },
+  "ideasPerVideo": 5,
+  "similarityBlock": 0.86,
+  "wordOverlapBlock": 0.6,
+  "maxActiveSeries": 2,
+  "seriesLength": [
+    3,
+    5
+  ],
+  "qc": {
+    "minSeconds": 20,
+    "maxSeconds": 80,
+    "minLufs": -26,
+    "maxLufs": -9,
+    "maxBlackSeconds": 1.5,
+    "maxFrozenSeconds": 5
+  },
+  "bannedWords": [
+    "fortnite",
+    "roblox",
+    "minecraft",
+    "creeper",
+    "robux",
+    "v-bucks",
+    "vbucks",
+    "steve",
+    "herobrine",
+    "battle bus"
+  ]
+}

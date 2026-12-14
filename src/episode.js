@@ -27,7 +27,7 @@ const clean = (s, n = 160) => String(s ?? '').replace(/[<>]/g, '').replace(/\s+/
 
 // Make whatever came back from Claude (or the editor) safe and complete.
 export function normalize(raw) {
-  const ep = { title: clean(raw.title, 90) || 'In this town...', rule: clean(raw.rule, 140), extras: [], beats: [] };
+  const ep = { title: clean(raw.title, 90) || 'In this town...', rule: clean(raw.rule, 140), extras: [], beats: [], ending: raw.ending === 'end' ? 'end' : 'continued', genre: ['competition', 'mystery', 'comedy', 'horror', 'survival', 'adventure', 'social'].includes(raw.genre) ? raw.genre : null, world: clean(raw.world, 20) || null };
   ep.youtube = { title: clean(raw.youtube?.title || raw.title, 95), description: clean(raw.youtube?.description, 600), tags: (raw.youtube?.tags || []).map(t => clean(t, 30)).filter(Boolean).slice(0, 12) };
   ep.keywords = (raw.keywords || []).map(k => clean(k, 20).toUpperCase()).filter(Boolean).slice(0, 16);
   for (const e of (raw.extras || []).slice(0, 3)) {
@@ -45,6 +45,8 @@ export function normalize(raw) {
       cast: [], lines: [],
     };
     if (beat.place === 'home') beat.sky = 'indoor';
+    if (beat.place === 'mine') beat.sky = 'cave';
+    if (beat.sky === 'cave' && beat.place !== 'mine') beat.sky = 'night';
     if (beat.place !== 'home' && beat.sky === 'indoor') beat.sky = 'day';
     for (const c of (b.cast || []).slice(0, 4)) {
       const id = clean(c.id || c, 12).toUpperCase(); if (!ids.has(id) || id === 'TOWN' || beat.cast.some(x => x.id === id)) continue;

@@ -17,6 +17,10 @@ on:
       episode:
         description: 'Optional bank file to film, for example 003'
         required: false
+      write_new:
+        description: 'Skip the queue and let the 3.0 brain write a brand-new episode'
+        type: boolean
+        default: false
       upload:
         description: 'Upload to YouTube as Private'
         type: boolean
@@ -83,6 +87,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           EPISODE_IDEA: ${{ inputs.idea }}
           EPISODE_FILE: ${{ inputs.episode }}
+          FORCE_BRAIN: ${{ inputs.write_new && '1' || '' }}
         run: npm run make
 
       - name: Keep the video on the run page (8 days, for the Sunday compilation)
@@ -92,6 +97,7 @@ jobs:
           path: |
             out/episode.mp4
             out/meta.json
+            out/qc.json
           retention-days: 8
 
       - name: Upload to YouTube (Private)
@@ -109,7 +115,7 @@ jobs:
         run: |
           git config user.name "in-this-town-robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add episodes
+          git add episodes data
           git diff --cached --quiet || git commit -m "Published: $(node -p "require('./out/meta.json').epTitle")"
           git pull --rebase -q origin main
           git push

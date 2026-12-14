@@ -9,7 +9,9 @@ import { normalize, timeline, voiceFor } from '../src/episode.js';
 import { mix, envelope, SR } from '../src/audio.js';
 import { buildCaptions, drawCaptions } from '../src/captions.js';
 import { loadTTS, speak } from '../src/tts-node.js';
-import { buildPrompt } from '../src/prompt.js';
+import { buildPrompt, WORLDS } from '../src/prompt.js';
+import { brainWrite, studio, worldOf } from '../src/brain.js';
+import { runQC } from './qc.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'out'); fs.mkdirSync(OUT, { recursive: true });
@@ -34,17 +36,27 @@ async function writeWithGemini() {
   }
   return null;
 }
-function fromBank() {
+function fromBank(only) {
   const dir = path.join(ROOT, 'episodes/bank'); const used = new Set(published.map(p => p.file));
   const files = fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort();
   const want = process.env.EPISODE_FILE;
-  const f = want ? files.find(x => x === want || x.startsWith(want)) : files.find(x => !used.has(x)); if (!f) return null;
+  const f = want ? files.find(x => x === want || x.startsWith(want))
+    : only ? only.map(q => files.find(x => x.startsWith(q) && !used.has(x))).find(Boolean) : files.find(x => !used.has(x));
+  if (!f) return null;
   return { raw: JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')), source: 'bank', file: f };
 }
+async function fromBrain() {
+  if (!process.env.GEMINI_API_KEY || process.env.BRAIN === '0') return null;
+  try { return await brainWrite(process.env.EPISODE_IDEA || ''); } catch (e) { log('Brain failed:', e.message); return null; }
+}
 
-const pick = (process.env.USE_BANK_FIRST !== '0' && fromBank()) || await writeWithGemini() || fromBank();
+// Order: a bank file you asked for → the studio queue (studio.json) → the 3.0 brain → any unused bank file → plain Gemini.
+const st = studio();
+const pick = (process.env.EPISODE_FILE && fromBank()) || (process.env.FORCE_BRAIN !== '1' && fromBank(st.queue || [])) || (process.env.USE_BANK_FIRST === '1' && fromBank())
+  || await fromBrain() || fromBank() || await writeWithGemini();
 if (!pick) { log('No episode left in the bank and no GEMINI_API_KEY. Add episodes to episodes/bank.'); process.exit(2); }
 const ep = normalize(pick.raw);
+ep.world = worldOf(pick.raw); if (!ep.genre && pick.raw.genre) ep.genre = pick.raw.genre;
 log('Episode:', ep.title, `(${pick.source})`);
 
 await loadTTS(MODEL, VOICES);
@@ -60,8 +72,8 @@ log('Audio mixed');
 GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/Anton-Regular.ttf'), 'Anton');
 const spans = buildCaptions(ep, ep.keywords);
 const mouth = (who, tg) => { for (const b of ep.beats) for (const l of b.lines) { if (l.who !== who) continue; const a = b.start + l.st; if (tg >= a && tg < a + l.dur) { const e = envs[l.key]; return e[Math.min(e.length - 1, Math.floor((tg - a) * 30))] || 0; } } return 0; };
-const mp4 = path.join(OUT, 'episode.mp4');
-const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', '30', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', mp4], { stdio: ['pipe', 'inherit', 'inherit'] });
+const mp4 = path.join(OUT, 'episode.mp4'), rawMp4 = path.join(OUT, 'raw.mp4');
+const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${W}x${H}`, '-r', '30', '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', rawMp4], { stdio: ['pipe', 'inherit', 'inherit'] });
 const canvas = createCanvas(W, H), ctx = canvas.getContext('2d');
 const frames = Math.ceil(ep.total * 30); let bi = 0;
 for (let f = 0; f < frames; f++) {
@@ -74,20 +86,39 @@ for (let f = 0; f < frames; f++) {
   if (f % 300 === 0) log(`Filming ${f}/${frames}`);
 }
 ff.stdin.end(); await new Promise((r, j) => ff.on('close', c => c === 0 ? r() : j(new Error('ffmpeg failed ' + c))));
+// Channel branding: corner badge from 0.8 s, then a 3-second Subscribe end card (brand/*.png; BRAND=0 turns it off).
+const badge = path.join(ROOT, 'brand/badge.png'), endcard = path.join(ROOT, 'brand/endcard.png');
+let brandSec = 0;
+if (process.env.BRAND !== '0' && fs.existsSync(badge) && fs.existsSync(endcard)) {
+  log('Adding channel badge and end card');
+  const fb = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-i', rawMp4, '-i', badge, '-loop', '1', '-t', '3', '-i', endcard, '-f', 'lavfi', '-t', '3', '-i', 'anullsrc=r=48000:cl=stereo',
+    '-filter_complex', "[0:v][1:v]overlay=40:40:enable='gte(t,0.8)'[v0];[2:v]fps=30,format=yuv420p,zoompan=z='min(1.0+0.0015*on,1.12)':d=1:s=1080x1920:fps=30,fade=t=in:st=0:d=0.25[v1];[v0][0:a][v1][3:a]concat=n=2:v=1:a=1[v][a]",
+    '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', mp4], { stdio: 'inherit' });
+  await new Promise((r, j) => fb.on('close', c => c === 0 ? r() : j(new Error('ffmpeg branding failed ' + c))));
+  brandSec = 3;
+} else fs.renameSync(rawMp4, mp4);
 const yt = ep.youtube;
-const BASE_TAGS = ['in this town', 'in this town shorts', 'in this town meme', 'animation', 'animated story', 'animated shorts',
+const WORLD_TAGS = { town: ['weird town', 'town rules'], storm_island: ['battle royale animation', 'storm island', 'gaming animation', 'island story', 'last one standing'], blocklands: ['blocky survival', 'blocklands', 'block world', 'gaming animation', 'cave story'] }[ep.world] || [];
+const BASE_TAGS = [...WORLD_TAGS, 'in this town', 'in this town shorts', 'in this town meme', 'animation', 'animated story', 'animated shorts',
   'cartoon', 'funny animation', 'funny shorts', 'story time', 'storytime', 'shorts', 'milo and kai', 'twist ending', 'plot twist',
   'what if', '3d animation', 'blocky animation', 'comedy', 'meme', 'viral shorts', 'weird town', 'superpower'];
 const kw = (ep.keywords || []).map(k => String(k).toLowerCase()).filter(k => k.length > 2);
 const tags = [];
-for (const t of [...yt.tags, ...kw.slice(0, 4).map(k => `in this town ${k}`), ...BASE_TAGS, ...kw]) {
+for (const t of [...yt.tags, ...kw.slice(0, 4).map(k => `${{ storm_island: 'storm island', blocklands: 'blocklands' }[ep.world] || 'in this town'} ${k}`), ...BASE_TAGS, ...kw]) {
   const x = t.toLowerCase().replace(/[<>",#]/g, '').trim();
   if (x && !tags.includes(x) && [...tags, x].join(',').length <= 450) tags.push(x);
 }
-const hashtags = ['shorts', 'inthistown', 'animation', 'funny', 'plottwist', 'storytime', ...kw.slice(0, 2)].map(t => '#' + t.replace(/\s+/g, ''));
-const FOOTER = 'A new episode every day! In this town, every day has a strange new rule, and Milo and Kai always find out the hard way. Subscribe so you never miss what happens next. 🏘️';
-const meta = { title: (yt.title || ep.title).slice(0, 100), description: ((yt.description || ep.rule).replace(/\s*#\S+/g, '').trim() + '\n\n' + FOOTER + '\n\n' + hashtags.join(' ')).slice(0, 4900), tags, rule: ep.rule, epTitle: ep.title, source: pick.source, file: pick.file || null, raw: pick.raw, seconds: +ep.total.toFixed(1) };
+const hashtags = ['shorts', { storm_island: 'stormisland', blocklands: 'blocklands' }[ep.world] || 'inthistown', 'animation', 'funny', 'plottwist', 'storytime', ...kw.slice(0, 2)].map(t => '#' + t.replace(/\s+/g, ''));
+const FOOTER = { storm_island: 'A new story every day! On Storm Island, every match has a strange new rule, and Milo and Kai always find out the hard way. Subscribe so you never miss what happens next. ⛈️',
+  blocklands: 'A new story every day! In Blocklands, every day has a strange new rule, and Milo and Kai always find out the hard way. Subscribe so you never miss what happens next. ⛏️' }[ep.world]
+  || 'A new episode every day! In this town, every day has a strange new rule, and Milo and Kai always find out the hard way. Subscribe so you never miss what happens next. 🏘️';
+const meta = { title: (yt.title || ep.title).slice(0, 100), description: ((yt.description || ep.rule).replace(/\s*#\S+/g, '').trim() + '\n\n' + FOOTER + '\n\n' + hashtags.join(' ')).slice(0, 4900), tags, rule: ep.rule, epTitle: ep.title, source: pick.source, file: pick.file || null, raw: pick.raw, world: ep.world, genre: ep.genre, brain: pick.brain || null, seconds: +(ep.total + brandSec).toFixed(1), branded: brandSec };
 fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));
+// Quality control before anything is uploaded: length, loudness, black screens, frozen picture, banned names.
+const qc = await runQC(mp4, meta, st.qc || {}, st.bannedWords || []);
+fs.writeFileSync(path.join(OUT, 'qc.json'), JSON.stringify(qc, null, 2));
+for (const c of qc.checks) log(`QC ${c.ok ? 'pass' : 'FAIL'}: ${c.name}: ${c.detail}`);
+if (!qc.ok) { log('Quality check failed, so this video will NOT be uploaded.'); process.exit(3); }
 log('Done:', mp4, fs.statSync(mp4).size, 'bytes');
 
 function writeWav(p, L, R) {

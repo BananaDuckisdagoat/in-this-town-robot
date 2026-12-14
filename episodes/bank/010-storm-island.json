@@ -1,0 +1,357 @@
+{
+ "title": "On this island, the storm chases whoever is winning",
+ "rule": "The storm always chases whoever is winning the match.",
+ "keywords": [
+  "STORM",
+  "WINNING",
+  "CROWN",
+  "CHEST",
+  "LOSING",
+  "ISLAND",
+  "RUN",
+  "GOLDEN",
+  "VICTORY"
+ ],
+ "youtube": {
+  "title": "On this island, the storm chases the WINNER \u26c8\ufe0f #shorts",
+  "description": "On Storm Island, the storm doesn't shrink. It hunts whoever is winning. So Kai just grabbed the golden crown... Watch till the end!",
+  "tags": [
+   "battle royale story",
+   "storm island",
+   "animation"
+  ]
+ },
+ "extras": [
+  {
+   "id": "SPIKE",
+   "name": "Spike",
+   "look": "spiky",
+   "shirt": "#e85d3a",
+   "voice": "male"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "island",
+   "sky": "island",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "On this island, the storm always chases whoever is winning."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "island",
+   "sky": "island",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "smirk"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "So every match, everybody tries really hard to be second."
+    }
+   ],
+   "fx": [
+    "circle"
+   ],
+   "prop": {
+    "name": "blimp",
+    "size": 1
+   }
+  },
+  {
+   "shot": "run_in",
+   "place": "island",
+   "sky": "island",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss..."
+    },
+    {
+     "who": "KAI",
+     "text": "Milo! I found a golden chest!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "island",
+   "sky": "island",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "grin"
+    },
+    {
+     "id": "MILO",
+     "mood": "worried"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "There is a victory crown inside!"
+    },
+    {
+     "who": "MILO",
+     "text": "Kai, do not touch it."
+    }
+   ],
+   "prop": {
+    "name": "chest",
+    "size": 1.4
+   }
+  },
+  {
+   "shot": "react",
+   "place": "island",
+   "sky": "island",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "shock",
+     "effect": "glow",
+     "color": "#ffd23f",
+     "at": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Too late. It looks great on me."
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "And then the storm turned around... and came for Kai."
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "scared"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Run! The storm is coming!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "worried"
+    },
+    {
+     "id": "SPIKE",
+     "mood": "angry"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Spike, do you want a free crown?"
+    },
+    {
+     "who": "SPIKE",
+     "text": "No way. Keep it, winner."
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "determined"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Then we make the storm think we are losing."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "island",
+   "sky": "storm_purple",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "KAI",
+     "mood": "laugh"
+    },
+    {
+     "id": "MILO",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Everybody! Trip! Fall! Miss every jump!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "island",
+   "sky": "island",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "laugh"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Oops! Ouch! I am so bad at this!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "island",
+   "sky": "island",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "grin"
+    },
+    {
+     "id": "KAI",
+     "mood": "grin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Look. The storm is totally confused."
+    },
+    {
+     "who": "KAI",
+     "text": "We are winning by losing!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "island",
+   "sky": "sunset",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO"
+    },
+    {
+     "id": "KAI"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Best match ever."
+    },
+    {
+     "who": "MILO",
+     "text": "Nobody won. That is the best part."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "island",
+   "sky": "sunset",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "MILO",
+     "mood": "shock",
+     "effect": "glow",
+     "color": "#c46bff",
+     "at": 1.4
+    },
+    {
+     "id": "KAI",
+     "mood": "shock"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Milo... why is the storm looking at you?"
+    },
+    {
+     "who": "MILO",
+     "text": "Because I am the best at losing!"
+    }
+   ]
+  }
+ ],
+ "world": "storm_island",
+ "genre": "competition",
+ "format": "standalone",
+ "ending": "continued"
+}
