@@ -246,5 +246,41 @@
   "file": "011-blocklands-scared.json",
   "reason": "From the bank",
   "stats": null
+ },
+ {
+  "date": "2026-12-15",
+  "videoId": "rcxnfJrzzZc",
+  "slot": "daily-2026-12-15T13",
+  "title": "In this town, liars glow bright red",
+  "rule": "Every time you tell a lie, you glow bright red.",
+  "premise": "Every time you tell a lie, you glow bright red.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "MOM",
+   "MAYOR",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "home",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "glow"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "006-lie-glow.json",
+  "reason": "From the bank",
+  "stats": null
  }
 ]

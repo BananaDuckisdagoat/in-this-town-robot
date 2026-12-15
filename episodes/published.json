@@ -64,5 +64,15 @@
   "videoId": "rUoa_nj69cM",
   "status": "private",
   "slot": "daily-2026-12-14T18"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "In this town, liars glow bright red",
+  "rule": "Every time you tell a lie, you glow bright red.",
+  "file": "006-lie-glow.json",
+  "source": "bank",
+  "videoId": "rcxnfJrzzZc",
+  "status": "private",
+  "slot": "daily-2026-12-15T13"
  }
 ]
