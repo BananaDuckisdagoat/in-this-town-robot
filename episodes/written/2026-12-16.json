@@ -1,44 +1,61 @@
 {
- "title": "In this town, footprints reveal your biggest secret.",
- "rule": "Every step you take stamps a glowing icon of your deepest secret onto the ground.",
+ "title": "On this island, whatever item you drop falls as a giant.",
+ "rule": "Discarding any inventory item causes a gigantic, ten-times-scaled version of it to crash down from the clouds above.",
  "keywords": [
-  "TOWN",
-  "FOOTPRINTS",
-  "SECRET",
-  "SMASHED",
-  "GLOWING",
-  "CLOSET",
-  "CHEST"
+  "ISLAND",
+  "DROP",
+  "SKY",
+  "GIANT",
+  "CHEST",
+  "STORM",
+  "CLIMB",
+  "ORBIT"
  ],
  "youtube": {
-  "title": "When your footsteps reveal your secrets! 👣 (Part 1) #shorts",
-  "description": "In this town, every step exposes what you hide most. Who smashed the school bell? #animation #mystery #3d",
+  "title": "When Dropping Items Spawns GIANTS! #shorts",
+  "description": "On Storm Island, toss away your starter loot and watch out above! Milo and Kai build a massive escape route before a huge mistake. #animation #gaming #story",
   "tags": [
    "animation",
+   "stormisland",
+   "miloandkai",
    "cartoon",
-   "mystery",
-   "shorts",
-   "secret",
-   "funny"
+   "adventure",
+   "gaming"
   ]
  },
- "extras": [
-  {
-   "id": "BAKER",
-   "name": "Baker Bo",
-   "look": "bun",
-   "shirt": "#e67e22",
-   "voice": "female",
-   "personality": "flustered baker"
-  }
- ],
+ "extras": [],
  "beats": [
   {
    "shot": "hook",
-   "place": "street",
-   "sky": "day",
+   "place": "island",
+   "sky": "island",
    "weather": "none",
    "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "On this island, whatever item you drop falls as a giant!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "island",
+   "sky": "island",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "gift",
+    "size": 0.4
+   },
    "cast": [
     {
      "id": "MILO",
@@ -50,19 +67,50 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, footprints reveal your biggest secret."
+     "text": "Toss a tiny prize box from your pocket..."
     }
    ]
   },
   {
-   "shot": "walk",
-   "place": "street",
-   "sky": "day",
+   "shot": "reveal",
+   "place": "island",
+   "sky": "island",
    "weather": "none",
-   "music": "comedy",
+   "music": "magic",
+   "prop": {
+    "name": "gift",
+    "size": 3
+   },
    "cast": [
     {
-     "id": "BAKER",
+     "id": "MILO",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "And a titanic present smashes from the clouds!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "island",
+   "sky": "storm_purple",
+   "weather": "none",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
      "size": 1,
      "mood": "worried",
      "effect": "none"
@@ -70,24 +118,69 @@
    ],
    "lines": [
     {
-     "who": "BAKER",
-     "text": "My glowing steps keep showing burnt cookies!"
+     "who": "KAI",
+     "text": "Huss... huss... huss... The purple storm wall is closing in!"
     }
    ]
   },
   {
-   "shot": "disaster",
-   "place": "school",
-   "sky": "day",
-   "weather": "none",
-   "music": "scary",
+   "shot": "wide",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "weather": "storm",
+   "music": "storm",
+   "fx": [
+    "circle"
+   ],
    "cast": [
     {
-     "id": "MAYOR",
+     "id": "KAI",
      "size": 1,
-     "mood": "shock",
+     "mood": "scared",
      "effect": "none"
     },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "We are totally boxed out by the barrier cliff!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "weather": "storm",
+   "music": "adventure",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Time to empty my backpack pockets right now!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "weather": "storm",
+   "music": "comedy",
+   "cast": [
     {
      "id": "MILO",
      "size": 1,
@@ -97,26 +190,144 @@
    ],
    "lines": [
     {
-     "who": "MAYOR",
-     "text": "Someone smashed the town school bell!"
+     "who": "MILO",
+     "text": "Wait, do not drop all your junk together!"
     }
    ]
   },
   {
-   "shot": "reveal",
-   "place": "school",
-   "sky": "day",
-   "weather": "none",
-   "music": "mystery",
+   "shot": "disaster",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "weather": "storm",
+   "music": "scary",
+   "prop": {
+    "name": "chest",
+    "size": 3
+   },
    "cast": [
     {
      "id": "MILO",
      "size": 1,
-     "mood": "determined",
+     "mood": "scared",
      "effect": "none"
     },
     {
-     "id": "MAYOR",
+     "id": "KAI",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Incoming mega loot! Duck and cover!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "storm_edge",
+   "sky": "storm_purple",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "chest",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "float"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The giant crates stacked up into a staircase!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "island",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "prop": {
+    "name": "trophy",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Safe on high ground, just the two of us left."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "island",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Oops... I just dropped our souvenir world globe!"
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "island",
+   "sky": "night",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "ufo",
+    "size": 3
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
      "size": 1,
      "mood": "scared",
      "effect": "none"
@@ -125,243 +336,13 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Look. Skull icons are stamped right into the mud."
-    }
-   ]
-  },
-  {
-   "shot": "run_in",
-   "place": "school",
-   "sky": "day",
-   "weather": "none",
-   "music": "mystery",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Huss... huss... huss... Mayor, were those yours?"
-    },
-    {
-     "who": "MAYOR",
-     "text": "No! My steps only print tiny crowns!"
-    }
-   ]
-  },
-  {
-   "shot": "wide",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "mystery",
-   "fx": [
-    "circle"
-   ],
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "We can solve this by tracking these glowing skulls."
-    }
-   ]
-  },
-  {
-   "shot": "zoom3",
-   "place": "street",
-   "sky": "dusk",
-   "weather": "none",
-   "music": "adventure",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Follow that trail across town!"
-    }
-   ]
-  },
-  {
-   "shot": "react",
-   "place": "street",
-   "sky": "dusk",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Wait. The skull tracks lead to your house!"
-    }
-   ]
-  },
-  {
-   "shot": "indoor",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "They go straight inside my bedroom."
-    }
-   ]
-  },
-  {
-   "shot": "hero",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "hero",
-   "prop": {
-    "name": "chest",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "The culprit stepped out of my locked closet!"
-    }
-   ]
-  },
-  {
-   "shot": "sunset",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "warm",
-   "prop": {
-    "name": "chest",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "At least we found where the culprit hid."
-    }
-   ]
-  },
-  {
-   "shot": "twist",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "twist",
-   "prop": {
-    "name": "chest",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "glow",
-     "color": "#ff0044"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Wait... my own paws are stamping matching skulls!"
+     "text": "Kai, that is an entire planet hurtling from orbit!"
     }
    ]
   }
  ],
- "world": "town",
- "genre": "mystery",
+ "world": "storm_island",
+ "genre": "adventure",
  "ending": "continued",
- "format": "series"
+ "format": "experimental"
 }

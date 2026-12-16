@@ -84,5 +84,15 @@
   "videoId": "JKbMLQ0OZRs",
   "status": "private",
   "slot": "daily-2026-12-16T00"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "On this island, whatever item you drop falls as a giant.",
+  "rule": "Discarding any inventory item causes a gigantic, ten-times-scaled version of it to crash down from the clouds above.",
+  "file": null,
+  "source": "brain",
+  "videoId": "agWpCEIuhT0",
+  "status": "private",
+  "slot": "daily-2026-12-16T18"
  }
 ]

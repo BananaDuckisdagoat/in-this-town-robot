@@ -319,5 +319,36 @@
   "file": null,
   "reason": "Picked \"In this town, footprints reveal your biggest secret.\" out of 5 ideas: highest score 8.4 (hook 10, visual 9, funny 8, fresh 9); closest old video similarity 0.2. Slot plan: fresh / series / town / mystery.",
   "stats": null
+ },
+ {
+  "date": "2026-12-16",
+  "videoId": "agWpCEIuhT0",
+  "slot": "daily-2026-12-16T18",
+  "title": "On this island, whatever item you drop falls as a giant.",
+  "rule": "Discarding any inventory item causes a gigantic, ten-times-scaled version of it to crash down from the clouds above.",
+  "premise": "Milo and Kai conduct a wild physics experiment to see if dropping useless starter loot can build them a stairway over the final ring's barrier. They fling down harmless wooden spatulas and rubber ducks, turning the battlefield into an avalanche of titanic falling junk.",
+  "world": "storm_island",
+  "genre": "adventure",
+  "format": "experimental",
+  "tier": "experiment",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI"
+  ],
+  "extras": [],
+  "places": [
+   "island",
+   "storm_edge"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "brain",
+  "file": null,
+  "reason": "Picked \"On this island, whatever item you drop becomes ten times bigger and falls from the sky\" out of 5 ideas: highest score 8.01 (hook 9, visual 10, funny 10, fresh 8); closest old video similarity 0.86. Slot plan: experiment / experimental / storm_island / adventure.",
+  "stats": null
  }
 ]
