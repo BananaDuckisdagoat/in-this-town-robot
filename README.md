@@ -2,10 +2,9 @@
 
 GitHub writes, voices and films "In this town…" Shorts starring Milo and Kai, and uploads them to your
 YouTube channel as **Private**:
-- **Boost period** (until the `BOOST_UNTIL` date, default 2027-01-02): 3 Shorts a day, at 7 AM, 12 PM and 6 PM Chicago time.
-- **After that:** 1 Short a day at 7 AM. To change the date, add a repository **variable** `BOOST_UNTIL` (for example `2027-01-09`).
+- **Every day:** 2 Shorts, at 7 AM and 6 PM Chicago time.
 - GitHub sometimes starts scheduled runs late or skips them, so the robot checks every hour and makes any video that is due but missing (within 10 hours). It never makes the same slot twice.
-- **Every Sunday at 2 PM:** a widescreen compilation of all the week's Shorts, with chapters (workflow "Weekly compilation").
+- **Every Sunday at 2 PM:** 1 long video, a widescreen compilation of all the week's Shorts, with chapters (workflow "Weekly compilation").
 You open YouTube Studio, watch it, and press **Publish** (or schedule it).
 
 Everything here is free: GitHub Actions minutes for private repos (2,000/month; one episode uses about 5–8),
