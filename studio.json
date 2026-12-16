@@ -5,6 +5,12 @@
     "011"
   ],
   "_queue": "Bank files to film next, in order, before the brain writes new ones. Remove a name to skip it.",
+  "models": {
+    "ideas": "gemini-flash-lite-latest",
+    "script": "gemini-flash-latest",
+    "review": "gemini-flash-lite-latest"
+  },
+  "_models": "Moderate AI models: the cheap Flash-Lite brainstorms ideas and reviews scripts, the mid-tier Flash writes the script. Change any name to switch models.",
   "cycleDays": 14,
   "cycleStart": "2026-12-14",
   "mix": {
