@@ -282,5 +282,42 @@
   "file": "006-lie-glow.json",
   "reason": "From the bank",
   "stats": null
+ },
+ {
+  "date": "2026-12-16",
+  "videoId": "JKbMLQ0OZRs",
+  "slot": "daily-2026-12-16T00",
+  "title": "In this town, footprints reveal your biggest secret.",
+  "rule": "Every step you take stamps a glowing icon of your deepest secret onto the ground.",
+  "premise": "Someone vandalized the school bell tower, leaving behind muddy footprints stamped with tiny skull-and-crossbones icons. Milo and Kai inspect the suspects' tracks through town, finding embarrassing footprints of hidden crushes and burnt cookies.",
+  "world": "town",
+  "genre": "mystery",
+  "format": "series",
+  "tier": "fresh",
+  "series": "S01",
+  "part": 1,
+  "characters": [
+   "MILO",
+   "BAKER",
+   "MAYOR",
+   "KAI"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "school",
+   "park",
+   "home"
+  ],
+  "effects": [
+   "glow"
+  ],
+  "ending": "continued",
+  "source": "brain",
+  "file": null,
+  "reason": "Picked \"In this town, footprints reveal your biggest secret.\" out of 5 ideas: highest score 8.4 (hook 10, visual 9, funny 8, fresh 9); closest old video similarity 0.2. Slot plan: fresh / series / town / mystery.",
+  "stats": null
  }
 ]

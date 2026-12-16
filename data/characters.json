@@ -38,6 +38,18 @@
    "world": "storm_island",
    "appearances": 1,
    "lastSeen": "2026-12-14"
+  },
+  "BAKER": {
+   "name": "Baker Bo",
+   "look": "bun",
+   "shirt": "#e67e22",
+   "voice": "female",
+   "mustache": false,
+   "glasses": false,
+   "personality": "flustered baker",
+   "world": "town",
+   "appearances": 1,
+   "lastSeen": "2026-12-16"
   }
  }
 }

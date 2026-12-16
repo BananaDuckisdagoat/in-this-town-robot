@@ -1,0 +1,367 @@
+{
+ "title": "In this town, footprints reveal your biggest secret.",
+ "rule": "Every step you take stamps a glowing icon of your deepest secret onto the ground.",
+ "keywords": [
+  "TOWN",
+  "FOOTPRINTS",
+  "SECRET",
+  "SMASHED",
+  "GLOWING",
+  "CLOSET",
+  "CHEST"
+ ],
+ "youtube": {
+  "title": "When your footsteps reveal your secrets! 👣 (Part 1) #shorts",
+  "description": "In this town, every step exposes what you hide most. Who smashed the school bell? #animation #mystery #3d",
+  "tags": [
+   "animation",
+   "cartoon",
+   "mystery",
+   "shorts",
+   "secret",
+   "funny"
+  ]
+ },
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "bun",
+   "shirt": "#e67e22",
+   "voice": "female",
+   "personality": "flustered baker"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, footprints reveal your biggest secret."
+    }
+   ]
+  },
+  {
+   "shot": "walk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "BAKER",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BAKER",
+     "text": "My glowing steps keep showing burnt cookies!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Someone smashed the town school bell!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Look. Skull icons are stamped right into the mud."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Mayor, were those yours?"
+    },
+    {
+     "who": "MAYOR",
+     "text": "No! My steps only print tiny crowns!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "We can solve this by tracking these glowing skulls."
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "adventure",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Follow that trail across town!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Wait. The skull tracks lead to your house!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "They go straight inside my bedroom."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "chest",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The culprit stepped out of my locked closet!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "warm",
+   "prop": {
+    "name": "chest",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "At least we found where the culprit hid."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "chest",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "glow",
+     "color": "#ff0044"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Wait... my own paws are stamping matching skulls!"
+    }
+   ]
+  }
+ ],
+ "world": "town",
+ "genre": "mystery",
+ "ending": "continued",
+ "format": "series"
+}

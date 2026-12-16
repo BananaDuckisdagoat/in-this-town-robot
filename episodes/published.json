@@ -74,5 +74,15 @@
   "videoId": "rcxnfJrzzZc",
   "status": "private",
   "slot": "daily-2026-12-15T13"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "In this town, footprints reveal your biggest secret.",
+  "rule": "Every step you take stamps a glowing icon of your deepest secret onto the ground.",
+  "file": null,
+  "source": "brain",
+  "videoId": "JKbMLQ0OZRs",
+  "status": "private",
+  "slot": "daily-2026-12-16T00"
  }
 ]

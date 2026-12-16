@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "id": "S01",
+  "name": "Secret Tracks",
+  "world": "town",
+  "genre": "mystery",
+  "premise": "Someone vandalized the school bell tower, leaving behind muddy footprints stamped with tiny skull-and-crossbones icons. Milo and Kai inspect the suspects' tracks through town, finding embarrassing footprints of hidden crushes and burnt cookies.",
+  "parts": 3,
+  "made": [
+   {
+    "videoId": "JKbMLQ0OZRs",
+    "title": "In this town, footprints reveal your biggest secret.",
+    "summary": "Someone vandalized the school bell tower, leaving behind muddy footprints stamped with tiny skull-and-crossbones icons. Milo and Kai inspect the suspects' tracks through town, finding embarrassing footprints of hidden crushes and burnt cookies. The skull footprints lead right into Milo's own bedroom closet, where a locked chest sits rattling."
+   }
+  ],
+  "status": "active",
+  "lastDate": "2026-12-16"
+ }
+]
