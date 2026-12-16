@@ -105,9 +105,11 @@ const GENRE_TEXT = { comedy: 'comedy', mystery: 'mystery (clues, a culprit, a re
 
 // ---------------------------------------------------------------- Gemini
 let thinkLow = process.env.GEMINI_THINKING !== 'default';   // low thinking = much faster; dropped if the model refuses it
-async function gemini(prompt, { json = true, temperature = 1 } = {}) {
+// Which model does which job: studio.json "models" (ideas / script / review); GEMINI_MODEL overrides all of them.
+const modelFor = task => process.env.GEMINI_MODEL || studio().models?.[task] || 'gemini-flash-latest';
+async function gemini(prompt, { json = true, temperature = 1, task = 'script' } = {}) {
   const key = process.env.GEMINI_API_KEY; if (!key) throw new Error('no GEMINI_API_KEY');
-  const model = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+  const model = modelFor(task);
   let err;
   for (let tries = 1; tries <= 3; tries++) {
     try {
@@ -159,7 +161,7 @@ Give ${st.ideasPerVideo || 5} DIFFERENT ideas. Reply with ONLY a JSON array of o
 }
 
 export async function pickIdea(plan, mem, st, hint) {
-  let ideas = await gemini(ideasPrompt(plan, mem, st, hint));
+  let ideas = await gemini(ideasPrompt(plan, mem, st, hint), { task: 'ideas' });
   if (!Array.isArray(ideas)) ideas = ideas.ideas || [];
   ideas = ideas.filter(i => i && i.rule && i.title).slice(0, 8);
   if (!ideas.length) throw new Error('Gemini gave no ideas');
@@ -226,7 +228,7 @@ export async function writeEpisode(plan, pick, mem, st) {
     problems = checkScript(raw, plan, st);                 // hard rules: must pass
     if (!problems.length) {
       if (reviewed) break;                                 // the editor gets one rewrite, not endless ones
-      try { review = await gemini(reviewPrompt(raw), { temperature: .2 }); } catch (e) { review = { pass: true, score: null, problems: [], note: 'review unavailable: ' + e.message }; }
+      try { review = await gemini(reviewPrompt(raw), { temperature: .2, task: 'review' }); } catch (e) { review = { pass: true, score: null, problems: [], note: 'review unavailable: ' + e.message }; }
       reviewed = true;
       if (review.pass !== false || (review.score ?? 10) >= 7) break;
       problems = (review.problems || []).slice(0, 5);

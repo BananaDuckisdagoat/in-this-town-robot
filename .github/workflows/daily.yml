@@ -3,7 +3,7 @@ name: Daily episode
 on:
   schedule:
     # GitHub often starts scheduled runs hours late or skips them, so the robot wakes every hour and
-    # scripts/gate.mjs makes any video slot that is due and not yet made (7 AM, 12 PM, 6 PM Chicago).
+    # scripts/gate.mjs makes any video slot that is due and not yet made (7 AM and 6 PM Chicago: 2 Shorts a day).
     - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
@@ -32,7 +32,7 @@ permissions:
 concurrency: daily-episode
 
 jobs:
-  # 3 Shorts a day until BOOST_UNTIL (repository variable, default 2027-01-02), then only the 7 AM one.
+  # 2 Shorts a day: 7 AM and 6 PM Chicago (13:00 and 00:00 UTC). The long video is the Sunday weekly compilation.
   gate:
     runs-on: ubuntu-latest
     outputs:
@@ -44,7 +44,6 @@ jobs:
         env:
           KIND: daily
           MANUAL: ${{ github.event_name == 'workflow_dispatch' && !inputs.catch_up }}
-          BOOST_UNTIL: ${{ vars.BOOST_UNTIL || '2027-01-02' }}
         run: node scripts/gate.mjs >> "$GITHUB_OUTPUT"
 
   make:
