@@ -422,5 +422,39 @@
   "file": "008-unfunny-freeze.json",
   "reason": "From the bank",
   "stats": null
+ },
+ {
+  "date": "2026-12-17",
+  "videoId": "SWgKkYNHSls",
+  "slot": "daily-2026-12-17T18",
+  "title": "In this town, your clothes change color with your mood",
+  "rule": "Your clothes change color to show how you feel.",
+  "premise": "Your clothes change color to show how you feel.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "MAYOR",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "tint"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "009-mood-color.json",
+  "reason": "From the bank",
+  "stats": null
  }
 ]

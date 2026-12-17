@@ -114,5 +114,15 @@
   "videoId": "ZAO6ciZ3KB8",
   "status": "private",
   "slot": "daily-2026-12-17T13"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "In this town, your clothes change color with your mood",
+  "rule": "Your clothes change color to show how you feel.",
+  "file": "009-mood-color.json",
+  "source": "bank",
+  "videoId": "SWgKkYNHSls",
+  "status": "private",
+  "slot": "daily-2026-12-17T18"
  }
 ]
