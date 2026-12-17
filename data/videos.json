@@ -350,5 +350,41 @@
   "file": null,
   "reason": "Picked \"On this island, whatever item you drop becomes ten times bigger and falls from the sky\" out of 5 ideas: highest score 8.01 (hook 9, visual 10, funny 10, fresh 8); closest old video similarity 0.86. Slot plan: experiment / experimental / storm_island / adventure.",
   "stats": null
+ },
+ {
+  "date": "2026-12-17",
+  "videoId": "i7GNqYFYbg8",
+  "slot": "daily-2026-12-17T00",
+  "title": "In this town, every sneeze makes it snow",
+  "rule": "Every time someone sneezes, it snows.",
+  "premise": "Every time someone sneezes, it snows.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "MAYOR",
+   "TOWN",
+   "MOM"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "home",
+   "hill"
+  ],
+  "effects": [
+   "freeze"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "007-sneeze-snow.json",
+  "reason": "From the bank",
+  "stats": null
  }
 ]

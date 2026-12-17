@@ -94,5 +94,15 @@
   "videoId": "agWpCEIuhT0",
   "status": "private",
   "slot": "daily-2026-12-16T18"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "In this town, every sneeze makes it snow",
+  "rule": "Every time someone sneezes, it snows.",
+  "file": "007-sneeze-snow.json",
+  "source": "bank",
+  "videoId": "i7GNqYFYbg8",
+  "status": "private",
+  "slot": "daily-2026-12-17T00"
  }
 ]
