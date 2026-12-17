@@ -386,5 +386,41 @@
   "file": "007-sneeze-snow.json",
   "reason": "From the bank",
   "stats": null
+ },
+ {
+  "date": "2026-12-17",
+  "videoId": "ZAO6ciZ3KB8",
+  "slot": "daily-2026-12-17T13",
+  "title": "In this town, bad jokes freeze you solid",
+  "rule": "If you tell a joke that nobody laughs at, you freeze.",
+  "premise": "If you tell a joke that nobody laughs at, you freeze.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "proven",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "home",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "freeze",
+   "tint"
+  ],
+  "ending": "continued",
+  "source": "bank",
+  "file": "008-unfunny-freeze.json",
+  "reason": "From the bank",
+  "stats": null
  }
 ]

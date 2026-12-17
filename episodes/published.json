@@ -104,5 +104,15 @@
   "videoId": "i7GNqYFYbg8",
   "status": "private",
   "slot": "daily-2026-12-17T00"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "In this town, bad jokes freeze you solid",
+  "rule": "If you tell a joke that nobody laughs at, you freeze.",
+  "file": "008-unfunny-freeze.json",
+  "source": "bank",
+  "videoId": "ZAO6ciZ3KB8",
+  "status": "private",
+  "slot": "daily-2026-12-17T13"
  }
 ]
