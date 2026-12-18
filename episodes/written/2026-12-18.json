@@ -1,41 +1,31 @@
 {
- "title": "In this town, dropping your phone makes you vanish",
- "rule": "Every time you drop your phone, you vanish until someone picks it up.",
+ "title": "In this town, high-fives swap your sizes",
+ "rule": "Whenever you high-five someone, you swap sizes with them.",
  "keywords": [
   "TOWN",
-  "DROP",
-  "PHONE",
-  "VANISH",
-  "MONSTER",
-  "HILL",
-  "MAYOR",
-  "FESTIVAL",
-  "GHOST",
-  "SAVED"
+  "HIGH-FIVE",
+  "SWAP",
+  "SIZES",
+  "GIANT",
+  "EMERGENCY",
+  "ROBOT",
+  "SHRUNK",
+  "NORMAL"
  ],
  "youtube": {
-  "title": "Never Drop Your Phone in This Town! #shorts",
-  "description": "In this town, dropping your phone makes you completely vanish into thin air. Can Milo and Kai find the missing Mayor before festival time? #animation #cartoon #story #shorts",
+  "title": "In This Town, High-Fives Swap Sizes! #shorts",
+  "description": "Milo and Kai deal with the strangest rule in town: never high-five unless you want to change sizes! Watch what happens to the giant robot. #animation #cartoon #shorts",
   "tags": [
    "animation",
    "cartoon",
-   "blocky",
-   "funny",
    "shorts",
-   "humor",
-   "story"
+   "3d",
+   "story",
+   "funny",
+   "robot"
   ]
  },
- "extras": [
-  {
-   "id": "BAKER",
-   "name": "Baker Bo",
-   "look": "cap",
-   "shirt": "#e67e22",
-   "voice": "male",
-   "personality": "clumsy sweet baker"
-  }
- ],
+ "extras": [],
  "beats": [
   {
    "shot": "hook",
@@ -47,64 +37,32 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "smirk",
+     "mood": "grin",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, every time you drop your phone, you vanish!"
+     "text": "In this town, whenever you high-five someone, you swap sizes!"
     }
    ]
   },
   {
-   "shot": "indoor",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "comedy",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "BAKER",
-     "size": 1,
-     "mood": "shock",
-     "effect": "vanish"
-    }
-   ],
-   "lines": [
-    {
-     "who": "BAKER",
-     "text": "Butter fingers! Not again!"
-    }
-   ]
-  },
-  {
-   "shot": "wide",
-   "place": "street",
+   "shot": "talk",
+   "place": "park",
    "sky": "day",
    "weather": "none",
    "music": "town",
-   "fx": [
-    "circle"
-   ],
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
    "cast": [
     {
-     "id": "MILO",
-     "size": 1,
-     "mood": "talk",
+     "id": "MAYOR",
+     "size": 2,
+     "mood": "smile",
      "effect": "none"
     },
     {
-     "id": "MOM",
+     "id": "MILO",
      "size": 1,
      "mood": "smile",
      "effect": "none"
@@ -112,8 +70,37 @@
    ],
    "lines": [
     {
+     "who": "MAYOR",
+     "text": "High-paw, Milo! Fantastic speech at the park today!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 2,
+     "mood": "smirk",
+     "effect": "grow"
+    },
+    {
+     "id": "MAYOR",
+     "size": 2,
+     "sizeTo": 0.6,
+     "mood": "shock",
+     "effect": "shrink"
+    }
+   ],
+   "lines": [
+    {
      "who": "MILO",
-     "text": "Drop your screen, and boom, you are gone."
+     "text": "Boom! Now the Mayor is pocket-sized and I'm giant!"
     }
    ]
   },
@@ -122,25 +109,25 @@
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "town",
+   "music": "comedy",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "scared",
+     "mood": "worried",
      "effect": "none"
     },
     {
      "id": "MILO",
-     "size": 1,
-     "mood": "shock",
+     "size": 2,
+     "mood": "talk",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo, we have a monster problem!"
+     "text": "Huss... huss... huss... Milo, we have an emergency at the school!"
     }
    ]
   },
@@ -153,7 +140,7 @@
    "cast": [
     {
      "id": "MILO",
-     "size": 1,
+     "size": 2,
      "mood": "shock",
      "effect": "none"
     }
@@ -161,43 +148,20 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Did someone drop a giant tablet?!"
+     "text": "A giant runaway robot is rolling through the playground!"
     }
    ]
   },
   {
-   "shot": "talk",
-   "place": "hill",
+   "shot": "disaster",
+   "place": "school",
    "sky": "day",
    "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Mayor dropped his phone down the steep hill!"
-    }
-   ]
-  },
-  {
-   "shot": "crowd",
-   "place": "hill",
-   "sky": "day",
-   "weather": "none",
-   "music": "scary",
+   "music": "storm",
+   "prop": {
+    "name": "robot",
+    "size": 3
+   },
    "cast": [
     {
      "id": "TOWN",
@@ -209,132 +173,115 @@
    "lines": [
     {
      "who": "TOWN",
-     "text": "The Mayor vanished right before the festival!"
+     "text": "Run! The science robot is totally out of control!"
     }
    ]
   },
   {
-   "shot": "disaster",
-   "place": "hill",
-   "sky": "storm",
-   "weather": "storm",
-   "music": "storm",
+   "shot": "wide",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "fx": [
+    "circle"
+   ],
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "scared",
+     "mood": "worried",
      "effect": "none"
     },
     {
      "id": "MILO",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Without him, the Golden Festival is ruined forever!"
-    }
-   ]
-  },
-  {
-   "shot": "zoom3",
-   "place": "hill",
-   "sky": "storm",
-   "weather": "storm",
-   "music": "mystery",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
+     "size": 2,
      "mood": "determined",
      "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "I have to intentionally drop my phone."
+     "who": "KAI",
+     "text": "You're huge, Milo, but that runaway robot is even bigger!"
     }
    ]
   },
   {
-   "shot": "react",
-   "place": "hill",
-   "sky": "storm",
-   "weather": "storm",
-   "music": "scary",
+   "shot": "zoom3",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
    "cast": [
     {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
+     "id": "MILO",
+     "size": 2,
+     "mood": "grin",
      "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "Are you insane?! You will vanish too!"
+     "who": "MILO",
+     "text": "Wait... what if I high-paw the robot itself?"
     }
    ]
   },
   {
    "shot": "hero",
-   "place": "hill",
+   "place": "school",
    "sky": "day",
    "weather": "none",
    "music": "hero",
    "prop": {
-    "name": "phone",
-    "size": 1
+    "name": "robot",
+    "size": 3
    },
    "cast": [
     {
      "id": "MILO",
-     "size": 1,
-     "mood": "grin",
-     "effect": "float"
+     "size": 2,
+     "sizeTo": 3,
+     "mood": "determined",
+     "effect": "grow"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Vanishing lets me glide down like a ghost!"
+     "text": "High-paw, metal buddy! Tag, you are small!"
     }
    ]
   },
   {
    "shot": "reveal",
-   "place": "hill",
+   "place": "school",
    "sky": "day",
    "weather": "none",
    "music": "resolve",
    "prop": {
-    "name": "phone",
-    "size": 1
+    "name": "robot",
+    "size": 0.5
    },
    "cast": [
     {
-     "id": "MAYOR",
+     "id": "TOWN",
      "size": 1,
      "mood": "smile",
-     "effect": "appear"
+     "effect": "none"
     },
     {
      "id": "MILO",
-     "size": 1,
-     "mood": "smile",
-     "effect": "appear"
+     "size": 3,
+     "mood": "grin",
+     "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "MAYOR",
-     "text": "My phone! You found both of us, Milo!"
+     "who": "TOWN",
+     "text": "Hooray! The giant robot shrunk into a toy!"
     }
    ]
   },
@@ -344,65 +291,57 @@
    "sky": "sunset",
    "weather": "none",
    "music": "warm",
-   "prop": {
-    "name": "trophy",
-    "size": 1
-   },
    "cast": [
     {
-     "id": "MILO",
+     "id": "KAI",
      "size": 1,
      "mood": "smile",
      "effect": "none"
     },
     {
-     "id": "KAI",
-     "size": 1,
-     "mood": "grin",
-     "effect": "none"
-    },
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "The festival was saved, safe and sound."
-    }
-   ]
-  },
-  {
-   "shot": "twist",
-   "place": "street",
-   "sky": "dusk",
-   "weather": "none",
-   "music": "twist",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "vanish"
-    },
-    {
      "id": "MILO",
-     "size": 1,
-     "mood": "shock",
+     "size": 3,
+     "mood": "talk",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Hooray! Oops, I dropped my phone. Bye!"
+     "text": "Best save ever, bro. You earned a rest."
+    },
+    {
+     "who": "MILO",
+     "text": "Thanks, Kai. High-five me back to normal size?"
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "sizeTo": 3,
+     "mood": "shock",
+     "effect": "grow"
+    },
+    {
+     "id": "MILO",
+     "size": 3,
+     "sizeTo": 1,
+     "mood": "laugh",
+     "effect": "shrink"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Wait! Now I'm thirty feet tall! Help!"
     }
    ]
   }

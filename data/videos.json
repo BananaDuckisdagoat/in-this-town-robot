@@ -496,5 +496,41 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-18",
+  "videoId": "42ulnkIpKdw",
+  "slot": "daily-2026-12-18T13",
+  "title": "In this town, high-fives swap your sizes",
+  "rule": "Whenever you high-five someone, you swap sizes with them.",
+  "premise": "Whenever you high-five someone, you swap sizes with them.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "grow",
+   "shrink"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
