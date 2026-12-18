@@ -1,0 +1,410 @@
+{
+ "title": "In this town, dropping your phone makes you vanish",
+ "rule": "Every time you drop your phone, you vanish until someone picks it up.",
+ "keywords": [
+  "TOWN",
+  "DROP",
+  "PHONE",
+  "VANISH",
+  "MONSTER",
+  "HILL",
+  "MAYOR",
+  "FESTIVAL",
+  "GHOST",
+  "SAVED"
+ ],
+ "youtube": {
+  "title": "Never Drop Your Phone in This Town! #shorts",
+  "description": "In this town, dropping your phone makes you completely vanish into thin air. Can Milo and Kai find the missing Mayor before festival time? #animation #cartoon #story #shorts",
+  "tags": [
+   "animation",
+   "cartoon",
+   "blocky",
+   "funny",
+   "shorts",
+   "humor",
+   "story"
+  ]
+ },
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "cap",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "clumsy sweet baker"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, every time you drop your phone, you vanish!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "BAKER",
+     "size": 1,
+     "mood": "shock",
+     "effect": "vanish"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BAKER",
+     "text": "Butter fingers! Not again!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    },
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Drop your screen, and boom, you are gone."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, we have a monster problem!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Did someone drop a giant tablet?!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Mayor dropped his phone down the steep hill!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "The Mayor vanished right before the festival!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Without him, the Golden Festival is ruined forever!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "I have to intentionally drop my phone."
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Are you insane?! You will vanish too!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Vanishing lets me glide down like a ghost!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "appear"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "appear"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "My phone! You found both of us, Milo!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "prop": {
+    "name": "trophy",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The festival was saved, safe and sound."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "street",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "vanish"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Hooray! Oops, I dropped my phone. Bye!"
+    }
+   ]
+  }
+ ]
+}

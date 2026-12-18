@@ -41,15 +41,15 @@
   },
   "BAKER": {
    "name": "Baker Bo",
-   "look": "bun",
+   "look": "cap",
    "shirt": "#e67e22",
-   "voice": "female",
+   "voice": "male",
    "mustache": false,
    "glasses": false,
    "personality": "flustered baker",
    "world": "town",
-   "appearances": 1,
-   "lastSeen": "2026-12-16"
+   "appearances": 2,
+   "lastSeen": "2026-12-18"
   }
  }
 }

@@ -124,5 +124,15 @@
   "videoId": "SWgKkYNHSls",
   "status": "private",
   "slot": "daily-2026-12-17T18"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "In this town, dropping your phone makes you vanish",
+  "rule": "Every time you drop your phone, you vanish until someone picks it up.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "tqJ_kp8Mx8c",
+  "status": "private",
+  "slot": "daily-2026-12-18T00"
  }
 ]

@@ -456,5 +456,45 @@
   "file": "009-mood-color.json",
   "reason": "From the bank",
   "stats": null
+ },
+ {
+  "date": "2026-12-18",
+  "videoId": "tqJ_kp8Mx8c",
+  "slot": "daily-2026-12-18T00",
+  "title": "In this town, dropping your phone makes you vanish",
+  "rule": "Every time you drop your phone, you vanish until someone picks it up.",
+  "premise": "Every time you drop your phone, you vanish until someone picks it up.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "BAKER",
+   "MOM",
+   "KAI",
+   "TOWN",
+   "MAYOR"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "home",
+   "hill"
+  ],
+  "effects": [
+   "vanish",
+   "float",
+   "appear"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
