@@ -144,5 +144,15 @@
   "videoId": "42ulnkIpKdw",
   "status": "private",
   "slot": "daily-2026-12-18T13"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "In this town, bragging makes you spin",
+  "rule": "Whenever you brag about yourself, you start spinning uncontrollably until you give a genuine compliment.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "wcjQP4h_x3g",
+  "status": "private",
+  "slot": "daily-2026-12-19T00"
  }
 ]

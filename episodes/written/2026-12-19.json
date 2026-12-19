@@ -1,0 +1,364 @@
+{
+ "title": "In this town, bragging makes you spin",
+ "rule": "Whenever you brag about yourself, you start spinning uncontrollably until you give a genuine compliment.",
+ "keywords": [
+  "TOWN",
+  "BRAG",
+  "SPINNING",
+  "SPEECHES",
+  "ROBOT",
+  "WHIRLWIND",
+  "HANDSOME",
+  "LEGEND"
+ ],
+ "youtube": {
+  "title": "In This Town, Never Show Off! #shorts",
+  "description": "In this town, bragging makes you spin like a top! Can Milo use his ego to save the day? Watch what happens! #animation #cartoon #funny",
+  "tags": [
+   "animation",
+   "cartoon",
+   "shorts",
+   "funny",
+   "story",
+   "dog"
+  ]
+ },
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "flattop",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "proud and dramatic pastry chef"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you brag, you start spinning."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "spin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I give the greatest speeches in town history!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "scared",
+     "effect": "spin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "He has been twirling like a top for hours."
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "BAKER",
+     "size": 1,
+     "mood": "grin",
+     "effect": "spin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BAKER",
+     "text": "My pizza crust is absolutely flawless!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, look at my new high score!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "spin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Nobody can beat me! Wait, oh no!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "none",
+   "music": "scary",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Look out! The giant robot is rolling downhill!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "none",
+   "music": "adventure",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Only a supersonic whirlwind can bounce that robot away."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "spin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "I am undeniably the most handsome shiba dog ever!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "robot",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "He deflected it! The town is saved!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "scared",
+     "effect": "spin"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Compliment someone, Milo, or you will drill into space!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai, your purple hoodie actually looks super cool."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "park",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "spin"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I knew it! I am a certified fashion legend!"
+    }
+   ]
+  }
+ ]
+}
