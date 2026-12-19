@@ -606,5 +606,46 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-19",
+  "videoId": "_X6VEi9nH1w",
+  "slot": "daily-2026-12-19T18",
+  "title": "In this town, cheering makes you grow",
+  "rule": "Whenever you cheer for someone, they instantly grow twice as big.",
+  "premise": "Whenever you cheer for someone, they instantly grow twice as big.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "NINA",
+   "KAI",
+   "TOWN",
+   "MOM"
+  ],
+  "extras": [
+   "NINA"
+  ],
+  "places": [
+   "street",
+   "park",
+   "school",
+   "hill",
+   "home"
+  ],
+  "effects": [
+   "grow",
+   "shrink"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

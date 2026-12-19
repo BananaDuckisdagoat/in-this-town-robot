@@ -1,35 +1,38 @@
 {
- "title": "In this town, whispering shrinks you to pocket size",
- "rule": "Whenever you whisper, you shrink down to pocket size until you speak at normal volume.",
+ "title": "In this town, cheering makes you grow",
+ "rule": "Whenever you cheer for someone, they instantly grow twice as big.",
  "keywords": [
-  "WHISPER",
-  "SHRINK",
-  "POCKET",
-  "SECRET",
-  "APPLE",
-  "GATE",
-  "PAWS",
-  "VOLUME"
+  "CHEERING",
+  "GROW",
+  "MAYOR",
+  "ROBOT",
+  "UNSTOPPABLE",
+  "HERO",
+  "TOASTER",
+  "SAVED",
+  "CEILING"
  ],
  "youtube": {
-  "title": "In this town, never whisper! #shorts",
-  "description": "Milo and Kai discover that speaking softly comes with miniature consequences in this blocky town adventure! Watch what happens when the Mayor whispers. #animation #cartoon #shorts",
+  "title": "When Cheering Makes You Giant! #shorts",
+  "description": "In this town, whenever you cheer for someone, they grow twice as big. Can Milo and Kai use the town rule to stop a rampaging robot? #animation #cartoon #comedy",
   "tags": [
    "animation",
    "cartoon",
-   "blocky",
    "funny",
-   "story"
+   "shorts",
+   "blocky",
+   "story",
+   "robot"
   ]
  },
  "extras": [
   {
-   "id": "MAYOR",
-   "name": "Mayor Bob",
-   "look": "tophat",
-   "shirt": "#2c3e50",
-   "voice": "male",
-   "personality": "pompous but easily startled"
+   "id": "NINA",
+   "name": "Nina",
+   "look": "bun",
+   "shirt": "#2ecc71",
+   "voice": "female",
+   "personality": "super loud sports fan"
   }
  ],
  "beats": [
@@ -43,96 +46,51 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "talk",
-     "effect": "none"
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, whenever you whisper, you shrink down to pocket size."
+     "text": "In this town, cheering for someone makes them grow twice as big!"
     }
    ]
   },
   {
    "shot": "talk",
-   "place": "street",
+   "place": "park",
    "sky": "day",
    "weather": "none",
-   "music": "comedy",
+   "music": "town",
    "cast": [
     {
      "id": "MAYOR",
      "size": 1,
-     "sizeTo": 0.4,
+     "sizeTo": 2,
      "mood": "talk",
-     "effect": "shrink"
+     "effect": "grow",
+     "color": "#e74c3c"
     },
     {
-     "id": "MILO",
+     "id": "NINA",
      "size": 1,
-     "mood": "shock",
-     "effect": "none"
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#2ecc71"
     }
    ],
    "lines": [
     {
      "who": "MAYOR",
-     "text": "Psst, don't tell anyone our big secret!"
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "comedy",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
+     "text": "I just gave the cleanest speech ever!"
     },
     {
-     "id": "MAYOR",
-     "size": 0.4,
-     "mood": "scared",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Mayor! You shrank into my paw!"
-    }
-   ]
-  },
-  {
-   "shot": "run_in",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "adventure",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 0.4,
-     "mood": "scared",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Huss... huss... huss... Milo! Code red!"
+     "who": "NINA",
+     "text": "Go Mayor! You rock!"
     }
    ]
   },
@@ -141,19 +99,21 @@
    "place": "park",
    "sky": "day",
    "weather": "none",
-   "music": "twist",
+   "music": "comedy",
    "cast": [
     {
-     "id": "MILO",
-     "size": 1,
+     "id": "MAYOR",
+     "size": 2,
+     "sizeTo": 2,
      "mood": "shock",
-     "effect": "none"
+     "effect": "none",
+     "color": "#e74c3c"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "Kai? Why are you the size of an apple?!"
+     "who": "MAYOR",
+     "text": "Wait! My suit does not stretch this much!"
     }
    ]
   },
@@ -162,141 +122,264 @@
    "place": "park",
    "sky": "day",
    "weather": "none",
-   "music": "comedy",
+   "music": "town",
    "fx": [
     "circle"
    ],
    "cast": [
     {
-     "id": "MILO",
+     "id": "NINA",
      "size": 1,
-     "mood": "talk",
-     "effect": "none"
+     "sizeTo": 1,
+     "mood": "laugh",
+     "effect": "none",
+     "color": "#2ecc71"
     },
     {
+     "id": "MAYOR",
+     "size": 2,
+     "sizeTo": 2,
+     "mood": "worried",
+     "effect": "none",
+     "color": "#e74c3c"
+    }
+   ],
+   "lines": [
+    {
+     "who": "NINA",
+     "text": "Looking sharp up there, giant Mister Mayor!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
      "id": "KAI",
-     "size": 0.4,
-     "mood": "talk",
-     "effect": "none"
+     "size": 1,
+     "sizeTo": 1,
+     "mood": "scared",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 1,
+     "mood": "shock",
+     "effect": "none",
+     "color": "#3ef7ff"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "I whispered to the Mayor's lost dog!"
+     "text": "Huss... huss... huss... Milo, trouble at school!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "sizeTo": 1,
+     "mood": "talk",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 1,
+     "mood": "worried",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "A runaway robot is stomping our playground!"
     }
    ]
   },
   {
    "shot": "disaster",
-   "place": "park",
-   "sky": "day",
+   "place": "school",
+   "sky": "storm",
    "weather": "none",
    "music": "scary",
    "prop": {
-    "name": "dog",
-    "size": 1
+    "name": "robot",
+    "size": 2
    },
    "cast": [
     {
-     "id": "MILO",
+     "id": "TOWN",
      "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 0.4,
+     "sizeTo": 1,
      "mood": "scared",
-     "effect": "none"
+     "effect": "none",
+     "color": "#bdc3c7"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "And that dog just locked the park gates!"
+     "who": "TOWN",
+     "text": "Help! The robot is unstoppable!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "school",
+   "sky": "storm",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "sizeTo": 1,
+     "mood": "worried",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 1,
+     "mood": "determined",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "We are way too small to fight that!"
     }
    ]
   },
   {
    "shot": "zoom3",
-   "place": "park",
-   "sky": "day",
+   "place": "school",
+   "sky": "storm",
    "weather": "none",
    "music": "mystery",
    "cast": [
     {
      "id": "MILO",
      "size": 1,
-     "mood": "determined",
-     "effect": "none"
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Only a tiny hero can crawl under that gate."
+     "text": "Wait. Kai, you are our bravest hero!"
     }
    ]
   },
   {
    "shot": "hero",
-   "place": "park",
+   "place": "school",
    "sky": "day",
    "weather": "none",
    "music": "hero",
    "cast": [
     {
-     "id": "MILO",
+     "id": "KAI",
      "size": 1,
-     "sizeTo": 0.4,
-     "mood": "determined",
-     "effect": "shrink"
+     "sizeTo": 2,
+     "mood": "shock",
+     "effect": "grow",
+     "color": "#9b59b6"
     },
     {
-     "id": "KAI",
-     "size": 0.4,
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 1,
      "mood": "grin",
-     "effect": "none"
+     "effect": "none",
+     "color": "#3ef7ff"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Psst... Operation Pocket Paws is a go!"
+     "text": "Go Kai! You can stop it!"
     }
    ]
   },
   {
-   "shot": "reveal",
-   "place": "park",
+   "shot": "crowd",
+   "place": "school",
    "sky": "day",
    "weather": "none",
-   "music": "resolve",
-   "prop": {
-    "name": "dog",
-    "size": 1
-   },
+   "music": "hero",
    "cast": [
     {
-     "id": "MILO",
-     "size": 0.4,
-     "sizeTo": 1,
-     "mood": "laugh",
-     "effect": "grow"
+     "id": "KAI",
+     "size": 2,
+     "sizeTo": 3,
+     "mood": "determined",
+     "effect": "grow",
+     "color": "#9b59b6"
     },
     {
-     "id": "KAI",
-     "size": 0.4,
+     "id": "TOWN",
+     "size": 1,
      "sizeTo": 1,
      "mood": "grin",
-     "effect": "grow"
+     "effect": "none",
+     "color": "#bdc3c7"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "Hey puppy! We talk at normal volume now!"
+     "who": "TOWN",
+     "text": "Let us go, Kai! You got this!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "robot",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 3,
+     "sizeTo": 3,
+     "mood": "smirk",
+     "effect": "none",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Caught it! Who ordered a baby toaster?"
     }
    ]
   },
@@ -310,64 +393,63 @@
     {
      "id": "MILO",
      "size": 1,
+     "sizeTo": 1,
      "mood": "smile",
-     "effect": "none"
+     "effect": "none",
+     "color": "#3ef7ff"
     },
     {
      "id": "KAI",
-     "size": 1,
+     "size": 3,
+     "sizeTo": 1,
      "mood": "smile",
-     "effect": "none"
-    },
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
+     "effect": "shrink",
+     "color": "#9b59b6"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Saving the town is great. Being full-sized is even better."
+     "text": "You saved the day, big guy."
+    },
+    {
+     "who": "KAI",
+     "text": "Phew, that was intense!"
     }
    ]
   },
   {
    "shot": "twist",
-   "place": "hill",
-   "sky": "sunset",
+   "place": "home",
+   "sky": "indoor",
    "weather": "none",
    "music": "twist",
    "cast": [
     {
-     "id": "MAYOR",
-     "size": 1,
-     "sizeTo": 0.4,
-     "mood": "talk",
-     "effect": "shrink"
-    },
-    {
      "id": "MILO",
      "size": 1,
+     "sizeTo": 2,
      "mood": "shock",
-     "effect": "none"
+     "effect": "grow",
+     "color": "#3ef7ff"
     },
     {
-     "id": "KAI",
+     "id": "MOM",
      "size": 1,
-     "mood": "laugh",
-     "effect": "none"
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#e67e22"
     }
    ],
    "lines": [
     {
-     "who": "MAYOR",
-     "text": "Psst... thanks for saving my dog, boys."
+     "who": "MOM",
+     "text": "Milo ate his broccoli! Best puppy ever, hooray!"
     },
     {
      "who": "MILO",
-     "text": "Not again, Mayor!"
+     "text": "Mom, wait! My head hits the ceiling!"
     }
    ]
   }

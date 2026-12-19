@@ -62,6 +62,18 @@
    "world": "town",
    "appearances": 1,
    "lastSeen": "2026-12-19"
+  },
+  "NINA": {
+   "name": "Nina",
+   "look": "bun",
+   "shirt": "#2ecc71",
+   "voice": "female",
+   "mustache": false,
+   "glasses": false,
+   "personality": "super loud sports fan",
+   "world": "town",
+   "appearances": 1,
+   "lastSeen": "2026-12-19"
   }
  }
 }
