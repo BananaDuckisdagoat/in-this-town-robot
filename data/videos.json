@@ -570,5 +570,41 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-19",
+  "videoId": "msXiIQnmTpo",
+  "slot": "daily-2026-12-19T13",
+  "title": "In this town, whispering shrinks you to pocket size",
+  "rule": "Whenever you whisper, you shrink down to pocket size until you speak at normal volume.",
+  "premise": "Whenever you whisper, you shrink down to pocket size until you speak at normal volume.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI"
+  ],
+  "extras": [
+   "MAYOR"
+  ],
+  "places": [
+   "street",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "shrink",
+   "grow"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

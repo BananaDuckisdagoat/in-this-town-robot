@@ -154,5 +154,15 @@
   "videoId": "wcjQP4h_x3g",
   "status": "private",
   "slot": "daily-2026-12-19T00"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "In this town, whispering shrinks you to pocket size",
+  "rule": "Whenever you whisper, you shrink down to pocket size until you speak at normal volume.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "msXiIQnmTpo",
+  "status": "private",
+  "slot": "daily-2026-12-19T13"
  }
 ]

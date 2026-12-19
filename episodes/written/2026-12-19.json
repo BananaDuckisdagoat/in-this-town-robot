@@ -1,36 +1,35 @@
 {
- "title": "In this town, bragging makes you spin",
- "rule": "Whenever you brag about yourself, you start spinning uncontrollably until you give a genuine compliment.",
+ "title": "In this town, whispering shrinks you to pocket size",
+ "rule": "Whenever you whisper, you shrink down to pocket size until you speak at normal volume.",
  "keywords": [
-  "TOWN",
-  "BRAG",
-  "SPINNING",
-  "SPEECHES",
-  "ROBOT",
-  "WHIRLWIND",
-  "HANDSOME",
-  "LEGEND"
+  "WHISPER",
+  "SHRINK",
+  "POCKET",
+  "SECRET",
+  "APPLE",
+  "GATE",
+  "PAWS",
+  "VOLUME"
  ],
  "youtube": {
-  "title": "In This Town, Never Show Off! #shorts",
-  "description": "In this town, bragging makes you spin like a top! Can Milo use his ego to save the day? Watch what happens! #animation #cartoon #funny",
+  "title": "In this town, never whisper! #shorts",
+  "description": "Milo and Kai discover that speaking softly comes with miniature consequences in this blocky town adventure! Watch what happens when the Mayor whispers. #animation #cartoon #shorts",
   "tags": [
    "animation",
    "cartoon",
-   "shorts",
+   "blocky",
    "funny",
-   "story",
-   "dog"
+   "story"
   ]
  },
  "extras": [
   {
-   "id": "BAKER",
-   "name": "Baker Bo",
-   "look": "flattop",
-   "shirt": "#e67e22",
+   "id": "MAYOR",
+   "name": "Mayor Bob",
+   "look": "tophat",
+   "shirt": "#2c3e50",
    "voice": "male",
-   "personality": "proud and dramatic pastry chef"
+   "personality": "pompous but easily startled"
   }
  ],
  "beats": [
@@ -51,7 +50,7 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, whenever you brag, you start spinning."
+     "text": "In this town, whenever you whisper, you shrink down to pocket size."
     }
    ]
   },
@@ -65,69 +64,48 @@
     {
      "id": "MAYOR",
      "size": 1,
-     "mood": "smirk",
-     "effect": "spin"
+     "sizeTo": 0.4,
+     "mood": "talk",
+     "effect": "shrink"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MAYOR",
-     "text": "I give the greatest speeches in town history!"
+     "text": "Psst, don't tell anyone our big secret!"
     }
    ]
   },
   {
-   "shot": "wide",
+   "shot": "talk",
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "town",
-   "fx": [
-    "circle"
-   ],
+   "music": "comedy",
    "cast": [
     {
      "id": "MILO",
      "size": 1,
-     "mood": "smirk",
+     "mood": "shock",
      "effect": "none"
     },
     {
      "id": "MAYOR",
-     "size": 1,
+     "size": 0.4,
      "mood": "scared",
-     "effect": "spin"
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "He has been twirling like a top for hours."
-    }
-   ]
-  },
-  {
-   "shot": "indoor",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "comedy",
-   "prop": {
-    "name": "pizza",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "BAKER",
-     "size": 1,
-     "mood": "grin",
-     "effect": "spin"
-    }
-   ],
-   "lines": [
-    {
-     "who": "BAKER",
-     "text": "My pizza crust is absolutely flawless!"
+     "text": "Mayor! You shrank into my paw!"
     }
    ]
   },
@@ -136,29 +114,25 @@
    "place": "park",
    "sky": "day",
    "weather": "none",
-   "music": "comedy",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
+   "music": "adventure",
    "cast": [
     {
      "id": "KAI",
-     "size": 1,
-     "mood": "grin",
+     "size": 0.4,
+     "mood": "scared",
      "effect": "none"
     },
     {
      "id": "MILO",
      "size": 1,
-     "mood": "smile",
+     "mood": "shock",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo, look at my new high score!"
+     "text": "Huss... huss... huss... Milo! Code red!"
     }
    ]
   },
@@ -170,50 +144,86 @@
    "music": "twist",
    "cast": [
     {
-     "id": "KAI",
+     "id": "MILO",
      "size": 1,
      "mood": "shock",
-     "effect": "spin"
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai? Why are you the size of an apple?!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 0.4,
+     "mood": "talk",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Nobody can beat me! Wait, oh no!"
+     "text": "I whispered to the Mayor's lost dog!"
     }
    ]
   },
   {
    "shot": "disaster",
-   "place": "hill",
-   "sky": "storm",
+   "place": "park",
+   "sky": "day",
    "weather": "none",
    "music": "scary",
    "prop": {
-    "name": "robot",
-    "size": 2
+    "name": "dog",
+    "size": 1
    },
    "cast": [
     {
-     "id": "TOWN",
+     "id": "MILO",
      "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 0.4,
      "mood": "scared",
      "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "TOWN",
-     "text": "Look out! The giant robot is rolling downhill!"
+     "who": "MILO",
+     "text": "And that dog just locked the park gates!"
     }
    ]
   },
   {
    "shot": "zoom3",
-   "place": "hill",
-   "sky": "storm",
+   "place": "park",
+   "sky": "day",
    "weather": "none",
-   "music": "adventure",
+   "music": "mystery",
    "cast": [
     {
      "id": "MILO",
@@ -225,90 +235,74 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Only a supersonic whirlwind can bounce that robot away."
+     "text": "Only a tiny hero can crawl under that gate."
     }
    ]
   },
   {
    "shot": "hero",
-   "place": "hill",
-   "sky": "storm",
+   "place": "park",
+   "sky": "day",
    "weather": "none",
    "music": "hero",
-   "prop": {
-    "name": "robot",
-    "size": 2
-   },
    "cast": [
     {
      "id": "MILO",
      "size": 1,
+     "sizeTo": 0.4,
+     "mood": "determined",
+     "effect": "shrink"
+    },
+    {
+     "id": "KAI",
+     "size": 0.4,
      "mood": "grin",
-     "effect": "spin"
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "I am undeniably the most handsome shiba dog ever!"
+     "text": "Psst... Operation Pocket Paws is a go!"
     }
    ]
   },
   {
    "shot": "reveal",
-   "place": "hill",
+   "place": "park",
    "sky": "day",
    "weather": "none",
    "music": "resolve",
    "prop": {
-    "name": "robot",
+    "name": "dog",
     "size": 1
    },
    "cast": [
     {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "TOWN",
-     "text": "He deflected it! The town is saved!"
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "park",
-   "sky": "sunset",
-   "weather": "none",
-   "music": "comedy",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
+     "id": "MILO",
+     "size": 0.4,
+     "sizeTo": 1,
+     "mood": "laugh",
+     "effect": "grow"
     },
     {
-     "id": "MILO",
-     "size": 1,
-     "mood": "scared",
-     "effect": "spin"
+     "id": "KAI",
+     "size": 0.4,
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "grow"
     }
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "Compliment someone, Milo, or you will drill into space!"
+     "who": "MILO",
+     "text": "Hey puppy! We talk at normal volume now!"
     }
    ]
   },
   {
    "shot": "sunset",
-   "place": "park",
+   "place": "hill",
    "sky": "sunset",
    "weather": "none",
    "music": "warm",
@@ -324,39 +318,56 @@
      "size": 1,
      "mood": "smile",
      "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Kai, your purple hoodie actually looks super cool."
+     "text": "Saving the town is great. Being full-sized is even better."
     }
    ]
   },
   {
    "shot": "twist",
-   "place": "park",
-   "sky": "dusk",
+   "place": "hill",
+   "sky": "sunset",
    "weather": "none",
    "music": "twist",
    "cast": [
     {
-     "id": "KAI",
+     "id": "MAYOR",
      "size": 1,
-     "mood": "grin",
-     "effect": "spin"
+     "sizeTo": 0.4,
+     "mood": "talk",
+     "effect": "shrink"
     },
     {
      "id": "MILO",
      "size": 1,
      "mood": "shock",
      "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "I knew it! I am a certified fashion legend!"
+     "who": "MAYOR",
+     "text": "Psst... thanks for saving my dog, boys."
+    },
+    {
+     "who": "MILO",
+     "text": "Not again, Mayor!"
     }
    ]
   }

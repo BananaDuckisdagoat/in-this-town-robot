@@ -50,6 +50,18 @@
    "world": "town",
    "appearances": 3,
    "lastSeen": "2026-12-19"
+  },
+  "MAYOR": {
+   "name": "Mayor Bob",
+   "look": "tophat",
+   "shirt": "#2c3e50",
+   "voice": "male",
+   "mustache": false,
+   "glasses": false,
+   "personality": "pompous but easily startled",
+   "world": "town",
+   "appearances": 1,
+   "lastSeen": "2026-12-19"
   }
  }
 }
