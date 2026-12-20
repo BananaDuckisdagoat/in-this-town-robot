@@ -184,5 +184,15 @@
   "videoId": "ODJrZ8Audcw",
   "status": "private",
   "slot": "daily-2026-12-20T00"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "In this town, saying thank you makes you float",
+  "rule": "Every time you say thank you, you float into the air.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "tU1s2qKUrFc",
+  "status": "private",
+  "slot": "daily-2026-12-20T13"
  }
 ]

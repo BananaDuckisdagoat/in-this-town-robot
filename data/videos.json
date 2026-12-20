@@ -683,5 +683,43 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-20",
+  "videoId": "tU1s2qKUrFc",
+  "slot": "daily-2026-12-20T13",
+  "title": "In this town, saying thank you makes you float",
+  "rule": "Every time you say thank you, you float into the air.",
+  "premise": "Every time you say thank you, you float into the air.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "MOM",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "home",
+   "flood",
+   "hill",
+   "night_street"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
