@@ -194,5 +194,15 @@
   "videoId": "tU1s2qKUrFc",
   "status": "private",
   "slot": "daily-2026-12-20T13"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "In this town, whistling makes dogs float",
+  "rule": "In this town, whenever anyone whistles, every dog glows cyan and floats into the sky.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "-3LtRbomV-c",
+  "status": "private",
+  "slot": "daily-2026-12-20T18"
  }
 ]

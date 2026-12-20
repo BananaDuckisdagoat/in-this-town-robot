@@ -721,5 +721,42 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-20",
+  "videoId": "-3LtRbomV-c",
+  "slot": "daily-2026-12-20T18",
+  "title": "In this town, whistling makes dogs float",
+  "rule": "In this town, whenever anyone whistles, every dog glows cyan and floats into the sky.",
+  "premise": "In this town, whenever anyone whistles, every dog glows cyan and floats into the sky.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "BAKER",
+   "MOM",
+   "KAI"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "park",
+   "home",
+   "hill"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

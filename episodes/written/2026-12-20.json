@@ -1,30 +1,38 @@
 {
- "title": "In this town, saying thank you makes you float",
- "rule": "Every time you say thank you, you float into the air.",
+ "title": "In this town, whistling makes dogs float",
+ "rule": "In this town, whenever anyone whistles, every dog glows cyan and floats into the sky.",
  "keywords": [
-  "THANK",
-  "FLOAT",
-  "POLITE",
+  "WHISTLES",
+  "GLOWS",
+  "FLOATS",
+  "CEILING",
+  "EARS",
+  "WHISTLE",
   "PIZZA",
-  "BURST",
-  "FLOOD",
-  "ETIQUETTE",
-  "MANNERS"
+  "TEETH"
  ],
  "youtube": {
-  "title": "Don't Be Polite In This Town! #shorts",
-  "description": "In this blocky town, saying thank you sends you straight into the sky! Can Milo and Kai use polite manners to survive a massive flood? #animation #cartoon #minecraftstyle #story",
+  "title": "In This Town, Whistling Makes Dogs Float! #shorts",
+  "description": "Whenever someone whistles in this town, every dog glows and floats into the sky! Can Kai save Milo before a runaway whistle sends him into orbit? #shorts #animation #blocky",
   "tags": [
    "animation",
+   "cartoon",
    "blocky",
-   "3d cartoon",
-   "milo and kai",
-   "in this town",
-   "funny shorts",
-   "shorts"
+   "funny",
+   "shorts",
+   "dog"
   ]
  },
- "extras": [],
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "cap",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "cheerful baker"
+  }
+ ],
  "beats": [
   {
    "shot": "hook",
@@ -36,60 +44,35 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "grin",
-     "effect": "float"
+     "mood": "smirk",
+     "effect": "float",
+     "color": "#3ef7ff"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, every time you say thank you, you float!"
-    }
-   ]
-  },
-  {
-   "shot": "wide",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "town",
-   "fx": [
-    "circle"
-   ],
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "worried",
-     "effect": "float"
+     "text": "In this town, whenever anyone whistles, every dog glows cyan and floats into the sky."
     },
     {
-     "id": "MILO",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Stop being polite, folks! I cannot reach my car!"
+     "who": "MILO",
+     "text": "Yep. Including me."
     }
    ]
   },
   {
-   "shot": "run_in",
-   "place": "street",
+   "shot": "talk",
+   "place": "park",
    "sky": "day",
    "weather": "none",
    "music": "comedy",
    "prop": {
-    "name": "pizza",
+    "name": "dog",
     "size": 1
    },
    "cast": [
     {
-     "id": "KAI",
+     "id": "BAKER",
      "size": 1,
      "mood": "shock",
      "effect": "none"
@@ -97,14 +80,14 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "talk",
+     "mood": "grin",
      "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "Huss... huss... huss... Milo! The pizza guy floated away!"
+     "who": "MILO",
+     "text": "Baker Bo whistled for his pup, and Fluffy became a cloud."
     }
    ]
   },
@@ -113,52 +96,53 @@
    "place": "home",
    "sky": "indoor",
    "weather": "none",
-   "music": "comedy",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "float",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Mom whistled while baking, and I hit the living room ceiling."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "shock",
-     "effect": "float"
+     "mood": "scared",
+     "effect": "none"
     },
     {
-     "id": "MOM",
+     "id": "MILO",
      "size": 1,
-     "mood": "smile",
+     "mood": "shock",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "I thanked Mom for lunch, now look at me!"
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "town",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "smirk",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Manners are a serious hazard in this neighborhood."
+     "text": "Huss... huss... huss... Milo, whatever you do, cover your ears!"
     }
    ]
   },
@@ -170,149 +154,154 @@
    "music": "scary",
    "cast": [
     {
-     "id": "KAI",
+     "id": "MILO",
      "size": 1,
      "mood": "shock",
-     "effect": "float"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Just do not say the T-word!"
-    },
-    {
-     "who": "KAI",
-     "text": "Wait, thank you!"
-    }
-   ]
-  },
-  {
-   "shot": "disaster",
-   "place": "flood",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "storm",
-   "cast": [
-    {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "scared",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "TOWN",
-     "text": "The main water pipe burst! The flood is rising!"
-    }
-   ]
-  },
-  {
-   "shot": "crowd",
-   "place": "flood",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "storm",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "scared",
-     "effect": "none"
-    },
-    {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "We are all trapped by the deep water!"
-    }
-   ]
-  },
-  {
-   "shot": "zoom3",
-   "place": "flood",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "adventure",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Kai, it is time for extreme blocky etiquette!"
-    }
-   ]
-  },
-  {
-   "shot": "hero",
-   "place": "flood",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "hero",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Everyone! Thank each other right now!"
+     "text": "Why? What did you do, Kai?!"
     }
    ]
   },
   {
    "shot": "wide",
-   "place": "flood",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "adventure",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The Mayor dropped his mega whistle, and the wind is blowing it!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "scared",
+     "effect": "float",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The whistle blew! My paws left the street!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Hang on, Milo! I have one shot!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "hero",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "scared",
+     "effect": "float",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Pizza launch! Direct hit on the whistle!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
    "sky": "day",
    "weather": "none",
    "music": "resolve",
    "cast": [
     {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "smile",
-     "effect": "float"
-    },
-    {
      "id": "MILO",
      "size": 1,
-     "mood": "grin",
-     "effect": "float"
+     "mood": "smile",
+     "effect": "none"
     },
     {
      "id": "KAI",
      "size": 1,
      "mood": "grin",
-     "effect": "float"
+     "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "TOWN",
-     "text": "Thank you, everyone! We are floating above the water!"
+     "who": "MILO",
+     "text": "The whistle stopped! We are back on solid ground."
     }
    ]
   },
@@ -327,46 +316,51 @@
      "id": "MILO",
      "size": 1,
      "mood": "smile",
-     "effect": "float"
+     "effect": "none"
     },
     {
      "id": "KAI",
      "size": 1,
      "mood": "smile",
-     "effect": "float"
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Politeness saved the day. Good manners always lift you up."
+     "text": "No more whistling. Just nice, quiet blocky sunshine."
     }
    ]
   },
   {
    "shot": "twist",
-   "place": "night_street",
-   "sky": "night",
+   "place": "hill",
+   "sky": "sunset",
    "weather": "none",
    "music": "twist",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "worried",
-     "effect": "float"
+     "mood": "shock",
+     "effect": "none"
     },
     {
      "id": "MILO",
      "size": 1,
-     "mood": "smirk",
-     "effect": "float"
+     "mood": "shock",
+     "effect": "float",
+     "color": "#3ef7ff"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Uh, Milo? How do we ever get back down?"
+     "text": "Phew! Uh-oh, Milo, my front teeth whistled."
+    },
+    {
+     "who": "MILO",
+     "text": "Kai, put me down!"
     }
    ]
   }
