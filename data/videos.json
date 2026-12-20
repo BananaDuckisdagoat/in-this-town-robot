@@ -647,5 +647,41 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-20",
+  "videoId": "ODJrZ8Audcw",
+  "slot": "daily-2026-12-20T00",
+  "title": "In this town, saying 'Wait' freezes everyone solid",
+  "rule": "Whenever you say the word 'Wait', everyone around you freezes completely solid until you clap.",
+  "premise": "Whenever you say the word 'Wait', everyone around you freezes completely solid until you clap.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "MOM",
+   "MAYOR",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "freeze"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

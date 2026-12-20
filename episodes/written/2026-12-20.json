@@ -1,0 +1,457 @@
+{
+ "title": "In this town, saying 'Wait' freezes everyone solid",
+ "rule": "Whenever you say the word 'Wait', everyone around you freezes completely solid until you clap.",
+ "keywords": [
+  "WAIT",
+  "FREEZES",
+  "PIZZA",
+  "QUIZ",
+  "ROBOT",
+  "CONTROL",
+  "PARK",
+  "SWITCH",
+  "CLAP",
+  "SAVED"
+ ],
+ "youtube": {
+  "title": "In This Town, One Word Freezes Everyone! #shorts",
+  "description": "Milo and Kai discover that shouting wait stops all of time. Can they use the freeze trick to stop a runaway robot? #animation #cartoon #funny",
+  "tags": [
+   "animation",
+   "cartoon",
+   "shorts",
+   "funny",
+   "blocky",
+   "stories",
+   "timestop"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, saying 'Wait' freezes everyone solid until you clap!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... My pizza is falling!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Wait! Catching it before it hits the ground!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Frozen mid-air like a blocky statue!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "school",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none",
+     "color": "#e67e22"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Pop quiz time! Put away your phones."
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "school",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Wait! I did not study at all!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "storm",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none",
+     "color": "#f1c40f"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none",
+     "color": "#95a5a6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "The giant robot is rolling out of control!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "street",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none",
+     "color": "#95a5a6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "It is heading straight for the park!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "compete",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Everyone, cover your ears and WAIT!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "magic",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#f1c40f"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#95a5a6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The entire street froze in place!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "I clicked the robot's off switch safely."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none",
+     "color": "#f1c40f"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "One loud paw clap unfreezes the town!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "You really saved the day, Milo."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#3ef7ff"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none",
+     "color": "#9b59b6"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Wait, did you just freeze yourself?"
+    }
+   ]
+  }
+ ]
+}
