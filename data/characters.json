@@ -54,14 +54,14 @@
   "MAYOR": {
    "name": "Mayor Bob",
    "look": "tophat",
-   "shirt": "#2c3e50",
+   "shirt": "#2980b9",
    "voice": "male",
    "mustache": false,
    "glasses": false,
    "personality": "pompous but easily startled",
    "world": "town",
-   "appearances": 1,
-   "lastSeen": "2026-12-19"
+   "appearances": 2,
+   "lastSeen": "2026-12-21"
   },
   "NINA": {
    "name": "Nina",

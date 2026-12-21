@@ -1,0 +1,398 @@
+{
+ "title": "In this town, taking a photo freezes you solid",
+ "rule": "Whenever you take a photo with a phone, whoever is in the picture freezes completely solid.",
+ "keywords": [
+  "PHOTO",
+  "FREEZES",
+  "MAYORAL",
+  "PROBLEM",
+  "ROBOT",
+  "BATTERY",
+  "CHEESE",
+  "SELFIE"
+ ],
+ "youtube": {
+  "title": "Taking a Photo FREEZES You Solid! 📸 #shorts",
+  "description": "In this town, snapping a photo freezes anyone in front of the lens solid! Can Milo and Kai use it to stop a runaway robot? #animation #cartoon #gaming",
+  "tags": [
+   "animation",
+   "cartoon",
+   "shorts",
+   "funny",
+   "story",
+   "dog"
+  ]
+ },
+ "extras": [
+  {
+   "id": "MAYOR",
+   "name": "Mayor Bob",
+   "look": "tophat",
+   "shirt": "#2980b9",
+   "voice": "male",
+   "personality": "pompous but goofy"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, taking a photo freezes whoever you snap solid!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Capture my heroic mayoral smile for the billboard!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Perfect pose, Mayor! Don't move a muscle."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo! We have a gigantic problem!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Did you accidentally freeze the school cafeteria?!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Worse! The giant school robot is running wild!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "prop": {
+    "name": "robot",
+    "size": 2.5
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Look out! The robot cannot be stopped!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "My phone only has one percent battery left!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "adventure",
+   "fx": [
+    "circle"
+   ],
+   "prop": {
+    "name": "robot",
+    "size": 2.5
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Over here, bucket of bolts! Look this way!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "robot",
+    "size": 2.5
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Hold still and say cheese, giant robot!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "robot",
+    "size": 2.5
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Hooray! The frozen robot is totally harmless now!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Another picture-perfect rescue in the bag."
+    },
+    {
+     "who": "KAI",
+     "text": "Time for our victory selfie, Milo!"
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "phone",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "freeze"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Wait, Kai, the camera is facing us—"
+    }
+   ]
+  }
+ ]
+}

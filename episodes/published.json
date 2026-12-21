@@ -204,5 +204,15 @@
   "videoId": "-3LtRbomV-c",
   "status": "private",
   "slot": "daily-2026-12-20T18"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "In this town, taking a photo freezes you solid",
+  "rule": "Whenever you take a photo with a phone, whoever is in the picture freezes completely solid.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "iVHB84F9EWo",
+  "status": "private",
+  "slot": "daily-2026-12-21T00"
  }
 ]

@@ -758,5 +758,41 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-21",
+  "videoId": "iVHB84F9EWo",
+  "slot": "daily-2026-12-21T00",
+  "title": "In this town, taking a photo freezes you solid",
+  "rule": "Whenever you take a photo with a phone, whoever is in the picture freezes completely solid.",
+  "premise": "Whenever you take a photo with a phone, whoever is in the picture freezes completely solid.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [
+   "MAYOR"
+  ],
+  "places": [
+   "street",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "freeze"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
