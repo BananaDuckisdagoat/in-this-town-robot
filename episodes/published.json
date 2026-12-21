@@ -214,5 +214,15 @@
   "videoId": "iVHB84F9EWo",
   "status": "private",
   "slot": "daily-2026-12-21T00"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "In this town, saying 'Boom' makes you giant",
+  "rule": "In this town, whenever you say the word 'Boom', you instantly double in size and glow bright red until you whisper 'Beep'.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "xIph6Z2aT3w",
+  "status": "private",
+  "slot": "daily-2026-12-21T18"
  }
 ]

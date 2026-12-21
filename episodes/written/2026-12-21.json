@@ -1,36 +1,39 @@
 {
- "title": "In this town, taking a photo freezes you solid",
- "rule": "Whenever you take a photo with a phone, whoever is in the picture freezes completely solid.",
+ "title": "In this town, saying 'Boom' makes you giant",
+ "rule": "In this town, whenever you say the word 'Boom', you instantly double in size and glow bright red until you whisper 'Beep'.",
  "keywords": [
-  "PHOTO",
-  "FREEZES",
-  "MAYORAL",
-  "PROBLEM",
-  "ROBOT",
-  "BATTERY",
-  "CHEESE",
-  "SELFIE"
+  "BOOM",
+  "DOUBLE",
+  "SIZE",
+  "WHISPER",
+  "BEEP",
+  "MAYOR",
+  "DYNAMITE",
+  "BOULDER",
+  "MEGA",
+  "SUNSET"
  ],
  "youtube": {
-  "title": "Taking a Photo FREEZES You Solid! 📸 #shorts",
-  "description": "In this town, snapping a photo freezes anyone in front of the lens solid! Can Milo and Kai use it to stop a runaway robot? #animation #cartoon #gaming",
+  "title": "Saying Boom Makes You Giant in This Town! #shorts",
+  "description": "In this town, saying the word Boom turns you into a giant, but whispering Beep shrinks you back! Can Kai stop a runaway boulder before the whole town gets squished? #animation #cartoon #shorts",
   "tags": [
    "animation",
    "cartoon",
-   "shorts",
-   "funny",
+   "3d",
    "story",
-   "dog"
+   "shiba",
+   "funny",
+   "shorts"
   ]
  },
  "extras": [
   {
-   "id": "MAYOR",
-   "name": "Mayor Bob",
-   "look": "tophat",
-   "shirt": "#2980b9",
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "cap",
+   "shirt": "#e67e22",
    "voice": "male",
-   "personality": "pompous but goofy"
+   "personality": "cheerful loud town baker"
   }
  ],
  "beats": [
@@ -40,37 +43,64 @@
    "sky": "day",
    "weather": "none",
    "music": "intro",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
    "cast": [
     {
      "id": "MILO",
      "size": 1,
+     "sizeTo": 2,
      "mood": "grin",
-     "effect": "none"
+     "effect": "grow",
+     "color": "#ff3e3e"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, taking a photo freezes whoever you snap solid!"
+     "text": "In this town, whenever you say 'Boom', you double in size!"
     }
    ]
   },
   {
-   "shot": "wide",
+   "shot": "talk",
    "place": "street",
    "sky": "day",
    "weather": "none",
    "music": "town",
    "cast": [
     {
-     "id": "MAYOR",
+     "id": "MILO",
+     "size": 2,
+     "sizeTo": 1,
+     "mood": "talk",
+     "effect": "shrink",
+     "color": "#3ef7ff"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "To shrink back down, you just whisper 'Beep'."
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "BAKER",
      "size": 1,
-     "mood": "smirk",
-     "effect": "none"
+     "sizeTo": 2,
+     "mood": "laugh",
+     "effect": "grow",
+     "color": "#ff3e3e"
     },
     {
      "id": "MILO",
@@ -81,27 +111,234 @@
    ],
    "lines": [
     {
-     "who": "MAYOR",
-     "text": "Capture my heroic mayoral smile for the billboard!"
+     "who": "BAKER",
+     "text": "Boom! Fresh pizza is served!"
     }
    ]
   },
   {
-   "shot": "prop",
+   "shot": "run_in",
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "comedy",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo! The Mayor is at the microphone!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "His speech is about fireworks!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "If the Mayor says his catchphrase, he'll crush the stage!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm",
    "cast": [
     {
      "id": "MAYOR",
      "size": 1,
+     "sizeTo": 2.5,
+     "mood": "grin",
+     "effect": "grow",
+     "color": "#ff3e3e"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "This festival is going to be pure dynamite... BOOM!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm",
+   "prop": {
+    "name": "ball",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 2.5,
      "mood": "shock",
-     "effect": "freeze"
+     "effect": "glow",
+     "color": "#ff3e3e"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Run! Giant Mayor shook the giant boulder loose!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I have to do something really loud."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "ball",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "sizeTo": 2.5,
+     "mood": "determined",
+     "effect": "grow",
+     "color": "#ff3e3e"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Time for a mega BOOM!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 2.5,
+     "mood": "grin",
+     "effect": "none",
+     "color": "#ff3e3e"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Quick, Kai! Whisper the magic word!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 2.5,
+     "sizeTo": 1,
+     "mood": "smile",
+     "effect": "shrink",
+     "color": "#3ef7ff"
     },
     {
      "id": "MILO",
@@ -112,223 +349,8 @@
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "Perfect pose, Mayor! Don't move a muscle."
-    }
-   ]
-  },
-  {
-   "shot": "run_in",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "comedy",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "scared",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo! We have a gigantic problem!"
-    }
-   ]
-  },
-  {
-   "shot": "react",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Did you accidentally freeze the school cafeteria?!"
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "storm_in",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Worse! The giant school robot is running wild!"
-    }
-   ]
-  },
-  {
-   "shot": "disaster",
-   "place": "hill",
-   "sky": "day",
-   "weather": "none",
-   "music": "scary",
-   "prop": {
-    "name": "robot",
-    "size": 2.5
-   },
-   "cast": [
-    {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "scared",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "TOWN",
-     "text": "Look out! The robot cannot be stopped!"
-    }
-   ]
-  },
-  {
-   "shot": "zoom3",
-   "place": "hill",
-   "sky": "day",
-   "weather": "none",
-   "music": "mystery",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "My phone only has one percent battery left!"
-    }
-   ]
-  },
-  {
-   "shot": "wide",
-   "place": "hill",
-   "sky": "day",
-   "weather": "none",
-   "music": "adventure",
-   "fx": [
-    "circle"
-   ],
-   "prop": {
-    "name": "robot",
-    "size": 2.5
-   },
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Over here, bucket of bolts! Look this way!"
-    }
-   ]
-  },
-  {
-   "shot": "hero",
-   "place": "hill",
-   "sky": "day",
-   "weather": "none",
-   "music": "hero",
-   "prop": {
-    "name": "robot",
-    "size": 2.5
-   },
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "grin",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Hold still and say cheese, giant robot!"
-    }
-   ]
-  },
-  {
-   "shot": "crowd",
-   "place": "hill",
-   "sky": "day",
-   "weather": "none",
-   "music": "resolve",
-   "prop": {
-    "name": "robot",
-    "size": 2.5
-   },
-   "cast": [
-    {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "grin",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "TOWN",
-     "text": "Hooray! The frozen robot is totally harmless now!"
+     "text": "Beep, beep, beep!"
     }
    ]
   },
@@ -348,49 +370,49 @@
     {
      "id": "KAI",
      "size": 1,
-     "mood": "grin",
+     "mood": "smile",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Another picture-perfect rescue in the bag."
+     "text": "Another quiet sunset saved by good volume control."
     },
     {
-     "who": "KAI",
-     "text": "Time for our victory selfie, Milo!"
+     "who": "MILO",
+     "text": "Just do not say that word again."
     }
    ]
   },
   {
    "shot": "twist",
    "place": "hill",
-   "sky": "sunset",
+   "sky": "dusk",
    "weather": "none",
    "music": "twist",
-   "prop": {
-    "name": "phone",
-    "size": 1
-   },
    "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "freeze"
-    },
     {
      "id": "KAI",
      "size": 1,
-     "mood": "grin",
-     "effect": "freeze"
+     "sizeTo": 2,
+     "mood": "smirk",
+     "effect": "grow",
+     "color": "#ff3e3e"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 2,
+     "mood": "shock",
+     "effect": "grow",
+     "color": "#ff3e3e"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "Wait, Kai, the camera is facing us—"
+     "who": "KAI",
+     "text": "Did someone say boom?"
     }
    ]
   }

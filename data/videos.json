@@ -794,5 +794,44 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-21",
+  "videoId": "xIph6Z2aT3w",
+  "slot": "daily-2026-12-21T18",
+  "title": "In this town, saying 'Boom' makes you giant",
+  "rule": "In this town, whenever you say the word 'Boom', you instantly double in size and glow bright red until you whisper 'Beep'.",
+  "premise": "In this town, whenever you say the word 'Boom', you instantly double in size and glow bright red until you whisper 'Beep'.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "BAKER",
+   "KAI",
+   "MAYOR",
+   "TOWN"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "home",
+   "hill"
+  ],
+  "effects": [
+   "grow",
+   "shrink",
+   "glow"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
