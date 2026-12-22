@@ -833,5 +833,44 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-22",
+  "videoId": "hFXs0bORodA",
+  "slot": "daily-2026-12-22T00",
+  "title": "In this town, whenever you say 'Never mind', you vanish!",
+  "rule": "In this town, whenever you say the phrase 'Never mind', you instantly vanish into thin air until someone shouts your name.",
+  "premise": "In this town, whenever you say the phrase 'Never mind', you instantly vanish into thin air until someone shouts your name.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MOM",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "home",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "vanish",
+   "appear"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

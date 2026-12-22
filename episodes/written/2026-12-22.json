@@ -1,0 +1,398 @@
+{
+ "title": "In this town, whenever you say 'Never mind', you vanish!",
+ "rule": "In this town, whenever you say the phrase 'Never mind', you instantly vanish into thin air until someone shouts your name.",
+ "keywords": [
+  "NEVER",
+  "MIND",
+  "VANISH",
+  "BROCCOLI",
+  "ROBOT",
+  "DISAPPEARED",
+  "REAPPEAR",
+  "WRENCH"
+ ],
+ "youtube": {
+  "title": "Saying NEVER MIND Makes You Vanish! #shorts",
+  "description": "In this town, saying 'never mind' causes you to instantly disappear from existence! Watch Milo and Kai save the day when the whole town vanishes. #animation #cartoon #shorts",
+  "tags": [
+   "animation",
+   "cartoon",
+   "blocky",
+   "shiba",
+   "kai",
+   "milo",
+   "in this town",
+   "comedy"
+  ]
+ },
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "cap",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "cheerful and clumsy"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you say 'Never mind', you instantly vanish!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "town",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Milo, do you want broccoli or carrots?"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "magic",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "vanish"
+    },
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Uh, neither. Never mind!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "talk",
+     "effect": "vanish"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I had a huge announcement, but never mind!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "fx": [],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, we have a giant problem!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "fx": [],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "A rogue cleaning robot is loose in Town Square!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "fx": [],
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "vanish"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Run for your lives! Oh, never mind!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Wait! Half the town just disappeared!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "adventure",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "You only reappear when someone yells your name!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "MAYOR! BAKER! EVERYBODY, GET BACK HERE!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "robot",
+    "size": 2
+   },
+   "fx": [],
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "determined",
+     "effect": "appear"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "We are back, and we brought a wrench!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "robot",
+    "size": 1
+   },
+   "fx": [],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Together, the whole town shut the robot down!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "fx": [],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "That was close. What should we do now?"
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "twist",
+   "fx": [],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "vanish"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "I had an awesome idea, but never mind!"
+    }
+   ]
+  }
+ ]
+}
