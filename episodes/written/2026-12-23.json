@@ -1,0 +1,420 @@
+{
+ "title": "In this town, saying Behold freezes you in gold",
+ "rule": "Whenever you say the word 'Behold!', you freeze solid and glow bright gold until someone bows to you.",
+ "keywords": [
+  "BEHOLD",
+  "FREEZE",
+  "GOLD",
+  "PIZZA",
+  "STATUE",
+  "BOW",
+  "EMERGENCY",
+  "ROBOT",
+  "UNBREAKABLE"
+ ],
+ "youtube": {
+  "title": "Never Say BEHOLD In This Town! 🏆 #shorts",
+  "description": "In this blocky town, saying the magic word turns you into solid gold. Watch Milo use this ridiculous rule to save the day! #animation #cartoon #gaming #story",
+  "tags": [
+   "animation",
+   "blocky",
+   "shorts",
+   "cartoon",
+   "funny",
+   "dog",
+   "story"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you say 'Behold!', you freeze solid in gold!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Behold, my warm slice of royal pizza! Ah, I froze!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "freeze",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Nice golden statue, buddy. You know the rule!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I bow to your royal greatness!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "prop": {
+    "name": "trophy",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "talk",
+     "effect": "freeze",
+     "color": "#ffd700"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Citizens, behold our brand new town trophy!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "worried",
+     "effect": "freeze",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Nobody bow! He looks so fancy like that!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, we have an emergency!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The runaway cleaning robot is speeding toward the school!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm",
+   "prop": {
+    "name": "robot",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Nothing can stop an out-of-control metal machine!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "adventure",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Nothing except an unbreakable golden shiba!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "robot",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "freeze",
+     "color": "#ffd700"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "BEHOLD! The robot crashed and bounced right off me!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I officially bow to the greatest hero in town!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Sometimes, being completely stuck is exactly what saves the day."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "talk",
+     "effect": "freeze",
+     "color": "#ffd700"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Dinner is served kids, behold my secret recipe!"
+    }
+   ]
+  }
+ ]
+}

@@ -234,5 +234,15 @@
   "videoId": "hFXs0bORodA",
   "status": "private",
   "slot": "daily-2026-12-22T00"
+ },
+ {
+  "date": "2026-12-23",
+  "title": "In this town, saying Behold freezes you in gold",
+  "rule": "Whenever you say the word 'Behold!', you freeze solid and glow bright gold until someone bows to you.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "zSb4vfWfxko",
+  "status": "private",
+  "slot": "daily-2026-12-22T18"
  }
 ]
