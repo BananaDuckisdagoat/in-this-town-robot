@@ -244,5 +244,15 @@
   "videoId": "zSb4vfWfxko",
   "status": "private",
   "slot": "daily-2026-12-22T18"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "In this town, whenever you say 'Ta-da!' you float away",
+  "rule": "Whenever you say the word 'Ta-da!', you glow bright pink and float into the sky until someone claps.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "HHrHWrGQuSU",
+  "status": "private",
+  "slot": "daily-2026-12-24T13"
  }
 ]

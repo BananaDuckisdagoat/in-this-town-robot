@@ -1,0 +1,333 @@
+{
+ "title": "In this town, whenever you say 'Ta-da!' you float away",
+ "rule": "Whenever you say the word 'Ta-da!', you glow bright pink and float into the sky until someone claps.",
+ "keywords": [
+  "TA-DA",
+  "GLOW",
+  "PINK",
+  "FLOAT",
+  "FLOODING",
+  "KITTY",
+  "RESCUE",
+  "APPLAUSE",
+  "PIZZA"
+ ],
+ "youtube": {
+  "title": "Never Say Ta-Da In This Town! #shorts",
+  "description": "In this blocky town, one magic phrase sends you flying straight into the clouds. Watch how Milo and Kai use the floating rule to save the day! #animation #cartoon #comedy",
+  "tags": [
+   "animation",
+   "cartoon",
+   "blocky",
+   "funny",
+   "story",
+   "shorts",
+   "dog"
+  ]
+ },
+ "extras": [
+  {
+   "id": "MAYOR",
+   "name": "Mayor",
+   "look": "tophat",
+   "shirt": "#2980b9",
+   "voice": "male",
+   "personality": "pompous but cheerful town leader"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "glow",
+     "color": "#ff69b4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you say 'Ta-da!', you glow pink and float into the sky!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "prop": {
+    "name": "cake",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "grin",
+     "effect": "float",
+     "color": "#ff69b4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Check out my giant three-tier cake! Ta-da!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Nobody clapped, so the Mayor floated clean over town hall."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo! We have a huge problem!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The street is flooding and the Mayor is drifting around!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "storm",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Worst of all, a scared kitty is stranded up high!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "scary",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The flood water is rising fast! Ladders cannot reach!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "There is only one dog clever enough to reach that roof."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "hero",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "float",
+     "color": "#ff69b4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Watch the greatest shiba rescue trick in history... Ta-da!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "flood",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "He caught the kitten! Quick, everybody clap right now!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Safe on the ground. A round of applause saves lives."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "park",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#ff69b4"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Celebration pizza for everyone! Ta-da... oh no, not again!"
+    }
+   ]
+  }
+ ]
+}
