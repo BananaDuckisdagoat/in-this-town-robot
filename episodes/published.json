@@ -254,5 +254,15 @@
   "videoId": "HHrHWrGQuSU",
   "status": "private",
   "slot": "daily-2026-12-24T13"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "In this town, saying Robot turns you solid silver",
+  "rule": "In this town, whenever anyone says the word 'Robot', they turn metallic silver and freeze completely solid until someone boops their nose.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "D0AGhbnnosw",
+  "status": "private",
+  "slot": "daily-2026-12-25T00"
  }
 ]

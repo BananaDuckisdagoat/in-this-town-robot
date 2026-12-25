@@ -1,0 +1,406 @@
+{
+ "title": "In this town, saying Robot turns you solid silver",
+ "rule": "In this town, whenever anyone says the word 'Robot', they turn metallic silver and freeze completely solid until someone boops their nose.",
+ "keywords": [
+  "ROBOT",
+  "SILVER",
+  "BOOPS",
+  "HILL",
+  "BOWLING",
+  "SMASH",
+  "PAW",
+  "TITANIUM",
+  "BOOP",
+  "GROUNDED"
+ ],
+ "youtube": {
+  "title": "In this town, saying Robot turns you solid silver! #shorts",
+  "description": "Kai turns himself into a solid titanium shield to save the town from disaster! Can Milo boop him back to normal? #animation #cartoon",
+  "tags": [
+   "animation",
+   "cartoon",
+   "blocky",
+   "funny",
+   "in this town",
+   "milo and kai",
+   "shorts"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, saying 'Robot' turns you solid silver until someone boops your nose!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "talk",
+     "color": "#9aa5b1",
+     "effect": "freeze"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The Mayor tried the robot dance this morning."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "pop"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Boop received! My nose was itching so badly!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, look at the hill!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "scary",
+   "prop": {
+    "name": "ball",
+    "size": 3
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "A giant bowling ball is rolling toward the school!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "It's gonna smash the playground!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Milo, get your paw ready! I have an idea!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "hero",
+   "prop": {
+    "name": "ball",
+    "size": 3
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "angry",
+     "color": "#9aa5b1",
+     "effect": "freeze"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I am an invincible ROBOT!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "storm",
+   "weather": "none",
+   "music": "magic",
+   "prop": {
+    "name": "ball",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "color": "#9aa5b1",
+     "effect": "freeze"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "CLANG! The ball bounced right off titanium Kai!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Boop! You actually stopped it!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Hooray for Kai the solid metal hero!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Being an unbreakable statue was pretty epic."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "shock",
+     "color": "#9aa5b1",
+     "effect": "freeze"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Kai, don't forget to put away your robot—"
+    },
+    {
+     "who": "KAI",
+     "text": "Milo, boop her nose before we get grounded!"
+    }
+   ]
+  }
+ ]
+}

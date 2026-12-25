@@ -944,5 +944,43 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-25",
+  "videoId": "D0AGhbnnosw",
+  "slot": "daily-2026-12-25T00",
+  "title": "In this town, saying Robot turns you solid silver",
+  "rule": "In this town, whenever anyone says the word 'Robot', they turn metallic silver and freeze completely solid until someone boops their nose.",
+  "premise": "In this town, whenever anyone says the word 'Robot', they turn metallic silver and freeze completely solid until someone boops their nose.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN",
+   "MOM"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "hill",
+   "school",
+   "home"
+  ],
+  "effects": [
+   "freeze",
+   "pop"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
