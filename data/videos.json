@@ -982,5 +982,42 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-26",
+  "videoId": "9hP79d35NSo",
+  "slot": "daily-2026-12-26T00",
+  "title": "In this town, saying Alien summons a flying saucer",
+  "rule": "In this town, whenever you say the word 'Alien', a flying saucer beams you into the sky until someone hits it with a ball.",
+  "premise": "In this town, whenever you say the word 'Alien', a flying saucer beams you into the sky until someone hits it with a ball.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MOM",
+   "TOWN",
+   "MAYOR",
+   "KAI"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "home",
+   "hill",
+   "night_street"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

@@ -264,5 +264,15 @@
   "videoId": "D0AGhbnnosw",
   "status": "private",
   "slot": "daily-2026-12-25T00"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "In this town, saying Alien summons a flying saucer",
+  "rule": "In this town, whenever you say the word 'Alien', a flying saucer beams you into the sky until someone hits it with a ball.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "9hP79d35NSo",
+  "status": "private",
+  "slot": "daily-2026-12-26T00"
  }
 ]

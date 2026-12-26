@@ -1,0 +1,375 @@
+{
+ "title": "In this town, saying Alien summons a flying saucer",
+ "rule": "In this town, whenever you say the word 'Alien', a flying saucer beams you into the sky until someone hits it with a ball.",
+ "keywords": [
+  "ALIEN",
+  "SAUCER",
+  "TRACTOR",
+  "BEAM",
+  "PROBLEM",
+  "MAYOR",
+  "SHIBA",
+  "PAWS",
+  "HIT",
+  "INVADERS"
+ ],
+ "youtube": {
+  "title": "The Word You CANNOT Say! 🛸 #shorts",
+  "description": "In this blocky town, saying the word Alien instantly summons a tractor beam! Can Milo knock the flying saucer out of the sky before the Mayor is beamed away? #animation #cartoon #minecraftanimation #shorts",
+  "tags": [
+   "animation",
+   "cartoon",
+   "blocky",
+   "shiba",
+   "funny",
+   "shorts",
+   "ufo",
+   "story"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "prop": {
+    "name": "ufo",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you say 'Alien', a saucer beams you up until someone hits it with a ball."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "I love watching sci-fi movies about aliens!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "prop": {
+    "name": "ufo",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Tractor beam activated. Bye, Mom!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "angry",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Nobody in this town may utter the A-word!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "adventure",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, we have a flying saucer problem!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "adventure",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Did you insult the Mayor again?"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I said the Mayor looks like an alien!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "scary",
+   "prop": {
+    "name": "ufo",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "scared",
+     "effect": "float"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Help! The tractor beam has got me!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Save our Mayor! Throw something!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "ball",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Pass the ball! Shiba paws never miss."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "ball",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Direct hit! Safe landing, Mayor."
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Nice shot! Space invaders do not stand a chance."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "night_street",
+   "sky": "night",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "ufo",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Unless you believe in aliens—wait, no!"
+    }
+   ]
+  }
+ ]
+}
