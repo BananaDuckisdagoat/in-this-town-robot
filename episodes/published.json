@@ -274,5 +274,15 @@
   "videoId": "9hP79d35NSo",
   "status": "private",
   "slot": "daily-2026-12-26T00"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "In this town, shouting Surprise shrinks you tiny",
+  "rule": "Whenever you say the word 'Surprise!', you shrink down to pocket size until someone gives you a gift.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "NR1ZiZ4SYk0",
+  "status": "private",
+  "slot": "daily-2026-12-26T18"
  }
 ]

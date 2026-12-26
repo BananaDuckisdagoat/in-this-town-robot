@@ -1019,5 +1019,44 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-26",
+  "videoId": "NR1ZiZ4SYk0",
+  "slot": "daily-2026-12-26T18",
+  "title": "In this town, shouting Surprise shrinks you tiny",
+  "rule": "Whenever you say the word 'Surprise!', you shrink down to pocket size until someone gives you a gift.",
+  "premise": "Whenever you say the word 'Surprise!', you shrink down to pocket size until someone gives you a gift.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "KAI",
+   "BAKER",
+   "MAYOR",
+   "MOM",
+   "TOWN"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "shrink",
+   "grow"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

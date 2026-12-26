@@ -1,33 +1,39 @@
 {
- "title": "In this town, saying Alien summons a flying saucer",
- "rule": "In this town, whenever you say the word 'Alien', a flying saucer beams you into the sky until someone hits it with a ball.",
+ "title": "In this town, shouting Surprise shrinks you tiny",
+ "rule": "Whenever you say the word 'Surprise!', you shrink down to pocket size until someone gives you a gift.",
  "keywords": [
-  "ALIEN",
-  "SAUCER",
-  "TRACTOR",
-  "BEAM",
-  "PROBLEM",
-  "MAYOR",
-  "SHIBA",
-  "PAWS",
-  "HIT",
-  "INVADERS"
+  "SURPRISE",
+  "SHRINK",
+  "POCKET",
+  "PARTY",
+  "GIFT",
+  "ROBOT",
+  "PIPE",
+  "TINY"
  ],
  "youtube": {
-  "title": "The Word You CANNOT Say! 🛸 #shorts",
-  "description": "In this blocky town, saying the word Alien instantly summons a tractor beam! Can Milo knock the flying saucer out of the sky before the Mayor is beamed away? #animation #cartoon #minecraftanimation #shorts",
+  "title": "In this town, shouting SURPRISE shrinks you! #shorts",
+  "description": "Saying surprise makes everyone pocket-sized in this blocky town! Can Milo and Kai fix the runaway robot before it's too late? #animation #cartoon #funny",
   "tags": [
    "animation",
-   "cartoon",
    "blocky",
-   "shiba",
-   "funny",
+   "cartoon",
+   "dog",
    "shorts",
-   "ufo",
-   "story"
+   "comedy",
+   "funny"
   ]
  },
- "extras": [],
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "flattop",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "cheerful baker who loves parties"
+  }
+ ],
  "beats": [
   {
    "shot": "hook",
@@ -35,125 +41,19 @@
    "sky": "day",
    "weather": "none",
    "music": "intro",
-   "prop": {
-    "name": "ufo",
-    "size": 1
-   },
    "cast": [
     {
      "id": "MILO",
      "size": 1,
-     "mood": "talk",
-     "effect": "float"
+     "sizeTo": 0.4,
+     "mood": "grin",
+     "effect": "shrink"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, whenever you say 'Alien', a saucer beams you up until someone hits it with a ball."
-    }
-   ]
-  },
-  {
-   "shot": "wide",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "town",
-   "fx": [
-    "circle"
-   ],
-   "cast": [
-    {
-     "id": "MOM",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    },
-    {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MOM",
-     "text": "I love watching sci-fi movies about aliens!"
-    }
-   ]
-  },
-  {
-   "shot": "prop",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "magic",
-   "prop": {
-    "name": "ufo",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "MOM",
-     "size": 1,
-     "mood": "shock",
-     "effect": "float"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Tractor beam activated. Bye, Mom!"
-    }
-   ]
-  },
-  {
-   "shot": "indoor",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "comedy",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "angry",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Nobody in this town may utter the A-word!"
-    }
-   ]
-  },
-  {
-   "shot": "run_in",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "adventure",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Huss... huss... huss... Milo, we have a flying saucer problem!"
+     "text": "In this town, whenever you say surprise, you instantly shrink!"
     }
    ]
   },
@@ -162,25 +62,46 @@
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "adventure",
+   "music": "town",
    "cast": [
     {
      "id": "MILO",
-     "size": 1,
+     "size": 0.4,
      "mood": "smirk",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "scared",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Did you insult the Mayor again?"
+     "text": "See? Pocket-sized shiba ready for action."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 0.4,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo! I planned a party!"
     }
    ]
   },
@@ -189,7 +110,7 @@
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "scary",
+   "music": "comedy",
    "cast": [
     {
      "id": "KAI",
@@ -201,50 +122,25 @@
    "lines": [
     {
      "who": "KAI",
-     "text": "I said the Mayor looks like an alien!"
+     "text": "Wait, where did you go?!"
     }
    ]
   },
   {
-   "shot": "disaster",
-   "place": "hill",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "scary",
-   "prop": {
-    "name": "ufo",
-    "size": 1
-   },
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
    "cast": [
     {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "scared",
-     "effect": "float"
+     "id": "MILO",
+     "size": 0.4,
+     "mood": "talk",
+     "effect": "none"
     },
     {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Help! The tractor beam has got me!"
-    }
-   ]
-  },
-  {
-   "shot": "crowd",
-   "place": "hill",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "storm",
-   "cast": [
-    {
-     "id": "TOWN",
+     "id": "KAI",
      "size": 1,
      "mood": "worried",
      "effect": "none"
@@ -252,25 +148,131 @@
    ],
    "lines": [
     {
-     "who": "TOWN",
-     "text": "Save our Mayor! Throw something!"
+     "who": "MILO",
+     "text": "Down here! Someone needs to give me a gift to fix it."
     }
    ]
   },
   {
-   "shot": "zoom3",
-   "place": "hill",
-   "sky": "storm",
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
    "weather": "none",
-   "music": "hero",
+   "music": "comedy",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "BAKER",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "sizeTo": 0.4,
+     "mood": "shock",
+     "effect": "shrink"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Surprise, Baker Bo!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "BAKER",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 0.4,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BAKER",
+     "text": "Mayor, you fit in my apron pocket!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "scary",
    "prop": {
-    "name": "ball",
+    "name": "robot",
     "size": 1
    },
    "cast": [
     {
      "id": "MILO",
+     "size": 0.4,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
      "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Disaster! Mom's runaway robot is buzzing inside the drain pipe!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Nobody fits in that tiny pipe to turn it off!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "street",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 0.4,
      "mood": "determined",
      "effect": "none"
     }
@@ -278,96 +280,131 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Pass the ball! Shiba paws never miss."
+     "text": "Nobody except a shiba who is already tiny!"
     }
    ]
   },
   {
-   "shot": "hero",
-   "place": "hill",
+   "shot": "crowd",
+   "place": "street",
    "sky": "day",
    "weather": "none",
    "music": "resolve",
    "prop": {
-    "name": "ball",
+    "name": "gift",
     "size": 1
    },
    "cast": [
     {
-     "id": "MAYOR",
+     "id": "MOM",
      "size": 1,
      "mood": "smile",
      "effect": "none"
     },
     {
      "id": "MILO",
-     "size": 1,
+     "size": 0.4,
      "mood": "grin",
      "effect": "none"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "You saved the town! Here is your gift, Milo!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 0.4,
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "grow"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Direct hit! Safe landing, Mayor."
+     "text": "Back to full golden glory!"
     }
    ]
   },
   {
    "shot": "sunset",
-   "place": "park",
+   "place": "hill",
    "sky": "sunset",
    "weather": "none",
    "music": "warm",
    "cast": [
     {
-     "id": "MILO",
+     "id": "KAI",
      "size": 1,
      "mood": "smile",
      "effect": "none"
     },
     {
-     "id": "KAI",
+     "id": "MILO",
      "size": 1,
-     "mood": "grin",
+     "mood": "smile",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Nice shot! Space invaders do not stand a chance."
+     "text": "Good thing nobody else is going to shout it."
     }
    ]
   },
   {
    "shot": "twist",
-   "place": "night_street",
-   "sky": "night",
+   "place": "hill",
+   "sky": "sunset",
    "weather": "none",
    "music": "twist",
-   "prop": {
-    "name": "ufo",
-    "size": 1
-   },
    "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "sizeTo": 0.4,
+     "mood": "grin",
+     "effect": "shrink"
+    },
     {
      "id": "MILO",
      "size": 1,
      "mood": "shock",
-     "effect": "float"
+     "effect": "none"
     },
     {
      "id": "KAI",
      "size": 1,
-     "mood": "laugh",
+     "mood": "shock",
      "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "Unless you believe in aliens—wait, no!"
+     "who": "TOWN",
+     "text": "SURPRISE!"
+    },
+    {
+     "who": "MILO",
+     "text": "Uh oh. We need a lot of tiny gifts."
     }
    ]
   }

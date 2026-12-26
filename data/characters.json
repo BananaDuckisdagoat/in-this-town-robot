@@ -41,15 +41,15 @@
   },
   "BAKER": {
    "name": "Baker Bo",
-   "look": "cap",
+   "look": "flattop",
    "shirt": "#e67e22",
    "voice": "male",
    "mustache": false,
    "glasses": false,
    "personality": "flustered baker",
    "world": "town",
-   "appearances": 6,
-   "lastSeen": "2026-12-22"
+   "appearances": 7,
+   "lastSeen": "2026-12-26"
   },
   "MAYOR": {
    "name": "Mayor",
