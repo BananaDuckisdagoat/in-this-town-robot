@@ -18,5 +18,15 @@
   "videoId": "LY8v7SJSECs",
   "status": "private",
   "slot": "weekly-2026-12-20T20"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "Weekly compilation Dec 21–Dec 27",
+  "rule": "Compilation of 10 episodes",
+  "file": null,
+  "source": "weekly",
+  "videoId": "Nx4R8bmrndo",
+  "status": "private",
+  "slot": "weekly-2026-12-27T20"
  }
 ]
