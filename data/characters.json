@@ -52,16 +52,16 @@
    "lastSeen": "2026-12-26"
   },
   "MAYOR": {
-   "name": "Mayor",
+   "name": "Mayor Fluff",
    "look": "tophat",
-   "shirt": "#2980b9",
+   "shirt": "#9b59b6",
    "voice": "male",
    "mustache": false,
    "glasses": false,
    "personality": "pompous but easily startled",
    "world": "town",
-   "appearances": 3,
-   "lastSeen": "2026-12-24"
+   "appearances": 4,
+   "lastSeen": "2026-12-27"
   },
   "NINA": {
    "name": "Nina",

@@ -284,5 +284,15 @@
   "videoId": "NR1ZiZ4SYk0",
   "status": "private",
   "slot": "daily-2026-12-26T18"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "In this town, never say Sleepy",
+  "rule": "In this town, whenever you say the word 'Sleepy', you turn bright purple and float into the sky until someone shouts 'Wake up!'",
+  "file": null,
+  "source": "gemini",
+  "videoId": "VHLYbrfoZQ8",
+  "status": "private",
+  "slot": "daily-2026-12-27T00"
  }
 ]

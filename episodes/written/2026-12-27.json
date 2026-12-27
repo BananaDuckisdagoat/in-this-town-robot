@@ -1,0 +1,391 @@
+{
+ "title": "In this town, never say Sleepy",
+ "rule": "In this town, whenever you say the word 'Sleepy', you turn bright purple and float into the sky until someone shouts 'Wake up!'",
+ "keywords": [
+  "SLEEPY",
+  "PURPLE",
+  "FLOAT",
+  "BALLOON",
+  "SKY",
+  "MAYOR",
+  "SHOUT",
+  "WAKE",
+  "TOWN"
+ ],
+ "youtube": {
+  "title": "Never say SLEEPY in this town! 🎈 #shorts",
+  "description": "One little yawn can launch the whole neighborhood into orbit! Can Milo and Kai bring everyone back down? #animation #cartoon #funny",
+  "tags": [
+   "animation",
+   "cartoon",
+   "shorts",
+   "funny",
+   "story",
+   "3d",
+   "blocky"
+  ]
+ },
+ "extras": [
+  {
+   "id": "MAYOR",
+   "name": "Mayor Fluff",
+   "look": "tophat",
+   "shirt": "#9b59b6",
+   "voice": "male",
+   "personality": "pompous but sleepy"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you say the word Sleepy, you turn purple and float!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none",
+     "color": "#9b59b6"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "What a peaceful, sleepy morning."
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#a855f7"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Help! My shoes have left the sidewalk!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none",
+     "color": "#a855f7"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Nobody gets to take an afternoon nap here."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, look at the park bench!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "We are all feeling super sleepy!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "No! Do not say that word!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "float",
+     "color": "#a855f7"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The entire neighborhood is drifting away like balloons!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "hill",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "There is only one shout loud enough."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "hill",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "tv",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "angry",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "EVERYBODY WAKE UP RIGHT NOW!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "park",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Our feet are safely on the grass again!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Good work, buddy. You saved the whole block."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "street",
+   "sky": "night",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#a855f7"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Thanks Milo, but all that shouting made me sleepy... uh oh."
+    }
+   ]
+  }
+ ]
+}
