@@ -1094,5 +1094,41 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-27",
+  "videoId": "r-YC4fYy0Kg",
+  "slot": "daily-2026-12-27T18",
+  "title": "In this town, saying Splash floods the street!",
+  "rule": "Whenever anyone says the word 'Splash', the street instantly floods with water until someone catches a ball.",
+  "premise": "Whenever anyone says the word 'Splash', the street instantly floods with water until someone catches a ball.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MOM",
+   "TOWN",
+   "MAYOR",
+   "KAI"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "home",
+   "flood",
+   "hill"
+  ],
+  "effects": [
+   "glow"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

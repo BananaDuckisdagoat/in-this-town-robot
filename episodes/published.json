@@ -294,5 +294,15 @@
   "videoId": "VHLYbrfoZQ8",
   "status": "private",
   "slot": "daily-2026-12-27T00"
+ },
+ {
+  "date": "2026-12-27",
+  "title": "In this town, saying Splash floods the street!",
+  "rule": "Whenever anyone says the word 'Splash', the street instantly floods with water until someone catches a ball.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "r-YC4fYy0Kg",
+  "status": "private",
+  "slot": "daily-2026-12-27T18"
  }
 ]
