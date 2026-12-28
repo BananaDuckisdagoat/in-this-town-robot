@@ -1130,5 +1130,44 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-28",
+  "videoId": "bStAuSTJOWo",
+  "slot": "daily-2026-12-28T00",
+  "title": "In this town, saying Champion makes you giant and gold!",
+  "rule": "In this town, whenever you say the word 'Champion', you instantly grow to giant size and glow bright gold until someone hands you a trophy.",
+  "premise": "In this town, whenever you say the word 'Champion', you instantly grow to giant size and glow bright gold until someone hands you a trophy.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN",
+   "MOM"
+  ],
+  "extras": [
+   "MAYOR"
+  ],
+  "places": [
+   "street",
+   "park",
+   "school"
+  ],
+  "effects": [
+   "grow",
+   "glow",
+   "shrink"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

@@ -304,5 +304,15 @@
   "videoId": "r-YC4fYy0Kg",
   "status": "private",
   "slot": "daily-2026-12-27T18"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "In this town, saying Champion makes you giant and gold!",
+  "rule": "In this town, whenever you say the word 'Champion', you instantly grow to giant size and glow bright gold until someone hands you a trophy.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "bStAuSTJOWo",
+  "status": "private",
+  "slot": "daily-2026-12-28T00"
  }
 ]

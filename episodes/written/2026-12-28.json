@@ -1,0 +1,343 @@
+{
+ "title": "In this town, saying Champion makes you giant and gold!",
+ "rule": "In this town, whenever you say the word 'Champion', you instantly grow to giant size and glow bright gold until someone hands you a trophy.",
+ "keywords": [
+  "CHAMPION",
+  "GIANT",
+  "GOLD",
+  "TROPHY",
+  "ROOF",
+  "HERO"
+ ],
+ "youtube": {
+  "title": "Never Say Champion in This Town! #shorts",
+  "description": "In this town, one word turns you into a towering golden giant! Can Milo and Kai find a trophy in time? #shorts #animation #blocky",
+  "tags": [
+   "animation",
+   "cartoon",
+   "blocky",
+   "funny",
+   "shorts",
+   "humor"
+  ]
+ },
+ "extras": [
+  {
+   "id": "MAYOR",
+   "name": "Mayor Bob",
+   "look": "tophat",
+   "shirt": "#2980b9",
+   "voice": "male",
+   "personality": "pompous but well-meaning"
+  }
+ ],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, whenever you say the word Champion, you grow giant and glow gold!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "sizeTo": 3,
+     "mood": "grin",
+     "effect": "grow",
+     "color": "#ffd700"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Behold! I am the town gardening champion!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, look! I am the champion gamer!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "sizeTo": 3,
+     "mood": "shock",
+     "effect": "grow",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Whoa! My purple hoodie is massive!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 3,
+     "mood": "worried",
+     "effect": "glow",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "You are glowing like a golden streetlamp!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "school",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "scary",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Help! The school cat is stuck on the roof!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "school",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Regular dog paws cannot climb that wall."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "school",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Good thing I am the snack eating champion!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "school",
+   "sky": "storm",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "sizeTo": 3,
+     "mood": "smile",
+     "effect": "grow",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Safe and sound in my giant golden paws!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "prop": {
+    "name": "trophy",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 3,
+     "sizeTo": 1,
+     "mood": "grin",
+     "effect": "shrink"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Here is a rescue trophy, our hero!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 3,
+     "mood": "worried",
+     "effect": "glow",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Ah, back to normal size at last."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 3,
+     "mood": "sad",
+     "effect": "glow",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Hey! Did anyone bring a second trophy for me?"
+    }
+   ]
+  }
+ ]
+}
