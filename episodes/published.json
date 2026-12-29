@@ -314,5 +314,15 @@
   "videoId": "bStAuSTJOWo",
   "status": "private",
   "slot": "daily-2026-12-28T00"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "In this town, saying Midnight turns the world pitch black!",
+  "rule": "In this town, whenever anyone says the word 'Midnight', the sky turns pitch black and you glow neon until someone turns on a TV.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "-gNqgUJ2uaI",
+  "status": "private",
+  "slot": "daily-2026-12-29T00"
  }
 ]
