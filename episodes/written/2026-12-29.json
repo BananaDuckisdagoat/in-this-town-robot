@@ -1,38 +1,31 @@
 {
- "title": "In this town, never say the word SNACK",
- "rule": "Whenever you say the word 'Snack', you turn bright yellow and float into the sky until someone hands you a pizza.",
+ "title": "In this town, you must NEVER say Meow",
+ "rule": "In this town, whenever you say the word 'Meow', you turn bright orange and freeze completely solid until someone hands you a cat.",
  "keywords": [
   "TOWN",
-  "SNACK",
-  "FLOAT",
-  "BACKPACK",
-  "CRUNCHIEST",
-  "ORBIT",
-  "PIZZA",
-  "CELEBRATORY"
+  "MEOW",
+  "ORANGE",
+  "FREEZE",
+  "CAT",
+  "CRISIS",
+  "STORM",
+  "PURR-FECT"
  ],
  "youtube": {
-  "title": "In this town, never say the word SNACK! #shorts",
-  "description": "Milo and Kai face the town's crunchiest floating disaster. Make sure you always keep an emergency pizza handy! #animation #cartoon #shorts",
+  "title": "Never Say This Word in Front of Cats! #shorts",
+  "description": "Saying one simple pet noise freezes everyone into bright orange ice until a feline comes to the rescue. Can Milo and Kai brave the storm to save the day? #animation #cartoon #funny",
   "tags": [
    "animation",
+   "cartoon",
    "blocky",
    "funny",
    "shorts",
-   "dog",
-   "meme"
+   "humor",
+   "story",
+   "cats"
   ]
  },
- "extras": [
-  {
-   "id": "BAKER",
-   "name": "Baker Bo",
-   "look": "flattop",
-   "shirt": "#e67e22",
-   "voice": "male",
-   "personality": "cheerful and clumsy pastry chef"
-  }
- ],
+ "extras": [],
  "beats": [
   {
    "shot": "hook",
@@ -51,29 +44,7 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, whenever you say 'Snack', you float into the sky!"
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "park",
-   "sky": "day",
-   "weather": "none",
-   "music": "magic",
-   "cast": [
-    {
-     "id": "BAKER",
-     "size": 1,
-     "mood": "grin",
-     "effect": "float",
-     "color": "#f1c40f"
-    }
-   ],
-   "lines": [
-    {
-     "who": "BAKER",
-     "text": "Fresh muffins ready for an afternoon snack!"
+     "text": "In this town, whenever you say Meow, you turn orange and freeze solid until someone hands you a cat!"
     }
    ]
   },
@@ -94,7 +65,60 @@
    "lines": [
     {
      "who": "MAYOR",
-     "text": "Keep your mouth shut, citizens!"
+     "text": "Pay attention, class! Never imitate your pets!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "school",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#ff8800"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Especially do not say meow... oh no."
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "school",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#ff8800"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "He turned into an orange statue!"
     }
    ]
   },
@@ -108,7 +132,7 @@
     {
      "id": "KAI",
      "size": 1,
-     "mood": "excited",
+     "mood": "scared",
      "effect": "none"
     },
     {
@@ -121,19 +145,25 @@
    "lines": [
     {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo, look at my backpack!"
+     "text": "Huss... huss... huss... Milo, we have a crisis!"
     }
    ]
   },
   {
-   "shot": "react",
+   "shot": "talk",
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "mystery",
+   "music": "town",
    "cast": [
     {
      "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
      "size": 1,
      "mood": "scared",
      "effect": "none"
@@ -142,24 +172,42 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Kai, whatever you do, do not say it!"
+     "text": "What is wrong, Kai?"
     }
    ]
   },
   {
-   "shot": "wide",
+   "shot": "react",
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "comedy",
-   "fx": [
-    "circle"
-   ],
+   "music": "twist",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "grin",
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The school cat is trapped on the hill!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
      "effect": "none"
     },
     {
@@ -171,85 +219,17 @@
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "It is packed with chips, cookies, and..."
+     "who": "TOWN",
+     "text": "The storm wind is too fierce to climb!"
     }
    ]
   },
   {
    "shot": "zoom3",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "talk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "...the crunchiest salty snack ever!"
-    }
-   ]
-  },
-  {
-   "shot": "disaster",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "magic",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "float",
-     "color": "#f1c40f"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Whoa! I cannot stop drifting away!"
-    }
-   ]
-  },
-  {
-   "shot": "crowd",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "TOWN",
-     "size": 1,
-     "mood": "scared",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "TOWN",
-     "text": "Catch him before he hits orbit!"
-    }
-   ]
-  },
-  {
-   "shot": "hero",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "hero",
-   "prop": {
-    "name": "pizza",
-    "size": 1
-   },
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "mystery",
    "cast": [
     {
      "id": "MILO",
@@ -261,38 +241,43 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Aiming the rescue pizza right now!"
+     "text": "Kai, freeze right here! Say the word!"
     }
    ]
   },
   {
-   "shot": "reveal",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "resolve",
+   "shot": "hero",
+   "place": "hill",
+   "sky": "storm",
+   "weather": "storm",
+   "music": "hero",
    "prop": {
-    "name": "pizza",
+    "name": "cat",
     "size": 1
    },
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "grin",
-     "effect": "none"
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#ff8800"
     },
     {
      "id": "MILO",
      "size": 1,
-     "mood": "smile",
+     "mood": "determined",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Delicious! Cheesy pizza always brings me down!"
+     "text": "Meow!"
+    },
+    {
+     "who": "MILO",
+     "text": "Hold steady! Paws to the rescue!"
     }
    ]
   },
@@ -302,81 +287,60 @@
    "sky": "sunset",
    "weather": "none",
    "music": "warm",
+   "prop": {
+    "name": "cat",
+    "size": 1
+   },
    "cast": [
     {
-     "id": "MILO",
+     "id": "KAI",
      "size": 1,
      "mood": "smile",
      "effect": "none"
     },
     {
-     "id": "KAI",
+     "id": "MILO",
      "size": 1,
      "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The kitty is safe, and I unfroze!"
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "street",
+   "sky": "night",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#ff8800"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "laugh",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Our town stays safe once again."
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "hill",
-   "sky": "sunset",
-   "weather": "none",
-   "music": "comedy",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "grin",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Splendid work! Who wants a celebratory midnight snack?"
-    }
-   ]
-  },
-  {
-   "shot": "twist",
-   "place": "hill",
-   "sky": "sunset",
-   "weather": "none",
-   "music": "twist",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "shock",
-     "effect": "float",
-     "color": "#f1c40f"
+     "text": "That rescue was purr-fect, Kai."
     },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "float",
-     "color": "#f1c40f"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "float",
-     "color": "#f1c40f"
-    }
-   ],
-   "lines": [
     {
      "who": "KAI",
-     "text": "Oh no, we are all going up!"
+     "text": "Stop the puns, or I will meow—oops!"
     }
    ]
   }

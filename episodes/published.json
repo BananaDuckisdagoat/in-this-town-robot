@@ -334,5 +334,15 @@
   "videoId": "KTPzs8N8M1o",
   "status": "private",
   "slot": "daily-2026-12-29T13"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "In this town, you must NEVER say Meow",
+  "rule": "In this town, whenever you say the word 'Meow', you turn bright orange and freeze completely solid until someone hands you a cat.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "tZ-FaIHvwc0",
+  "status": "private",
+  "slot": "daily-2026-12-29T18"
  }
 ]

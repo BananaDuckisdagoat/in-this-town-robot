@@ -1241,5 +1241,39 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-29",
+  "videoId": "tZ-FaIHvwc0",
+  "slot": "daily-2026-12-29T18",
+  "title": "In this town, you must NEVER say Meow",
+  "rule": "In this town, whenever you say the word 'Meow', you turn bright orange and freeze completely solid until someone hands you a cat.",
+  "premise": "In this town, whenever you say the word 'Meow', you turn bright orange and freeze completely solid until someone hands you a cat.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "freeze"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
