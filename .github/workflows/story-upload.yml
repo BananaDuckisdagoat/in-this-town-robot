@@ -1,0 +1,37 @@
+name: Story upload
+
+# Uploads the parts listed in story/ep01/upload.json to YouTube as Private.
+# It runs only when that list changes on the story branch. A part that already has a videoId is skipped.
+on:
+  push:
+    branches: [claude/project-thread-pjybz2]
+    paths: ['story/ep01/upload.json']
+
+permissions:
+  contents: read
+
+concurrency: story-upload
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        part: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Upload to YouTube (Private)
+        env:
+          LIST: story/ep01/upload.json
+          PART: ${{ matrix.part }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          MADE_FOR_KIDS: ${{ vars.MADE_FOR_KIDS }}
+        run: node scripts/upload-story.mjs
