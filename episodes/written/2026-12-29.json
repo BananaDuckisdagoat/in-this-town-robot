@@ -1,32 +1,38 @@
 {
- "title": "In this town, saying Midnight turns the world pitch black!",
- "rule": "In this town, whenever anyone says the word 'Midnight', the sky turns pitch black and you glow neon until someone turns on a TV.",
+ "title": "In this town, never say the word SNACK",
+ "rule": "Whenever you say the word 'Snack', you turn bright yellow and float into the sky until someone hands you a pizza.",
  "keywords": [
-  "MIDNIGHT",
-  "NIGHT",
-  "GLOWING",
-  "SUN",
-  "FESTIVAL",
-  "TELEVISION",
-  "SCREEN",
-  "SUNSHINE",
-  "PARTY"
+  "TOWN",
+  "SNACK",
+  "FLOAT",
+  "BACKPACK",
+  "CRUNCHIEST",
+  "ORBIT",
+  "PIZZA",
+  "CELEBRATORY"
  ],
  "youtube": {
-  "title": "Never say Midnight in this town! #shorts",
-  "description": "One single word plunged the entire blocky town into total darkness! Can Milo and Kai find a screen before it is too late? #animation #cartoon #funny",
+  "title": "In this town, never say the word SNACK! #shorts",
+  "description": "Milo and Kai face the town's crunchiest floating disaster. Make sure you always keep an emergency pizza handy! #animation #cartoon #shorts",
   "tags": [
    "animation",
    "blocky",
-   "shorts",
    "funny",
-   "story",
-   "humor",
-   "cartoon",
-   "in this town"
+   "shorts",
+   "dog",
+   "meme"
   ]
  },
- "extras": [],
+ "extras": [
+  {
+   "id": "BAKER",
+   "name": "Baker Bo",
+   "look": "flattop",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "cheerful and clumsy pastry chef"
+  }
+ ],
  "beats": [
   {
    "shot": "hook",
@@ -39,101 +45,111 @@
      "id": "MILO",
      "size": 1,
      "mood": "talk",
-     "effect": "none",
-     "color": "#3ef7ff"
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, saying Midnight turns day to night until you turn on a TV!"
+     "text": "In this town, whenever you say 'Snack', you float into the sky!"
     }
    ]
   },
   {
    "shot": "talk",
-   "place": "street",
+   "place": "park",
    "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "BAKER",
+     "size": 1,
+     "mood": "grin",
+     "effect": "float",
+     "color": "#f1c40f"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BAKER",
+     "text": "Fresh muffins ready for an afternoon snack!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "school",
+   "sky": "indoor",
    "weather": "none",
    "music": "town",
    "cast": [
     {
      "id": "MAYOR",
      "size": 1,
-     "mood": "smile",
-     "effect": "none",
-     "color": "#ffffff"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none",
-     "color": "#3ef7ff"
+     "mood": "angry",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MAYOR",
-     "text": "I love having a midnight sandwich!"
-    }
-   ]
-  },
-  {
-   "shot": "react",
-   "place": "street",
-   "sky": "night",
-   "weather": "none",
-   "music": "mystery",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "shock",
-     "effect": "glow",
-     "color": "#2ecc71"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Wait, why am I glowing in the dark?!"
+     "text": "Keep your mouth shut, citizens!"
     }
    ]
   },
   {
    "shot": "run_in",
    "place": "street",
-   "sky": "night",
+   "sky": "day",
    "weather": "none",
-   "music": "scary",
+   "music": "comedy",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "worried",
-     "effect": "none",
-     "color": "#ffffff"
+     "mood": "excited",
+     "effect": "none"
     },
     {
      "id": "MILO",
      "size": 1,
-     "mood": "talk",
-     "effect": "none",
-     "color": "#3ef7ff"
+     "mood": "shock",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo, the sun just vanished!"
+     "text": "Huss... huss... huss... Milo, look at my backpack!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Kai, whatever you do, do not say it!"
     }
    ]
   },
   {
    "shot": "wide",
    "place": "street",
-   "sky": "night",
+   "sky": "day",
    "weather": "none",
    "music": "comedy",
    "fx": [
@@ -141,31 +157,72 @@
    ],
    "cast": [
     {
-     "id": "MILO",
+     "id": "KAI",
      "size": 1,
-     "mood": "smirk",
-     "effect": "none",
-     "color": "#3ef7ff"
+     "mood": "grin",
+     "effect": "none"
     },
     {
-     "id": "MAYOR",
+     "id": "MILO",
      "size": 1,
-     "mood": "scared",
-     "effect": "glow",
-     "color": "#2ecc71"
+     "mood": "worried",
+     "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "You uttered the forbidden word, Mayor!"
+     "who": "KAI",
+     "text": "It is packed with chips, cookies, and..."
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "...the crunchiest salty snack ever!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#f1c40f"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Whoa! I cannot stop drifting away!"
     }
    ]
   },
   {
    "shot": "crowd",
    "place": "street",
-   "sky": "night",
+   "sky": "day",
    "weather": "none",
    "music": "scary",
    "cast": [
@@ -173,120 +230,13 @@
      "id": "TOWN",
      "size": 1,
      "mood": "scared",
-     "effect": "none",
-     "color": "#ffffff"
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "TOWN",
-     "text": "The festival is ruined! It is pitch black!"
-    }
-   ]
-  },
-  {
-   "shot": "talk",
-   "place": "street",
-   "sky": "night",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none",
-     "color": "#ffffff"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "worried",
-     "effect": "none",
-     "color": "#3ef7ff"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "And every street screen is completely unplugged!"
-    }
-   ]
-  },
-  {
-   "shot": "disaster",
-   "place": "street",
-   "sky": "night",
-   "weather": "none",
-   "music": "scary",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "scared",
-     "effect": "glow",
-     "color": "#2ecc71"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Help! I am bumping into everything!"
-    }
-   ]
-  },
-  {
-   "shot": "zoom3",
-   "place": "street",
-   "sky": "night",
-   "weather": "none",
-   "music": "adventure",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none",
-     "color": "#3ef7ff"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "I know where the backup television is!"
-    }
-   ]
-  },
-  {
-   "shot": "prop",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "adventure",
-   "prop": {
-    "name": "tv",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none",
-     "color": "#ffffff"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "grin",
-     "effect": "none",
-     "color": "#3ef7ff"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Plug the giant screen into the town square generator!"
+     "text": "Catch him before he hits orbit!"
     }
    ]
   },
@@ -297,29 +247,52 @@
    "weather": "none",
    "music": "hero",
    "prop": {
-    "name": "tv",
+    "name": "pizza",
     "size": 1
    },
    "cast": [
     {
      "id": "MILO",
      "size": 1,
-     "mood": "grin",
-     "effect": "none",
-     "color": "#3ef7ff"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none",
-     "color": "#ffffff"
+     "mood": "determined",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Click! Daytime, come back to us!"
+     "text": "Aiming the rescue pizza right now!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "pizza",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Delicious! Cheesy pizza always brings me down!"
     }
    ]
   },
@@ -331,53 +304,79 @@
    "music": "warm",
    "cast": [
     {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none",
-     "color": "#ffffff"
-    },
-    {
      "id": "MILO",
      "size": 1,
      "mood": "smile",
-     "effect": "none",
-     "color": "#3ef7ff"
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Our town stays safe once again."
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MAYOR",
-     "text": "The sunshine returned! You two saved the festival!"
+     "text": "Splendid work! Who wants a celebratory midnight snack?"
     }
    ]
   },
   {
    "shot": "twist",
-   "place": "street",
-   "sky": "night",
+   "place": "hill",
+   "sky": "sunset",
    "weather": "none",
    "music": "twist",
    "cast": [
     {
-     "id": "KAI",
+     "id": "MAYOR",
      "size": 1,
      "mood": "shock",
-     "effect": "glow",
-     "color": "#2ecc71"
+     "effect": "float",
+     "color": "#f1c40f"
     },
     {
      "id": "MILO",
      "size": 1,
      "mood": "shock",
-     "effect": "none",
-     "color": "#3ef7ff"
+     "effect": "float",
+     "color": "#f1c40f"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#f1c40f"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Phew! Just in time for my midnight party!"
+     "text": "Oh no, we are all going up!"
     }
    ]
   }

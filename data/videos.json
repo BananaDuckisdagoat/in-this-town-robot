@@ -1203,5 +1203,43 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-29",
+  "videoId": "KTPzs8N8M1o",
+  "slot": "daily-2026-12-29T13",
+  "title": "In this town, never say the word SNACK",
+  "rule": "Whenever you say the word 'Snack', you turn bright yellow and float into the sky until someone hands you a pizza.",
+  "premise": "Whenever you say the word 'Snack', you turn bright yellow and float into the sky until someone hands you a pizza.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "BAKER",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "park",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

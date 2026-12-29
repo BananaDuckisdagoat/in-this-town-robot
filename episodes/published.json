@@ -324,5 +324,15 @@
   "videoId": "-gNqgUJ2uaI",
   "status": "private",
   "slot": "daily-2026-12-29T00"
+ },
+ {
+  "date": "2026-12-29",
+  "title": "In this town, never say the word SNACK",
+  "rule": "Whenever you say the word 'Snack', you turn bright yellow and float into the sky until someone hands you a pizza.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "KTPzs8N8M1o",
+  "status": "private",
+  "slot": "daily-2026-12-29T13"
  }
 ]
