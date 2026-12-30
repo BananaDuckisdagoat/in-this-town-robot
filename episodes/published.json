@@ -344,5 +344,15 @@
   "videoId": "tZ-FaIHvwc0",
   "status": "private",
   "slot": "daily-2026-12-29T18"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "In this town, saying Party spins you",
+  "rule": "In this town, whenever you say the word 'Party', you turn neon green and spin uncontrollably until someone hands you a cake.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "6VRS31BOYDE",
+  "status": "private",
+  "slot": "daily-2026-12-30T18"
  }
 ]

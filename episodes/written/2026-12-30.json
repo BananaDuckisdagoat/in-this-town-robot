@@ -1,0 +1,409 @@
+{
+ "title": "In this town, saying Party spins you",
+ "rule": "In this town, whenever you say the word 'Party', you turn neon green and spin uncontrollably until someone hands you a cake.",
+ "keywords": [
+  "PARTY",
+  "SPINNING",
+  "CAKE",
+  "PROBLEM",
+  "KITCHEN",
+  "TORNADOES",
+  "BAKE",
+  "FROSTING"
+ ],
+ "youtube": {
+  "title": "In this town, saying Party spins you #shorts",
+  "description": "In this town, saying Party turns you neon green and spins you like a top until you get cake! Can Milo bake fast enough to save everyone? #shorts #animation #blocky",
+  "tags": [
+   "animation",
+   "blocky",
+   "cartoon",
+   "comedy",
+   "shorts",
+   "funny",
+   "story"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, saying 'Party' turns you neon green and spinning!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "talk",
+     "effect": "spin",
+     "color": "#39ff14"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I only wanted to celebrate my birthday party!"
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "prop": {
+    "name": "cake",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "A quick slice of cake stops the spinning."
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "talk",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, we have a big problem!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The school kitchen ran out of cake!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "No cake? Nobody can say that word!"
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "park",
+   "sky": "storm",
+   "weather": "none",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "shock",
+     "effect": "spin",
+     "color": "#39ff14"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Did someone say after-school dance party?!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "storm",
+   "weather": "none",
+   "music": "storm",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "shock",
+     "effect": "spin",
+     "color": "#39ff14"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "The whole town is spinning like green tornadoes!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "park",
+   "sky": "storm",
+   "weather": "none",
+   "music": "mystery",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Without cake, they will spin forever!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "park",
+   "sky": "storm",
+   "weather": "none",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "I will bake the fastest cake in history."
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "cake",
+    "size": 2
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Mega double-layer cake, fresh from the oven!"
+    }
+   ]
+  },
+  {
+   "shot": "reveal",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "prop": {
+    "name": "cake",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Delicious frosting saved our dizzy heads!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "You saved everyone with your baking paws, Milo."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "spin",
+     "color": "#39ff14"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Time for a victory party—wait, oh no, not again!"
+    }
+   ]
+  }
+ ]
+}
