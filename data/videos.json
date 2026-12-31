@@ -1311,5 +1311,45 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2026-12-31",
+  "videoId": "Ic-qTodfNBc",
+  "slot": "daily-2026-12-31T00",
+  "title": "In this town, saying Zoom shrinks and spins you",
+  "rule": "In this town, whenever you say the word 'Zoom', you instantly shrink to pocket size and spin uncontrollably until someone passes you a ball.",
+  "premise": "In this town, whenever you say the word 'Zoom', you instantly shrink to pocket size and spin uncontrollably until someone passes you a ball.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "COACH",
+   "KAI",
+   "MAYOR",
+   "TOWN"
+  ],
+  "extras": [
+   "COACH"
+  ],
+  "places": [
+   "street",
+   "school",
+   "park",
+   "hill"
+  ],
+  "effects": [
+   "shrink",
+   "spin",
+   "pop"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

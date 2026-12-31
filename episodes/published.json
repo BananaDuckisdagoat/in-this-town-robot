@@ -354,5 +354,15 @@
   "videoId": "6VRS31BOYDE",
   "status": "private",
   "slot": "daily-2026-12-30T18"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "In this town, saying Zoom shrinks and spins you",
+  "rule": "In this town, whenever you say the word 'Zoom', you instantly shrink to pocket size and spin uncontrollably until someone passes you a ball.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "Ic-qTodfNBc",
+  "status": "private",
+  "slot": "daily-2026-12-31T00"
  }
 ]

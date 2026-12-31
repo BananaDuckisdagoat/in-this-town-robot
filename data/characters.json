@@ -74,6 +74,18 @@
    "world": "town",
    "appearances": 1,
    "lastSeen": "2026-12-19"
+  },
+  "COACH": {
+   "name": "Coach Cam",
+   "look": "flattop",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "mustache": false,
+   "glasses": false,
+   "personality": "loud energetic coach",
+   "world": "town",
+   "appearances": 1,
+   "lastSeen": "2026-12-31"
   }
  }
 }
