@@ -364,5 +364,15 @@
   "videoId": "Ic-qTodfNBc",
   "status": "private",
   "slot": "daily-2026-12-31T00"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "In this town, saying 'Launch' makes you float away!",
+  "rule": "In this town, whenever you say the word 'Launch', you turn bright red and float into the sky until someone hands you a rocket.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "ZHhrOJgE5DM",
+  "status": "private",
+  "slot": "daily-2027-01-01T00"
  }
 ]

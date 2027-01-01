@@ -1,0 +1,333 @@
+{
+ "title": "In this town, saying 'Launch' makes you float away!",
+ "rule": "In this town, whenever you say the word 'Launch', you turn bright red and float into the sky until someone hands you a rocket.",
+ "keywords": [
+  "LAUNCH",
+  "RED",
+  "FLOAT",
+  "ROCKET",
+  "STREET",
+  "FLOOD",
+  "PANIC",
+  "RESCUE"
+ ],
+ "youtube": {
+  "title": "Never Say Launch in This Town! #shorts",
+  "description": "In this town, saying the wrong word sends you straight into the sky! Can Milo and Kai rescue the town from a flash flood? #animation #cartoon #funny",
+  "tags": [
+   "animation",
+   "shorts",
+   "cartoon",
+   "funny",
+   "dog",
+   "blocky",
+   "story"
+  ]
+ },
+ "extras": [],
+ "beats": [
+  {
+   "shot": "hook",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "intro",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#ff3b30"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "In this town, saying 'Launch' floats you away!"
+    }
+   ]
+  },
+  {
+   "shot": "talk",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "scared",
+     "effect": "float",
+     "color": "#ff3b30"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "I only wanted to launch my new bakery!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "town",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "You stay floating until someone hands you a rocket."
+    }
+   ]
+  },
+  {
+   "shot": "prop",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "prop": {
+    "name": "rocket",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Safe and sound on the ground again!"
+    }
+   ]
+  },
+  {
+   "shot": "run_in",
+   "place": "park",
+   "sky": "storm",
+   "weather": "none",
+   "music": "storm_in",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Huss... huss... huss... Milo, look at the road!"
+    }
+   ]
+  },
+  {
+   "shot": "react",
+   "place": "park",
+   "sky": "storm",
+   "weather": "none",
+   "music": "scary",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "A flash flood is rushing straight toward us!"
+    }
+   ]
+  },
+  {
+   "shot": "disaster",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "storm",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "scared",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Our blocky sneakers are going to get soaked!"
+    }
+   ]
+  },
+  {
+   "shot": "zoom3",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "hero",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Do not panic! Everyone shout the secret word!"
+    }
+   ]
+  },
+  {
+   "shot": "hero",
+   "place": "flood",
+   "sky": "storm",
+   "weather": "rain",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "TOWN",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "float",
+     "color": "#ff3b30"
+    }
+   ],
+   "lines": [
+    {
+     "who": "TOWN",
+     "text": "Three, two, one... Launch!"
+    }
+   ]
+  },
+  {
+   "shot": "walk",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "prop": {
+    "name": "rocket",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Now we just hand out rockets to bring everyone down!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "park",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "warm",
+   "cast": [
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAYOR",
+     "text": "Best flood rescue in the history of the town!"
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "park",
+   "sky": "dusk",
+   "weather": "none",
+   "music": "twist",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#ff3b30"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "Don't drop that last rocket or we'll launch... oops!"
+    }
+   ]
+  }
+ ]
+}

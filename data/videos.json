@@ -1351,5 +1351,39 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2027-01-01",
+  "videoId": "ZHhrOJgE5DM",
+  "slot": "daily-2027-01-01T00",
+  "title": "In this town, saying 'Launch' makes you float away!",
+  "rule": "In this town, whenever you say the word 'Launch', you turn bright red and float into the sky until someone hands you a rocket.",
+  "premise": "In this town, whenever you say the word 'Launch', you turn bright red and float into the sky until someone hands you a rocket.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "flood"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]
