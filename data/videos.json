@@ -1385,5 +1385,44 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2027-01-01",
+  "videoId": "OnepuSJvEnw",
+  "slot": "daily-2027-01-01T13",
+  "title": "In this town, Static Freezes You Solid",
+  "rule": "In this town, whenever anyone says the word 'Static', they freeze completely solid until someone turns on a TV.",
+  "premise": "In this town, whenever anyone says the word 'Static', they freeze completely solid until someone turns on a TV.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [
+   "MAYOR"
+  ],
+  "places": [
+   "street",
+   "park",
+   "school",
+   "hill",
+   "home"
+  ],
+  "effects": [
+   "freeze",
+   "pop"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

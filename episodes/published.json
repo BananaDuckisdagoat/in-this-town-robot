@@ -374,5 +374,15 @@
   "videoId": "ZHhrOJgE5DM",
   "status": "private",
   "slot": "daily-2027-01-01T00"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "In this town, Static Freezes You Solid",
+  "rule": "In this town, whenever anyone says the word 'Static', they freeze completely solid until someone turns on a TV.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "OnepuSJvEnw",
+  "status": "private",
+  "slot": "daily-2027-01-01T13"
  }
 ]

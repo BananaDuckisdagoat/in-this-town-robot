@@ -1,30 +1,39 @@
 {
- "title": "In this town, saying 'Launch' makes you float away!",
- "rule": "In this town, whenever you say the word 'Launch', you turn bright red and float into the sky until someone hands you a rocket.",
+ "title": "In this town, Static Freezes You Solid",
+ "rule": "In this town, whenever anyone says the word 'Static', they freeze completely solid until someone turns on a TV.",
  "keywords": [
-  "LAUNCH",
-  "RED",
-  "FLOAT",
-  "ROCKET",
-  "STREET",
-  "FLOOD",
-  "PANIC",
-  "RESCUE"
+  "STATIC",
+  "FREEZES",
+  "HOUR",
+  "FORBIDDEN",
+  "BROKEN",
+  "GIANT",
+  "ONLINE",
+  "TOES",
+  "QUIET"
  ],
  "youtube": {
-  "title": "Never Say Launch in This Town! #shorts",
-  "description": "In this town, saying the wrong word sends you straight into the sky! Can Milo and Kai rescue the town from a flash flood? #animation #cartoon #funny",
+  "title": "Don't Say STATIC in This Town! #shorts",
+  "description": "Saying one forbidden word in our blocky town turns everyone into ice cubes! Can Milo find a TV in time? #animation #cartoon #viral #funny",
   "tags": [
    "animation",
-   "shorts",
    "cartoon",
-   "funny",
-   "dog",
    "blocky",
-   "story"
+   "shorts",
+   "story",
+   "comedy"
   ]
  },
- "extras": [],
+ "extras": [
+  {
+   "id": "MAYOR",
+   "name": "Mayor Bo",
+   "look": "tophat",
+   "shirt": "#e67e22",
+   "voice": "male",
+   "personality": "dramatic and clumsy"
+  }
+ ],
  "beats": [
   {
    "shot": "hook",
@@ -36,21 +45,14 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "grin",
+     "mood": "talk",
      "effect": "none"
-    },
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "shock",
-     "effect": "float",
-     "color": "#ff3b30"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, saying 'Launch' floats you away!"
+     "text": "In this town, saying Static freezes you solid until someone powers a TV."
     }
    ]
   },
@@ -64,15 +66,21 @@
     {
      "id": "MAYOR",
      "size": 1,
-     "mood": "scared",
-     "effect": "float",
-     "color": "#ff3b30"
+     "mood": "talk",
+     "effect": "freeze",
+     "color": "#00f0ff"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smirk",
+     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MAYOR",
-     "text": "I only wanted to launch my new bakery!"
+     "text": "Nobody panic over the radio static!"
     }
    ]
   },
@@ -87,10 +95,11 @@
    ],
    "cast": [
     {
-     "id": "KAI",
+     "id": "MAYOR",
      "size": 1,
-     "mood": "smirk",
-     "effect": "none"
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#00f0ff"
     },
     {
      "id": "MILO",
@@ -102,41 +111,16 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "You stay floating until someone hands you a rocket."
-    }
-   ]
-  },
-  {
-   "shot": "prop",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "magic",
-   "prop": {
-    "name": "rocket",
-    "size": 1
-   },
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Safe and sound on the ground again!"
+     "text": "He has been stuck like a frozen statue for an hour."
     }
    ]
   },
   {
    "shot": "run_in",
-   "place": "park",
-   "sky": "storm",
+   "place": "street",
+   "sky": "day",
    "weather": "none",
-   "music": "storm_in",
+   "music": "scary",
    "cast": [
     {
      "id": "KAI",
@@ -147,21 +131,21 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "worried",
+     "mood": "shock",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo, look at the road!"
+     "text": "Huss... huss... huss... Milo, the school tower has weird static!"
     }
    ]
   },
   {
    "shot": "react",
-   "place": "park",
-   "sky": "storm",
+   "place": "street",
+   "sky": "day",
    "weather": "none",
    "music": "scary",
    "cast": [
@@ -175,36 +159,75 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "A flash flood is rushing straight toward us!"
+     "text": "Kai, you said the forbidden word!"
     }
    ]
   },
   {
-   "shot": "disaster",
-   "place": "flood",
+   "shot": "prop",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "magic",
+   "prop": {
+    "name": "tv",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "shock",
+     "effect": "freeze",
+     "color": "#00f0ff"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "worried",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Now my best friend is frozen stiff beside a broken TV."
+    }
+   ]
+  },
+  {
+   "shot": "crowd",
+   "place": "school",
    "sky": "storm",
-   "weather": "rain",
-   "music": "storm",
+   "weather": "storm",
+   "music": "scary",
    "cast": [
     {
      "id": "TOWN",
      "size": 1,
      "mood": "scared",
+     "effect": "freeze",
+     "color": "#00f0ff"
+    },
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "determined",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "TOWN",
-     "text": "Our blocky sneakers are going to get soaked!"
+     "text": "Help us, Milo!"
     }
    ]
   },
   {
    "shot": "zoom3",
-   "place": "flood",
+   "place": "school",
    "sky": "storm",
-   "weather": "rain",
+   "weather": "storm",
    "music": "hero",
    "cast": [
     {
@@ -217,103 +240,112 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Do not panic! Everyone shout the secret word!"
+     "text": "I need to power this giant screen right now!"
     }
    ]
   },
   {
    "shot": "hero",
-   "place": "flood",
-   "sky": "storm",
-   "weather": "rain",
-   "music": "resolve",
+   "place": "school",
+   "sky": "day",
+   "weather": "none",
+   "music": "hero",
+   "prop": {
+    "name": "tv",
+    "size": 2
+   },
    "cast": [
     {
-     "id": "TOWN",
+     "id": "MILO",
      "size": 1,
-     "mood": "laugh",
-     "effect": "float",
-     "color": "#ff3b30"
+     "mood": "grin",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
     }
    ],
    "lines": [
     {
-     "who": "TOWN",
-     "text": "Three, two, one... Launch!"
+     "who": "MILO",
+     "text": "Paws on the plug, town television online!"
     }
    ]
   },
   {
-   "shot": "walk",
-   "place": "park",
+   "shot": "reveal",
+   "place": "street",
+   "sky": "day",
+   "weather": "none",
+   "music": "resolve",
+   "cast": [
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "laugh",
+     "effect": "pop"
+    },
+    {
+     "id": "MAYOR",
+     "size": 1,
+     "mood": "grin",
+     "effect": "pop"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "I can wiggle my block toes again!"
+    }
+   ]
+  },
+  {
+   "shot": "sunset",
+   "place": "hill",
    "sky": "sunset",
    "weather": "none",
    "music": "warm",
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "smile",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MILO",
+     "text": "Another quiet sunset saved by quick thinking."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "twist",
    "prop": {
-    "name": "rocket",
+    "name": "tv",
     "size": 1
    },
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "grin",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "Now we just hand out rockets to bring everyone down!"
-    }
-   ]
-  },
-  {
-   "shot": "sunset",
-   "place": "park",
-   "sky": "sunset",
-   "weather": "none",
-   "music": "warm",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "grin",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Best flood rescue in the history of the town!"
-    }
-   ]
-  },
-  {
-   "shot": "twist",
-   "place": "park",
-   "sky": "dusk",
-   "weather": "none",
-   "music": "twist",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
      "mood": "shock",
-     "effect": "float",
-     "color": "#ff3b30"
+     "effect": "freeze",
+     "color": "#00f0ff"
     },
     {
      "id": "MILO",
@@ -325,7 +357,11 @@
    "lines": [
     {
      "who": "KAI",
-     "text": "Don't drop that last rocket or we'll launch... oops!"
+     "text": "Turn off the screen, I love channel static!"
+    },
+    {
+     "who": "MILO",
+     "text": "Kai, no!"
     }
    ]
   }
