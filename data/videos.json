@@ -1424,5 +1424,41 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2027-01-01",
+  "videoId": "7Hfhqz4gyfw",
+  "slot": "daily-2027-01-01T18",
+  "title": "In this town, never say the word Ruler",
+  "rule": "In this town, whenever anyone says the word 'Ruler', they turn bright gold and float into the sky until someone hands them a crown.",
+  "premise": "In this town, whenever anyone says the word 'Ruler', they turn bright gold and float into the sky until someone hands them a crown.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "MOM",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [],
+  "places": [
+   "street",
+   "park",
+   "home",
+   "hill"
+  ],
+  "effects": [
+   "float"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

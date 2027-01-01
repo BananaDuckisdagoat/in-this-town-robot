@@ -384,5 +384,15 @@
   "videoId": "OnepuSJvEnw",
   "status": "private",
   "slot": "daily-2027-01-01T13"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "In this town, never say the word Ruler",
+  "rule": "In this town, whenever anyone says the word 'Ruler', they turn bright gold and float into the sky until someone hands them a crown.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "7Hfhqz4gyfw",
+  "status": "private",
+  "slot": "daily-2027-01-01T18"
  }
 ]

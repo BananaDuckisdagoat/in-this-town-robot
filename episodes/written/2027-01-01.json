@@ -1,39 +1,29 @@
 {
- "title": "In this town, Static Freezes You Solid",
- "rule": "In this town, whenever anyone says the word 'Static', they freeze completely solid until someone turns on a TV.",
+ "title": "In this town, never say the word Ruler",
+ "rule": "In this town, whenever anyone says the word 'Ruler', they turn bright gold and float into the sky until someone hands them a crown.",
  "keywords": [
-  "STATIC",
-  "FREEZES",
-  "HOUR",
-  "FORBIDDEN",
-  "BROKEN",
-  "GIANT",
-  "ONLINE",
-  "TOES",
-  "QUIET"
+  "RULER",
+  "GOLD",
+  "FLOAT",
+  "CROWN",
+  "DISASTER",
+  "STASH",
+  "CROWNS",
+  "SPARE"
  ],
  "youtube": {
-  "title": "Don't Say STATIC in This Town! #shorts",
-  "description": "Saying one forbidden word in our blocky town turns everyone into ice cubes! Can Milo find a TV in time? #animation #cartoon #viral #funny",
+  "title": "Never say this word in our town! #shorts",
+  "description": "One single word sent the whole math class floating straight into the clouds. Can Milo save everyone before they drift away? #animation #cartoon #blocky #funny",
   "tags": [
    "animation",
    "cartoon",
    "blocky",
-   "shorts",
-   "story",
-   "comedy"
+   "shiba",
+   "funny",
+   "shorts"
   ]
  },
- "extras": [
-  {
-   "id": "MAYOR",
-   "name": "Mayor Bo",
-   "look": "tophat",
-   "shirt": "#e67e22",
-   "voice": "male",
-   "personality": "dramatic and clumsy"
-  }
- ],
+ "extras": [],
  "beats": [
   {
    "shot": "hook",
@@ -45,73 +35,62 @@
     {
      "id": "MILO",
      "size": 1,
-     "mood": "talk",
+     "mood": "grin",
      "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "In this town, saying Static freezes you solid until someone powers a TV."
+     "text": "In this town, never say the word Ruler."
+    },
+    {
+     "who": "MILO",
+     "text": "You turn gold and float until you get a crown!"
     }
    ]
   },
   {
    "shot": "talk",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "comedy",
-   "cast": [
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "talk",
-     "effect": "freeze",
-     "color": "#00f0ff"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "smirk",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MAYOR",
-     "text": "Nobody panic over the radio static!"
-    }
-   ]
-  },
-  {
-   "shot": "wide",
    "place": "park",
    "sky": "day",
    "weather": "none",
    "music": "town",
-   "fx": [
-    "circle"
-   ],
    "cast": [
     {
      "id": "MAYOR",
      "size": 1,
      "mood": "shock",
-     "effect": "freeze",
-     "color": "#00f0ff"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
+     "effect": "float",
+     "color": "#ffd700"
     }
    ],
    "lines": [
     {
-     "who": "MILO",
-     "text": "He has been stuck like a frozen statue for an hour."
+     "who": "MAYOR",
+     "text": "As the ruler of this park... wait, whoa!"
+    }
+   ]
+  },
+  {
+   "shot": "indoor",
+   "place": "home",
+   "sky": "indoor",
+   "weather": "none",
+   "music": "comedy",
+   "cast": [
+    {
+     "id": "MOM",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MOM",
+     "text": "Has anyone seen my wooden ruler? Oh dear, the ceiling!"
     }
    ]
   },
@@ -120,25 +99,19 @@
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "scary",
+   "music": "comedy",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
      "mood": "scared",
      "effect": "none"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "shock",
-     "effect": "none"
     }
    ],
    "lines": [
     {
      "who": "KAI",
-     "text": "Huss... huss... huss... Milo, the school tower has weird static!"
+     "text": "Huss... huss... huss... Milo, disaster at the school!"
     }
    ]
   },
@@ -159,75 +132,90 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Kai, you said the forbidden word!"
+     "text": "What happened to the math class?!"
     }
    ]
   },
   {
-   "shot": "prop",
+   "shot": "talk",
    "place": "street",
    "sky": "day",
    "weather": "none",
-   "music": "magic",
-   "prop": {
-    "name": "tv",
-    "size": 1
-   },
+   "music": "comedy",
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "shock",
-     "effect": "freeze",
-     "color": "#00f0ff"
-    },
+     "mood": "worried",
+     "effect": "float",
+     "color": "#ffd700"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "The teacher asked who needed a ruler, and everyone answered!"
+    }
+   ]
+  },
+  {
+   "shot": "wide",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "comedy",
+   "fx": [
+    "circle"
+   ],
+   "cast": [
     {
      "id": "MILO",
      "size": 1,
-     "mood": "worried",
+     "mood": "determined",
      "effect": "none"
+    },
+    {
+     "id": "KAI",
+     "size": 1,
+     "mood": "scared",
+     "effect": "float",
+     "color": "#ffd700"
     }
    ],
    "lines": [
     {
      "who": "MILO",
-     "text": "Now my best friend is frozen stiff beside a broken TV."
+     "text": "Stop spinning around up there, Kai!"
     }
    ]
   },
   {
    "shot": "crowd",
-   "place": "school",
-   "sky": "storm",
-   "weather": "storm",
-   "music": "scary",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
+   "music": "storm_in",
    "cast": [
     {
      "id": "TOWN",
      "size": 1,
      "mood": "scared",
-     "effect": "freeze",
-     "color": "#00f0ff"
-    },
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "determined",
-     "effect": "none"
+     "effect": "float",
+     "color": "#ffd700"
     }
    ],
    "lines": [
     {
      "who": "TOWN",
-     "text": "Help us, Milo!"
+     "text": "Help us down! The wind is blowing us away!"
     }
    ]
   },
   {
    "shot": "zoom3",
-   "place": "school",
-   "sky": "storm",
-   "weather": "storm",
+   "place": "park",
+   "sky": "day",
+   "weather": "none",
    "music": "hero",
    "cast": [
     {
@@ -240,19 +228,19 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "I need to power this giant screen right now!"
+     "text": "Time to unleash my royal emergency stash!"
     }
    ]
   },
   {
    "shot": "hero",
-   "place": "school",
+   "place": "park",
    "sky": "day",
    "weather": "none",
-   "music": "hero",
+   "music": "resolve",
    "prop": {
-    "name": "tv",
-    "size": 2
+    "name": "crown",
+    "size": 1
    },
    "cast": [
     {
@@ -271,34 +259,7 @@
    "lines": [
     {
      "who": "MILO",
-     "text": "Paws on the plug, town television online!"
-    }
-   ]
-  },
-  {
-   "shot": "reveal",
-   "place": "street",
-   "sky": "day",
-   "weather": "none",
-   "music": "resolve",
-   "cast": [
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "laugh",
-     "effect": "pop"
-    },
-    {
-     "id": "MAYOR",
-     "size": 1,
-     "mood": "grin",
-     "effect": "pop"
-    }
-   ],
-   "lines": [
-    {
-     "who": "KAI",
-     "text": "I can wiggle my block toes again!"
+     "text": "Crowns for everyone! Catch, catch, catch!"
     }
    ]
   },
@@ -308,47 +269,51 @@
    "sky": "sunset",
    "weather": "none",
    "music": "warm",
-   "cast": [
-    {
-     "id": "MILO",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    },
-    {
-     "id": "KAI",
-     "size": 1,
-     "mood": "smile",
-     "effect": "none"
-    }
-   ],
-   "lines": [
-    {
-     "who": "MILO",
-     "text": "Another quiet sunset saved by quick thinking."
-    }
-   ]
-  },
-  {
-   "shot": "twist",
-   "place": "home",
-   "sky": "indoor",
-   "weather": "none",
-   "music": "twist",
    "prop": {
-    "name": "tv",
+    "name": "crown",
     "size": 1
    },
    "cast": [
     {
      "id": "KAI",
      "size": 1,
-     "mood": "shock",
-     "effect": "freeze",
-     "color": "#00f0ff"
+     "mood": "smile",
+     "effect": "none"
     },
     {
      "id": "MILO",
+     "size": 1,
+     "mood": "grin",
+     "effect": "none"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KAI",
+     "text": "You really are the greatest ruler of all, Milo."
+    }
+   ]
+  },
+  {
+   "shot": "twist",
+   "place": "hill",
+   "sky": "sunset",
+   "weather": "none",
+   "music": "twist",
+   "prop": {
+    "name": "crown",
+    "size": 1
+   },
+   "cast": [
+    {
+     "id": "MILO",
+     "size": 1,
+     "mood": "shock",
+     "effect": "float",
+     "color": "#ffd700"
+    },
+    {
+     "id": "KAI",
      "size": 1,
      "mood": "shock",
      "effect": "none"
@@ -356,12 +321,8 @@
    ],
    "lines": [
     {
-     "who": "KAI",
-     "text": "Turn off the screen, I love channel static!"
-    },
-    {
      "who": "MILO",
-     "text": "Kai, no!"
+     "text": "Kai, you said ruler! I have no spare crown!"
     }
    ]
   }
