@@ -1460,5 +1460,44 @@
   "file": null,
   "reason": "From the gemini",
   "stats": null
+ },
+ {
+  "date": "2027-01-02",
+  "videoId": "bNrTa8fRSFQ",
+  "slot": "daily-2027-01-02T00",
+  "title": "In this town, saying Ring freezes you pink",
+  "rule": "In this town, whenever you say the word 'Ring', you freeze completely solid and glow bright pink until someone hands you a phone.",
+  "premise": "In this town, whenever you say the word 'Ring', you freeze completely solid and glow bright pink until someone hands you a phone.",
+  "world": "town",
+  "genre": "comedy",
+  "format": "standalone",
+  "tier": "fresh",
+  "series": null,
+  "part": null,
+  "characters": [
+   "MILO",
+   "MAYOR",
+   "MOM",
+   "BAKER",
+   "KAI",
+   "TOWN"
+  ],
+  "extras": [
+   "BAKER"
+  ],
+  "places": [
+   "street",
+   "school",
+   "hill"
+  ],
+  "effects": [
+   "freeze",
+   "glow"
+  ],
+  "ending": "continued",
+  "source": "gemini",
+  "file": null,
+  "reason": "From the gemini",
+  "stats": null
  }
 ]

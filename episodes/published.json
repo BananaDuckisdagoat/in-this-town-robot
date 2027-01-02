@@ -394,5 +394,15 @@
   "videoId": "7Hfhqz4gyfw",
   "status": "private",
   "slot": "daily-2027-01-01T18"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "In this town, saying Ring freezes you pink",
+  "rule": "In this town, whenever you say the word 'Ring', you freeze completely solid and glow bright pink until someone hands you a phone.",
+  "file": null,
+  "source": "gemini",
+  "videoId": "bNrTa8fRSFQ",
+  "status": "private",
+  "slot": "daily-2027-01-02T00"
  }
 ]
